@@ -1,0 +1,263 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "秋收起义",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 156,
+    "color": "rgba(245, 214, 158, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-qs-far-luoxiao": "props/prop-qs-far-luoxiao.png",
+    "prop-qs-midfar-xianggan": "props/prop-qs-midfar-xianggan.png",
+    "prop-qs-tailor-shop": "props/prop-qs-tailor-shop.png",
+    "prop-qs-liren-school": "props/prop-qs-liren-school.png",
+    "prop-qs-harvest-field": "props/prop-qs-harvest-field.png",
+    "fg-qs-golden-rice": "props/fg-qs-golden-rice.png"
+  },
+  "npcs": {
+    "npc-qs-tailors": "npcs/npc-qs-tailors.png",
+    "npc-qs-mao-lu": "npcs/npc-qs-mao-lu.png",
+    "npc-qs-redflag-troops": "npcs/npc-qs-redflag-troops.png",
+    "npc-qs-peasants": "npcs/npc-qs-peasants.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(224, 198, 146, 0)",
+      "midColor": "rgba(176, 146, 100, 0.20)",
+      "bottomColor": "rgba(104, 82, 54, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(246, 224, 178, 0.24)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-qs-far-luoxiao",
+        "x": 640,
+        "y": 452,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-xianggan",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.86,
+      "depthTint": "rgba(246, 224, 178, 0.10)",
+      "items": [
+        {
+          "asset": "prop-qs-midfar-xianggan",
+          "x": 0,
+          "y": 552,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 54, 30, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "qs-tailor-shop",
+          "asset": "prop-qs-tailor-shop",
+          "x": 440,
+          "y": 558,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 152, "ry": 11, "alpha": 0.34 },
+          "glow": [
+            { "x": 12, "y": -146, "r": 90, "color": "rgba(255, 208, 122, 0.28)", "pulseAmp": 0.12, "pulseFreq": 2.3 },
+            { "x": 86, "y": -56, "r": 72, "color": "rgba(255, 206, 118, 0.26)", "pulseAmp": 0.14, "pulseFreq": 2.5 }
+          ]
+        },
+        {
+          "id": "qs-liren-school",
+          "asset": "prop-qs-liren-school",
+          "x": 1520,
+          "y": 558,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "qs-harvest-field",
+          "asset": "prop-qs-harvest-field",
+          "x": 2980,
+          "y": 558,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 156, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "qs-tailors",
+          "patrolId": "qs-tailors",
+          "asset": "npc-qs-tailors",
+          "x": 830,
+          "y": 562,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 54,
+            "y": -112,
+            "r": 76,
+            "color": "rgba(255, 208, 120, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "qs-mao-lu",
+          "patrolId": "qs-mao-lu",
+          "asset": "npc-qs-mao-lu",
+          "x": 1830,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -148,
+            "r": 96,
+            "color": "rgba(255, 224, 150, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "qs-redflag-troops",
+          "patrolId": "qs-redflag-troops",
+          "asset": "npc-qs-redflag-troops",
+          "x": 2440,
+          "y": 562,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -24,
+            "y": -212,
+            "r": 110,
+            "color": "rgba(255, 200, 112, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "qs-peasants",
+          "patrolId": "qs-peasants",
+          "asset": "npc-qs-peasants",
+          "x": 3380,
+          "y": 562,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-golden-rice-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-qs-golden-rice",
+          "x": 140,
+          "y": 604,
+          "scale": 0.35,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 218, 152, 0.06)",
+    "tintNight": "rgba(38, 34, 46, 0.14)",
+    "vignette": 0.16
+  }
+}

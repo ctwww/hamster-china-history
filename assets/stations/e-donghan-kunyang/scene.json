@@ -1,0 +1,272 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "09-donghan",
+  "title": "昆阳之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 350,
+    "height": 184,
+    "color": "rgba(156, 174, 194, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.56,
+      "speed": 0.62
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.24,
+      "density": 0.32,
+      "speed": 0.78
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ky-far-yexian": "props/prop-ky-far-yexian.png",
+    "prop-ky-midfar-battlefield": "props/prop-ky-midfar-battlefield.png",
+    "prop-ky-kunyang-wall": "props/prop-ky-kunyang-wall.png",
+    "prop-ky-zhishui-bank": "props/prop-ky-zhishui-bank.png",
+    "prop-ky-xinmang-camp": "props/prop-ky-xinmang-camp.png",
+    "fg-ky-storm": "props/fg-ky-storm.png"
+  },
+  "npcs": {
+    "npc-ky-defenders": "npcs/npc-ky-defenders.png",
+    "npc-ky-liuxiu": "npcs/npc-ky-liuxiu.png",
+    "npc-ky-wangyi": "npcs/npc-ky-wangyi.png",
+    "npc-ky-logistics": "npcs/npc-ky-logistics.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 492,
+      "height": 68,
+      "topColor": "rgba(148, 162, 178, 0)",
+      "midColor": "rgba(104, 102, 98, 0.22)",
+      "bottomColor": "rgba(56, 54, 52, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(150, 170, 192, 0.26)",
+    "mistTop": 332,
+    "items": [
+      {
+        "asset": "prop-ky-far-yexian",
+        "x": 0,
+        "y": 506,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-kunyang-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-ky-midfar-battlefield",
+          "x": 0,
+          "y": 558,
+          "scale": 0.62,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 48,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 52, 70, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "ky-kunyang-wall",
+          "asset": "prop-ky-kunyang-wall",
+          "x": 400,
+          "y": 558,
+          "scale": 0.425,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 11, "alpha": 0.38 }
+        },
+        {
+          "id": "ky-zhishui-bank",
+          "asset": "prop-ky-zhishui-bank",
+          "x": 1560,
+          "y": 568,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "ky-xinmang-camp",
+          "asset": "prop-ky-xinmang-camp",
+          "x": 3120,
+          "y": 562,
+          "scale": 0.325,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 170, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 26,
+            "y": -116,
+            "r": 95,
+            "color": "rgba(228, 152, 68, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 3.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ky-defenders",
+          "patrolId": "ky-defenders",
+          "asset": "npc-ky-defenders",
+          "x": 840,
+          "y": 562,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.8,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ky-liuxiu",
+          "patrolId": "ky-liuxiu",
+          "asset": "npc-ky-liuxiu",
+          "x": 1960,
+          "y": 562,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.9,
+          "bobFreq": 3.1,
+          "driftSpeed": 6,
+          "driftRange": 10,
+          "pauseSec": 2.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": 22,
+            "y": -158,
+            "r": 128,
+            "color": "rgba(214, 232, 246, 0.28)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.2
+          }
+        },
+        {
+          "id": "ky-wangyi",
+          "patrolId": "ky-wangyi",
+          "asset": "npc-ky-wangyi",
+          "x": 2710,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.4,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ky-logistics",
+          "patrolId": "ky-logistics",
+          "asset": "npc-ky-logistics",
+          "x": 3590,
+          "y": 562,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-storm-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.80,
+      "items": [
+        {
+          "asset": "fg-ky-storm",
+          "x": 420,
+          "y": 724,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-ky-storm",
+          "x": 1920,
+          "y": 728,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-ky-storm",
+          "x": 3420,
+          "y": 724,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(86, 114, 148, 0.06)",
+    "tintNight": "rgba(18, 26, 40, 0.22)",
+    "vignette": 0.22
+  }
+}

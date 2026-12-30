@@ -1,0 +1,290 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "金田起义",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 156,
+    "color": "rgba(236, 206, 162, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.38,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jtq-far-zijing": "props/prop-jtq-far-zijing.png",
+    "prop-jtq-midfar-jintian": "props/prop-jtq-midfar-jintian.png",
+    "prop-jtq-charcoal-kiln": "props/prop-jtq-charcoal-kiln.png",
+    "prop-jtq-jintian-camp": "props/prop-jtq-jintian-camp.png",
+    "prop-jtq-zizheng-desk": "props/prop-jtq-zizheng-desk.png",
+    "fg-jtq-bamboo": "props/fg-jtq-bamboo.png"
+  },
+  "npcs": {
+    "npc-jtq-burners": "npcs/npc-jtq-burners.png",
+    "npc-jtq-hong-leaders": "npcs/npc-jtq-hong-leaders.png",
+    "npc-jtq-taiping-folk": "npcs/npc-jtq-taiping-folk.png",
+    "npc-jtq-hongrengan": "npcs/npc-jtq-hongrengan.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(184, 152, 114, 0)",
+      "midColor": "rgba(146, 118, 88, 0.22)",
+      "bottomColor": "rgba(96, 78, 58, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(176, 198, 206, 0.24)",
+    "mistTop": 310,
+    "items": [
+      {
+        "asset": "prop-jtq-far-zijing",
+        "x": 520,
+        "y": 472,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.56,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-jintian-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-jtq-midfar-jintian",
+          "x": 0,
+          "y": 556,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 58, 42, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "jintian-charcoal-kiln",
+          "asset": "prop-jtq-charcoal-kiln",
+          "x": 470,
+          "y": 558,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -60,
+            "y": -46,
+            "r": 86,
+            "color": "rgba(255, 146, 78, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "jintian-camp-platform",
+          "asset": "prop-jtq-jintian-camp",
+          "x": 1700,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 224, "ry": 12, "alpha": 0.38 },
+          "glow": [
+            {
+              "x": 30,
+              "y": -310,
+              "r": 130,
+              "color": "rgba(255, 224, 132, 0.30)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.1
+            },
+            {
+              "x": 170,
+              "y": -72,
+              "r": 78,
+              "color": "rgba(255, 152, 82, 0.24)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.5
+            }
+          ]
+        },
+        {
+          "id": "jintian-zizheng-study",
+          "asset": "prop-jtq-zizheng-desk",
+          "x": 3050,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -182,
+            "r": 126,
+            "color": "rgba(255, 226, 168, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jtq-burners",
+          "patrolId": "jtq-burners",
+          "asset": "npc-jtq-burners",
+          "x": 940,
+          "y": 564,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.5,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "jtq-hong-leaders",
+          "patrolId": "jtq-hong-leaders",
+          "asset": "npc-jtq-hong-leaders",
+          "x": 1620,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 16,
+            "y": -172,
+            "r": 96,
+            "color": "rgba(255, 224, 136, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "jtq-taiping-folk",
+          "patrolId": "jtq-taiping-folk",
+          "asset": "npc-jtq-taiping-folk",
+          "x": 2540,
+          "y": 564,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 4.0,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 126, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "jtq-hongrengan",
+          "patrolId": "jtq-hongrengan",
+          "asset": "npc-jtq-hongrengan",
+          "x": 3440,
+          "y": 564,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": -42,
+            "y": -125,
+            "r": 92,
+            "color": "rgba(255, 228, 168, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-bamboo-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-jtq-bamboo",
+          "x": -180,
+          "y": 620,
+          "scale": 0.38,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 218, 162, 0.06)",
+    "tintNight": "rgba(38, 42, 54, 0.15)",
+    "vignette": 0.17
+  }
+}

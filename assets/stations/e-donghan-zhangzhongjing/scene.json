@@ -1,0 +1,245 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "09-donghan",
+  "title": "张仲景撰伤寒论",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 374,
+    "height": 160,
+    "color": "rgba(244, 232, 210, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.40,
+      "speed": 0.28
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.18,
+      "density": 0.24,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-zzj-far-hills": "props/prop-zzj-far-hills.png",
+    "prop-zzj-midfar-clinic": "props/prop-zzj-midfar-clinic.png",
+    "prop-zzj-herb-hearth": "props/prop-zzj-herb-hearth.png",
+    "prop-zzj-zuotang-desk": "props/prop-zzj-zuotang-desk.png",
+    "prop-zzj-nanyang-yard": "props/prop-zzj-nanyang-yard.png",
+    "fg-zzj-citrus-steam": "props/fg-zzj-citrus-steam.png"
+  },
+  "npcs": {
+    "npc-zzj-apprentices": "npcs/npc-zzj-apprentices.png",
+    "npc-zzj-zhangzhongjing": "npcs/npc-zzj-zhangzhongjing.png",
+    "npc-zzj-disciples": "npcs/npc-zzj-disciples.png",
+    "npc-zzj-villagers": "npcs/npc-zzj-villagers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 222, 200, 0)",
+      "midColor": "rgba(168, 152, 128, 0.20)",
+      "bottomColor": "rgba(96, 82, 66, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(238, 232, 216, 0.24)",
+    "mistTop": 362,
+    "items": [
+      {
+        "asset": "prop-zzj-far-hills",
+        "x": 640,
+        "y": 526,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.72,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-changsha-nanyang",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-zzj-midfar-clinic",
+          "x": 0,
+          "y": 562,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(92, 74, 52, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-zzj-herb-hearth",
+          "x": 420,
+          "y": 558,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 162, "ry": 10, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-zzj-zuotang-desk",
+          "x": 1660,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 212, "ry": 12, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-zzj-nanyang-yard",
+          "x": 3210,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.30 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "zzj-apprentices",
+          "patrolId": "zzj-apprentices",
+          "asset": "npc-zzj-apprentices",
+          "x": 870,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 9, "alpha": 0.34 }
+        },
+        {
+          "id": "zzj-zhangzhongjing",
+          "patrolId": "zzj-zhangzhongjing",
+          "asset": "npc-zzj-zhangzhongjing",
+          "x": 1660,
+          "y": 564,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 9, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -126,
+            "r": 115,
+            "color": "rgba(255, 224, 152, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "zzj-disciples",
+          "patrolId": "zzj-disciples",
+          "asset": "npc-zzj-disciples",
+          "x": 2720,
+          "y": 564,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.34 }
+        },
+        {
+          "id": "zzj-villagers",
+          "patrolId": "zzj-villagers",
+          "asset": "npc-zzj-villagers",
+          "x": 3560,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 9, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-citrus-branch",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "fg-zzj-citrus-steam",
+          "x": 3740,
+          "y": 176,
+          "scale": 0.68,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 226, 174, 0.05)",
+    "tintNight": "rgba(40, 36, 32, 0.12)",
+    "vignette": 0.14
+  }
+}

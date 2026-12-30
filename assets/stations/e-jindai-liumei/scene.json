@@ -1,0 +1,263 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "幼童留美",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 148,
+    "color": "rgba(244, 218, 174, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.36,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ytlm-far-estuary": "props/prop-ytlm-far-estuary.png",
+    "prop-ytlm-midfar-pier": "props/prop-ytlm-midfar-pier.png",
+    "prop-ytlm-farewell-shed": "props/prop-ytlm-farewell-shed.png",
+    "prop-ytlm-steamship": "props/prop-ytlm-steamship.png",
+    "prop-ytlm-pier-godown": "props/prop-ytlm-pier-godown.png",
+    "fg-ytlm-gulls": "props/fg-ytlm-gulls.png"
+  },
+  "npcs": {
+    "npc-ytlm-mothers": "npcs/npc-ytlm-mothers.png",
+    "npc-ytlm-boys": "npcs/npc-ytlm-boys.png",
+    "npc-ytlm-yungwing": "npcs/npc-ytlm-yungwing.png",
+    "npc-ytlm-wellwishers": "npcs/npc-ytlm-wellwishers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 214, 184, 0)",
+      "midColor": "rgba(148, 166, 182, 0.22)",
+      "bottomColor": "rgba(74, 88, 102, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(244, 226, 194, 0.26)",
+    "mistTop": 312,
+    "items": [
+      {
+        "asset": "prop-ytlm-far-estuary",
+        "x": 640,
+        "y": 496,
+        "scale": 0.36,
+        "anchorY": 1.0,
+        "alpha": 0.34,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-shiliuping-pier",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-ytlm-midfar-pier",
+          "x": 0,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(56, 68, 82, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ytlm-farewell-shed",
+          "x": 460,
+          "y": 558,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 170, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-ytlm-steamship",
+          "x": 2030,
+          "y": 558,
+          "scale": 0.64,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 300, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -18,
+            "y": -248,
+            "r": 150,
+            "color": "rgba(255, 224, 162, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-ytlm-pier-godown",
+          "x": 3020,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 192, "ry": 11, "alpha": 0.35 },
+          "glow": {
+            "x": -148,
+            "y": -236,
+            "r": 86,
+            "color": "rgba(255, 210, 128, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ytlm-mothers",
+          "patrolId": "ytlm-mothers",
+          "asset": "npc-ytlm-mothers",
+          "x": 860,
+          "y": 562,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ytlm-boys",
+          "patrolId": "ytlm-boys",
+          "asset": "npc-ytlm-boys",
+          "x": 1560,
+          "y": 562,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.2,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -118,
+            "r": 98,
+            "color": "rgba(255, 226, 160, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "ytlm-yungwing",
+          "patrolId": "ytlm-yungwing",
+          "asset": "npc-ytlm-yungwing",
+          "x": 2440,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -20,
+            "y": -148,
+            "r": 92,
+            "color": "rgba(255, 224, 156, 0.24)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "ytlm-wellwishers",
+          "patrolId": "ytlm-wellwishers",
+          "asset": "npc-ytlm-wellwishers",
+          "x": 3440,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-gulls-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-ytlm-gulls",
+          "x": -230,
+          "y": 595,
+          "scale": 0.46,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 178, 0.06)",
+    "tintNight": "rgba(32, 40, 56, 0.14)",
+    "vignette": 0.15
+  }
+}

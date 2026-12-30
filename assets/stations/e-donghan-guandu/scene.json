@@ -1,0 +1,311 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "09-donghan",
+  "title": "官渡之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 362,
+    "height": 168,
+    "color": "rgba(142, 132, 146, 0.22)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.48,
+      "speed": 0.44
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.50,
+      "density": 0.56,
+      "speed": 0.82
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-gd-far-yellowriver": "props/prop-gd-far-yellowriver.png",
+    "prop-gd-midfar-wuchao": "props/prop-gd-midfar-wuchao.png",
+    "prop-gd-supply-cart": "props/prop-gd-supply-cart.png",
+    "prop-gd-wuchao-granary": "props/prop-gd-wuchao-granary.png",
+    "prop-gd-yuanshao-tent": "props/prop-gd-yuanshao-tent.png",
+    "fg-gd-embers": "props/fg-gd-embers.png"
+  },
+  "npcs": {
+    "npc-gd-farmers": "npcs/npc-gd-farmers.png",
+    "npc-gd-caocao": "npcs/npc-gd-caocao.png",
+    "npc-gd-raiders": "npcs/npc-gd-raiders.png",
+    "npc-gd-yuanshao": "npcs/npc-gd-yuanshao.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(86, 76, 88, 0)",
+      "midColor": "rgba(62, 54, 62, 0.24)",
+      "bottomColor": "rgba(30, 28, 36, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.34,
+    "mistColor": "rgba(92, 96, 118, 0.28)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-gd-far-yellowriver",
+        "x": 640,
+        "y": 498,
+        "scale": 0.70,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-guandu-wuchao",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.76,
+      "items": [
+        {
+          "asset": "prop-gd-midfar-wuchao",
+          "x": 0,
+          "y": 542,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 128,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(28, 30, 44, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "gd-supply-cart",
+          "asset": "prop-gd-supply-cart",
+          "x": 420,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 150, "ry": 10, "alpha": 0.38 },
+          "glow": {
+            "x": -118,
+            "y": -132,
+            "r": 96,
+            "color": "rgba(255, 186, 88, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "id": "gd-wuchao-granary",
+          "asset": "prop-gd-wuchao-granary",
+          "x": 2790,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.42 },
+          "glow": [
+            {
+              "x": -96,
+              "y": -175,
+              "r": 185,
+              "color": "rgba(255, 138, 48, 0.46)",
+              "pulseAmp": 0.20,
+              "pulseFreq": 3.8
+            },
+            {
+              "x": 86,
+              "y": -165,
+              "r": 170,
+              "color": "rgba(255, 126, 44, 0.42)",
+              "pulseAmp": 0.18,
+              "pulseFreq": 3.3
+            }
+          ]
+        },
+        {
+          "id": "gd-yuanshao-tent",
+          "asset": "prop-gd-yuanshao-tent",
+          "x": 3540,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 12, "alpha": 0.40 },
+          "glow": [
+            {
+              "x": -110,
+              "y": -95,
+              "r": 110,
+              "color": "rgba(255, 148, 62, 0.34)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.8
+            },
+            {
+              "x": 105,
+              "y": -95,
+              "r": 110,
+              "color": "rgba(255, 148, 62, 0.34)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "gd-farmers",
+          "patrolId": "gd-farmers",
+          "asset": "npc-gd-farmers",
+          "x": 860,
+          "y": 560,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.5,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "gd-caocao",
+          "patrolId": "gd-caocao",
+          "asset": "npc-gd-caocao",
+          "x": 1580,
+          "y": 560,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 5,
+          "driftRange": 12,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": 60,
+            "y": -145,
+            "r": 110,
+            "color": "rgba(255, 162, 74, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 3.0
+          }
+        },
+        {
+          "id": "gd-raiders",
+          "patrolId": "gd-raiders",
+          "asset": "npc-gd-raiders",
+          "x": 2360,
+          "y": 560,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": -102,
+            "y": -208,
+            "r": 118,
+            "color": "rgba(255, 158, 56, 0.48)",
+            "pulseAmp": 0.22,
+            "pulseFreq": 4.4
+          }
+        },
+        {
+          "id": "gd-yuanshao",
+          "patrolId": "gd-yuanshao",
+          "asset": "npc-gd-yuanshao",
+          "x": 3220,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": -75,
+            "y": -140,
+            "r": 105,
+            "color": "rgba(255, 136, 56, 0.34)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-embers",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.78,
+      "items": [
+        {
+          "asset": "fg-gd-embers",
+          "x": 1245,
+          "y": 690,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "crimson-epic",
+      "strength": 0.64
+    },
+    "tint": "rgba(244, 146, 86, 0.05)",
+    "tintNight": "rgba(22, 26, 44, 0.16)",
+    "vignette": 0.20
+  }
+}

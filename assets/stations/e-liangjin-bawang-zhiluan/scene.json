@@ -1,0 +1,256 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "11-liangjin",
+  "title": "八王之乱",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(176, 174, 166, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.45,
+      "speed": 0.36
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.32,
+      "density": 0.34,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bwz-far-beiman": "props/prop-bwz-far-beiman.png",
+    "prop-bwz-midfar-luoyang": "props/prop-bwz-midfar-luoyang.png",
+    "prop-bwz-dry-road": "props/prop-bwz-dry-road.png",
+    "prop-bwz-palace-banquet": "props/prop-bwz-palace-banquet.png",
+    "prop-bwz-jinyong-banners": "props/prop-bwz-jinyong-banners.png",
+    "fg-bwz-autumnleaves": "props/fg-bwz-autumnleaves.png"
+  },
+  "npcs": {
+    "npc-bwz-refugees": "npcs/npc-bwz-refugees.png",
+    "npc-bwz-huijia": "npcs/npc-bwz-huijia.png",
+    "npc-bwz-princes": "npcs/npc-bwz-princes.png",
+    "npc-bwz-loyalists": "npcs/npc-bwz-loyalists.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(182, 178, 168, 0)",
+      "midColor": "rgba(126, 120, 110, 0.22)",
+      "bottomColor": "rgba(74, 70, 66, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(170, 174, 178, 0.24)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-bwz-far-beiman",
+        "x": 640,
+        "y": 496,
+        "scale": 0.58,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-luoyang-jinyong",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-bwz-midfar-luoyang",
+          "x": 120,
+          "y": 562,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 52, 46, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bwz-dry-road",
+          "x": 400,
+          "y": 562,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-bwz-palace-banquet",
+          "x": 1510,
+          "y": 560,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -76,
+            "y": -130,
+            "r": 112,
+            "color": "rgba(255, 212, 130, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-bwz-jinyong-banners",
+          "x": 2930,
+          "y": 562,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 184, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bwz-refugees",
+          "patrolId": "bwz-refugees",
+          "asset": "npc-bwz-refugees",
+          "x": 850,
+          "y": 566,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "bwz-huijia",
+          "patrolId": "bwz-huijia",
+          "asset": "npc-bwz-huijia",
+          "x": 1835,
+          "y": 566,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -24,
+            "y": -130,
+            "r": 88,
+            "color": "rgba(255, 214, 136, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "bwz-princes",
+          "patrolId": "bwz-princes",
+          "asset": "npc-bwz-princes",
+          "x": 2420,
+          "y": 566,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 4.0,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "bwz-loyalists",
+          "patrolId": "bwz-loyalists",
+          "asset": "npc-bwz-loyalists",
+          "x": 3340,
+          "y": 566,
+          "scale": 0.228,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumnleaves",
+      "zOrder": "foreground",
+      "parallax": 1.08,
+      "depthAlpha": 0.78,
+      "items": [
+        {
+          "asset": "fg-bwz-autumnleaves",
+          "x": 90,
+          "y": 644,
+          "scale": 0.48,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "ash-tragic",
+      "strength": 0.36
+    },
+    "tint": "rgba(148, 152, 144, 0.05)",
+    "tintNight": "rgba(28, 34, 44, 0.16)",
+    "vignette": 0.19
+  }
+}

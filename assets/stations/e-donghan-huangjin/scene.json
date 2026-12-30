@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "09-donghan",
+  "title": "黄巾起义",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(196, 174, 128, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.34,
+      "density": 0.52,
+      "speed": 0.56
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hjn-far-taihang": "props/prop-hjn-far-taihang.png",
+    "prop-hjn-midfar-plains": "props/prop-hjn-midfar-plains.png",
+    "prop-hjn-village-bowl": "props/prop-hjn-village-bowl.png",
+    "prop-hjn-julu-banner": "props/prop-hjn-julu-banner.png",
+    "prop-hjn-han-camp": "props/prop-hjn-han-camp.png",
+    "fg-hjn-yellow-dust": "props/fg-hjn-yellow-dust.png",
+    "fg-hjn-left-ribbon": "props/fg-hjn-left-ribbon.png",
+    "fg-hjn-right-pine": "props/fg-hjn-right-pine.png"
+  },
+  "npcs": {
+    "npc-hjn-peasants": "npcs/npc-hjn-peasants.png",
+    "npc-hjn-zhangjiao": "npcs/npc-hjn-zhangjiao.png",
+    "npc-hjn-huangfu": "npcs/npc-hjn-huangfu.png",
+    "npc-hjn-heroes": "npcs/npc-hjn-heroes.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 492,
+      "height": 68,
+      "topColor": "rgba(196, 174, 128, 0)",
+      "midColor": "rgba(154, 132, 96, 0.24)",
+      "bottomColor": "rgba(96, 82, 58, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(196, 176, 134, 0.26)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-hjn-far-taihang",
+        "x": 520,
+        "y": 510,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.40,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-plains-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-hjn-midfar-plains",
+          "x": 0,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 58, 36, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "hjn-village-bowl",
+          "asset": "prop-hjn-village-bowl",
+          "x": 400,
+          "y": 560,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 148, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "id": "hjn-julu-banner",
+          "asset": "prop-hjn-julu-banner",
+          "x": 1480,
+          "y": 560,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -64,
+            "y": -236,
+            "r": 165,
+            "color": "rgba(218, 174, 78, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "hjn-han-camp",
+          "asset": "prop-hjn-han-camp",
+          "x": 3045,
+          "y": 560,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hjn-peasants",
+          "patrolId": "hjn-peasants",
+          "asset": "npc-hjn-peasants",
+          "x": 855,
+          "y": 566,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "hjn-zhangjiao",
+          "patrolId": "hjn-zhangjiao",
+          "asset": "npc-hjn-zhangjiao",
+          "x": 1835,
+          "y": 566,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 74,
+            "y": -212,
+            "r": 120,
+            "color": "rgba(224, 180, 82, 0.28)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "id": "hjn-huangfu",
+          "patrolId": "hjn-huangfu",
+          "asset": "npc-hjn-huangfu",
+          "x": 2665,
+          "y": 566,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "hjn-heroes",
+          "patrolId": "hjn-heroes",
+          "asset": "npc-hjn-heroes",
+          "x": 3510,
+          "y": 566,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 128, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-yellow-dust",
+      "zOrder": "foreground",
+      "parallax": 1.0,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-hjn-left-ribbon",
+          "x": 115,
+          "y": 718,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "worldSpace": true,
+          "parallax": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-hjn-right-pine",
+          "x": 3790,
+          "y": 660,
+          "scale": 0.62,
+          "anchorY": 1.0,
+          "worldSpace": true,
+          "parallax": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-golden",
+    "tint": "rgba(218, 186, 118, 0.06)",
+    "tintNight": "rgba(42, 46, 56, 0.16)",
+    "vignette": 0.16
+  }
+}

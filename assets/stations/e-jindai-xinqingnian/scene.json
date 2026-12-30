@@ -1,0 +1,285 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "创办《新青年》",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 152,
+    "color": "rgba(242, 224, 188, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.34
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.28,
+      "density": 0.40,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-xqn-far-shikumen": "props/prop-xqn-far-shikumen.png",
+    "prop-xqn-midfar-yuyangli": "props/prop-xqn-midfar-yuyangli.png",
+    "prop-xqn-press-room": "props/prop-xqn-press-room.png",
+    "prop-xqn-editorial-house": "props/prop-xqn-editorial-house.png",
+    "prop-xqn-bookstall": "props/prop-xqn-bookstall.png",
+    "fg-xqn-morning-leaf": "props/fg-xqn-morning-leaf.png"
+  },
+  "npcs": {
+    "npc-xqn-typesetters": "npcs/npc-xqn-typesetters.png",
+    "npc-xqn-chenduxiu": "npcs/npc-xqn-chenduxiu.png",
+    "npc-xqn-editors-trio": "npcs/npc-xqn-editors-trio.png",
+    "npc-xqn-young-readers": "npcs/npc-xqn-young-readers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(186, 184, 180, 0)",
+      "midColor": "rgba(126, 128, 134, 0.20)",
+      "bottomColor": "rgba(74, 78, 86, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(244, 228, 198, 0.24)",
+    "mistTop": 318,
+    "items": [
+      {
+        "asset": "prop-xqn-far-shikumen",
+        "x": 520,
+        "y": 462,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yuyangli-shikumen",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "depthTint": "rgba(74, 88, 108, 0.06)",
+      "items": [
+        {
+          "asset": "prop-xqn-midfar-yuyangli",
+          "x": 0,
+          "y": 554,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 68, 82, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "xqn-press-room",
+          "asset": "prop-xqn-press-room",
+          "x": 520,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 190, "ry": 12, "alpha": 0.36 },
+          "glow": [
+            {
+              "x": 26,
+              "y": -190,
+              "r": 118,
+              "color": "rgba(255, 214, 132, 0.28)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.2
+            }
+          ]
+        },
+        {
+          "id": "xqn-editorial-house",
+          "asset": "prop-xqn-editorial-house",
+          "x": 1460,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 12, "alpha": 0.38 },
+          "glow": [
+            {
+              "x": -50,
+              "y": -165,
+              "r": 90,
+              "color": "rgba(255, 212, 128, 0.24)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 2.0
+            },
+            {
+              "x": 100,
+              "y": -82,
+              "r": 96,
+              "color": "rgba(255, 216, 122, 0.34)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.5
+            }
+          ]
+        },
+        {
+          "id": "xqn-bookstall",
+          "asset": "prop-xqn-bookstall",
+          "x": 3060,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "xqn-typesetters",
+          "patrolId": "xqn-typesetters",
+          "asset": "npc-xqn-typesetters",
+          "x": 805,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.5,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "xqn-chenduxiu",
+          "patrolId": "xqn-chenduxiu",
+          "asset": "npc-xqn-chenduxiu",
+          "x": 1665,
+          "y": 562,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 66, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 18,
+            "y": -132,
+            "r": 90,
+            "color": "rgba(255, 224, 146, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "xqn-editors-trio",
+          "patrolId": "xqn-editors-trio",
+          "asset": "npc-xqn-editors-trio",
+          "x": 2290,
+          "y": 564,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "xqn-young-readers",
+          "patrolId": "xqn-young-readers",
+          "asset": "npc-xqn-young-readers",
+          "x": 3395,
+          "y": 564,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 7,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-morning-leaf-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-xqn-morning-leaf",
+          "x": -115,
+          "y": 555,
+          "scale": 0.32,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-xqn-morning-leaf",
+          "x": 3545,
+          "y": 455,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(248, 214, 158, 0.06)",
+    "tintNight": "rgba(38, 48, 70, 0.14)",
+    "vignette": 0.16
+  }
+}

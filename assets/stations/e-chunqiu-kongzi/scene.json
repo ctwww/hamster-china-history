@@ -1,0 +1,235 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "05-chunqiu",
+  "title": "孔子周游列国",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-earth",
+  "horizonMist": {
+    "y": 366,
+    "height": 168,
+    "color": "rgba(232, 224, 206, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "petals",
+      "alpha": 0.34,
+      "density": 0.44,
+      "speed": 0.42
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.46,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-kz-far-taishan": "props/prop-kz-far-taishan.png",
+    "prop-kz-midfar-fields": "props/prop-kz-midfar-fields.png",
+    "prop-kz-city-gate": "props/prop-kz-city-gate.png",
+    "prop-kz-oxcart": "props/prop-kz-oxcart.png",
+    "prop-kz-apricot-tree": "props/prop-kz-apricot-tree.png",
+    "prop-kz-bamboo-scrolls": "props/prop-kz-bamboo-scrolls.png"
+  },
+  "npcs": {
+    "npc-kz-yanhui-zilu": "npcs/npc-kz-yanhui-zilu.png",
+    "npc-kz-confucius": "npcs/npc-kz-confucius.png",
+    "npc-kz-disciples": "npcs/npc-kz-disciples.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(228, 220, 202, 0)",
+      "midColor": "rgba(186, 174, 148, 0.22)",
+      "bottomColor": "rgba(132, 116, 90, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(224, 226, 214, 0.24)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-kz-far-taishan",
+        "x": 640,
+        "y": 526,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.82,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-chunqiu-fields",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.95,
+      "depthTint": "rgba(232, 224, 204, 0.06)",
+      "items": [
+        {
+          "asset": "prop-kz-midfar-fields",
+          "x": 0,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 54, 42, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-kz-city-gate",
+          "x": 310,
+          "y": 556,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 210, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-kz-oxcart",
+          "x": 820,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 180, "ry": 11, "alpha": 0.35 }
+        },
+        {
+          "asset": "prop-kz-apricot-tree",
+          "x": 1620,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 176, "ry": 13, "alpha": 0.35 },
+          "glow": {
+            "x": 40,
+            "y": -190,
+            "r": 185,
+            "color": "rgba(255, 232, 188, 0.22)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.4
+          }
+        },
+        {
+          "asset": "prop-kz-bamboo-scrolls",
+          "x": 2740,
+          "y": 560,
+          "scale": 0.215,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.34 },
+          "glow": {
+            "x": 0,
+            "y": -52,
+            "r": 95,
+            "color": "rgba(255, 228, 178, 0.20)",
+            "pulseAmp": 0.09,
+            "pulseFreq": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "kz-yanhui-zilu",
+          "patrolId": "kz-yanhui-zilu",
+          "asset": "npc-kz-yanhui-zilu",
+          "x": 1205,
+          "y": 560,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "kz-confucius",
+          "patrolId": "kz-confucius",
+          "asset": "npc-kz-confucius",
+          "x": 1860,
+          "y": 562,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.5,
+          "driftSpeed": 2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 9, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -100,
+            "r": 140,
+            "color": "rgba(255, 232, 186, 0.24)",
+            "pulseAmp": 0.09,
+            "pulseFreq": 1.4
+          }
+        },
+        {
+          "id": "kz-disciples",
+          "patrolId": "kz-disciples",
+          "asset": "npc-kz-disciples",
+          "x": 3320,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 168, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(248, 226, 188, 0.05)",
+    "tintNight": "rgba(42, 38, 48, 0.14)",
+    "vignette": 0.16
+  }
+}

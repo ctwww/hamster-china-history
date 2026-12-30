@@ -1,0 +1,252 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "05-chunqiu",
+  "title": "秦穆霸西戎",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 370,
+    "height": 164,
+    "color": "rgba(245, 218, 176, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "leaves",
+      "alpha": 0.34,
+      "density": 0.46,
+      "speed": 0.54
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.48
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bxr-far-longshan": "props/prop-bxr-far-longshan.png",
+    "prop-bxr-midfar-yongcheng": "props/prop-bxr-midfar-yongcheng.png",
+    "prop-bxr-pasture": "props/prop-bxr-pasture.png",
+    "prop-bxr-qin-altar": "props/prop-bxr-qin-altar.png",
+    "prop-bxr-chariot-drum": "props/prop-bxr-chariot-drum.png"
+  },
+  "npcs": {
+    "npc-bxr-herders": "npcs/npc-bxr-herders.png",
+    "npc-bxr-qinmu-advisors": "npcs/npc-bxr-qinmu-advisors.png",
+    "npc-bxr-zhou-envoy": "npcs/npc-bxr-zhou-envoy.png",
+    "npc-bxr-mengmingshi": "npcs/npc-bxr-mengmingshi.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(222, 198, 156, 0)",
+      "midColor": "rgba(196, 176, 142, 0.22)",
+      "bottomColor": "rgba(123, 106, 79, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(245, 222, 184, 0.28)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-bxr-far-longshan",
+        "x": 520,
+        "y": 530,
+        "scale": 0.40,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yongcheng-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.72,
+      "items": [
+        {
+          "asset": "prop-bxr-midfar-yongcheng",
+          "x": 0,
+          "y": 562,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 72,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(56, 42, 24, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bxr-pasture",
+          "x": 440,
+          "y": 558,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 220, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-bxr-qin-altar",
+          "x": 1520,
+          "y": 558,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 248, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -86,
+            "r": 120,
+            "color": "rgba(242, 192, 92, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "asset": "prop-bxr-chariot-drum",
+          "x": 3050,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 235, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -175,
+            "y": -140,
+            "r": 115,
+            "color": "rgba(244, 196, 98, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bxr-herders",
+          "patrolId": "bxr-herders",
+          "asset": "npc-bxr-herders",
+          "x": 910,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "bxr-qinmu-advisors",
+          "patrolId": "bxr-qinmu-advisors",
+          "asset": "npc-bxr-qinmu-advisors",
+          "x": 1960,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.8,
+          "driftRange": 7,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": -8,
+            "y": -136,
+            "r": 110,
+            "color": "rgba(245, 198, 96, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.5
+          }
+        },
+        {
+          "id": "bxr-zhou-envoy",
+          "patrolId": "bxr-zhou-envoy",
+          "asset": "npc-bxr-zhou-envoy",
+          "x": 2520,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.8,
+          "driftRange": 7,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -52,
+            "y": -132,
+            "r": 102,
+            "color": "rgba(248, 200, 86, 0.30)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "id": "bxr-mengmingshi",
+          "patrolId": "bxr-mengmingshi",
+          "asset": "npc-bxr-mengmingshi",
+          "x": 3510,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.4,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 204, 128, 0.05)",
+    "tintNight": "rgba(32, 38, 62, 0.16)",
+    "vignette": 0.18
+  }
+}

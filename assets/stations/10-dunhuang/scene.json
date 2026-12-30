@@ -1,0 +1,267 @@
+{
+  "version": 2,
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth",
+  "atmosphereExtras": "dust",
+  "horizonMist": {
+    "y": 376,
+    "height": 152,
+    "color": "rgba(244, 184, 108, 0.30)"
+  },
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.022,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-sanweishan-golden-far": "props/prop-sanweishan-golden-far.png",
+    "prop-dh-midfar-mingsha": "props/prop-dh-midfar-mingsha.png",
+    "prop-dh-pigment-table": "props/prop-dh-pigment-table.png",
+    "prop-mogao-first-cave": "props/prop-mogao-first-cave.png",
+    "prop-dh-mural-deer-apsara": "props/prop-dh-mural-deer-apsara.png",
+    "prop-dh-clay-buddha-niche": "props/prop-dh-clay-buddha-niche.png",
+    "prop-dh-silk-road-camels": "props/prop-dh-silk-road-camels.png",
+    "prop-dh-stone-gate-huayang": "props/prop-dh-stone-gate-huayang.png"
+  },
+  "npcs": {
+    "npc-dh-painters-sculptor": "npcs/npc-dh-painters-sculptor.png",
+    "npc-dh-mason-lamp": "npcs/npc-dh-mason-lamp.png",
+    "npc-dh-lezun-faliang": "npcs/npc-dh-lezun-faliang.png",
+    "npc-dh-multiethnic-donors": "npcs/npc-dh-multiethnic-donors.png",
+    "npc-dh-pipa-girl-child": "npcs/npc-dh-pipa-girl-child.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "../../shared/grounding/ground-desert-stone-ridge.png",
+      "y": 554,
+      "height": 86,
+      "parallax": 1.0,
+      "alpha": 0.88,
+      "seamlessBlend": 72,
+      "tint": "rgba(86, 52, 28, 0.20)"
+    },
+    "baseMist": {
+      "y": 484,
+      "height": 74,
+      "topColor": "rgba(244, 186, 110, 0)",
+      "midColor": "rgba(182, 118, 62, 0.24)",
+      "bottomColor": "rgba(76, 44, 24, 0.46)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "alpha": 0.56,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(246, 198, 124, 0.26)",
+    "mistTop": 340,
+    "items": [
+        {
+          "asset": "prop-sanweishan-golden-far",
+          "x": 520,
+          "y": 538,
+          "scale": 0.21,
+          "anchorX": 0.5,
+          "anchorY": 1.0,
+          "alpha": 0.44,
+          "tile": true
+        }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-mingsha-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-dh-midfar-mingsha",
+          "x": 0,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 34, 18, 0.08)",
+      "depthAlpha": 0.98,
+      "items": [
+        {
+          "asset": "prop-dh-pigment-table",
+          "x": 180,
+          "y": 556,
+          "scale": 0.21,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 145, "ry": 12, "alpha": 0.34 },
+          "glow": { "x": 0, "y": -110, "r": 165, "color": "rgba(255, 202, 118, 0.24)", "pulseAmp": 0.10, "pulseFreq": 2.0 }
+        },
+        {
+          "asset": "prop-mogao-first-cave",
+          "x": 1090,
+          "y": 554,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 56,
+          "clearHedgeFront": { "widthRatio": 0.62, "feather": 36 },
+          "shadow": { "rx": 240, "ry": 15, "alpha": 0.38 },
+          "glow": [
+            { "x": 12, "y": -140, "r": 230, "color": "rgba(255, 198, 96, 0.44)", "pulseAmp": 0.16, "pulseFreq": 2.4 },
+            { "x": 10, "y": -250, "r": 195, "color": "rgba(255, 182, 92, 0.30)", "pulseAmp": 0.14, "pulseFreq": 2.9, "minParam": 0.15 }
+          ]
+        },
+        {
+          "asset": "prop-dh-mural-deer-apsara",
+          "x": 1880,
+          "y": 555,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "shadow": { "rx": 175, "ry": 14, "alpha": 0.36 },
+          "glow": { "x": 0, "y": -140, "r": 210, "color": "rgba(118, 198, 184, 0.24)", "pulseAmp": 0.12, "pulseFreq": 2.2 }
+        },
+        {
+          "asset": "prop-dh-clay-buddha-niche",
+          "x": 2280,
+          "y": 555,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "shadow": { "rx": 100, "ry": 12, "alpha": 0.36 },
+          "glow": [
+            { "x": 0, "y": -42, "r": 150, "color": "rgba(255, 202, 102, 0.42)", "pulseAmp": 0.16, "pulseFreq": 2.6 },
+            { "x": 0, "y": -165, "r": 195, "color": "rgba(255, 196, 112, 0.28)", "pulseAmp": 0.12, "pulseFreq": 2.2, "minParam": 0.15 }
+          ]
+        },
+        {
+          "asset": "prop-dh-silk-road-camels",
+          "x": 3020,
+          "y": 555,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "edgeFeather": 38,
+          "shadow": { "rx": 195, "ry": 14, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-dh-stone-gate-huayang",
+          "x": 3650,
+          "y": 554,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 52,
+          "clearHedgeFront": { "widthRatio": 0.60, "feather": 34 },
+          "shadow": { "rx": 235, "ry": 15, "alpha": 0.38 },
+          "glow": { "x": 80, "y": -220, "r": 240, "color": "rgba(255, 196, 98, 0.34)", "pulseAmp": 0.14, "pulseFreq": 2.3 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "dh-painters-sculptor",
+          "patrolId": "dh-painters-sculptor",
+          "asset": "npc-dh-painters-sculptor",
+          "x": 450,
+          "y": 560,
+          "scale": 0.229,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 },
+          "glow": { "x": 18, "y": -92, "r": 125, "color": "rgba(112, 198, 174, 0.20)", "pulseAmp": 0.10, "pulseFreq": 2.1 }
+        },
+        {
+          "id": "dh-mason-lamp",
+          "patrolId": "dh-mason-lamp",
+          "asset": "npc-dh-mason-lamp",
+          "x": 820,
+          "y": 560,
+          "scale": 0.218,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.9,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 56, "ry": 8, "alpha": 0.36 },
+          "glow": { "x": 54, "y": -146, "r": 120, "color": "rgba(255, 204, 108, 0.34)", "pulseAmp": 0.14, "pulseFreq": 2.7 }
+        },
+        {
+          "id": "dh-lezun-faliang",
+          "patrolId": "dh-lezun-faliang",
+          "asset": "npc-dh-lezun-faliang",
+          "x": 1480,
+          "y": 560,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 72, "ry": 8, "alpha": 0.36 },
+          "glow": { "x": 42, "y": -175, "r": 210, "color": "rgba(255, 206, 114, 0.34)", "pulseAmp": 0.14, "pulseFreq": 2.5 }
+        },
+        {
+          "id": "dh-multiethnic-donors",
+          "patrolId": "dh-multiethnic-donors",
+          "asset": "npc-dh-multiethnic-donors",
+          "x": 2680,
+          "y": 560,
+          "scale": 0.222,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "dh-pipa-girl-child",
+          "patrolId": "dh-pipa-girl-child",
+          "asset": "npc-dh-pipa-girl-child",
+          "x": 3340,
+          "y": 560,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 3.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 68, "ry": 8, "alpha": 0.36 },
+          "glow": { "x": 24, "y": -86, "r": 92, "color": "rgba(255, 206, 112, 0.32)", "pulseAmp": 0.12, "pulseFreq": 2.6 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 204, 132, 0.06)",
+    "tintNight": "rgba(182, 108, 52, 0.10)",
+    "vignette": 0.20
+  }
+}

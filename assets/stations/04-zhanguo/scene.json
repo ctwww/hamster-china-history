@@ -1,0 +1,492 @@
+{
+  "version": 2,
+  "panoramaWidth": 6400,
+  "farParallax": 0.22,
+  "roadTheme": "earth",
+  "atmosphereExtras": "mist",
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.025,
+    "seamlessBlend": 140,
+    "heightRatio": 1,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "horizonMist": {
+    "y": 372,
+    "height": 152,
+    "color": "rgba(226, 228, 214, 0.28)"
+  },
+  "props": {
+    "prop-zg-midfar-linzi": "props/prop-zg-midfar-linzi.png",
+    "prop-bamboo-bookstall": "props/prop-bamboo-bookstall.png",
+    "prop-sword-bronze": "props/prop-sword-bronze.png",
+    "prop-zeng-bianzhong": "props/prop-zeng-bianzhong.png",
+    "prop-iron-plow": "props/prop-iron-plow.png",
+    "prop-shangyang-fangsheng": "props/prop-shangyang-fangsheng.png",
+    "prop-jixia-academy-hall": "props/prop-jixia-academy-hall.png",
+    "prop-zongheng-table": "props/prop-zongheng-table.png",
+    "prop-sages-screen": "props/prop-sages-screen.png",
+    "prop-dujiangyan-sluice": "props/prop-dujiangyan-sluice.png",
+    "prop-linzi-pine-gate": "props/prop-linzi-pine-gate.png"
+  },
+  "npcs": {
+    "npc-linzi-citizens": "npcs/npc-linzi-citizens.png",
+    "npc-artisans-merchants": "npcs/npc-artisans-merchants.png",
+    "npc-mengzi-disciples": "npcs/npc-mengzi-disciples.png",
+    "npc-xunzi-masters": "npcs/npc-xunzi-masters.png",
+    "npc-libing-engineer": "npcs/npc-libing-engineer.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "../../shared/grounding/ground-ancient-wall.png",
+      "y": 554,
+      "height": 116,
+      "parallax": 1,
+      "alpha": 0.56,
+      "seamlessBlend": 72,
+      "tint": "rgba(68, 74, 62, 0.08)"
+    },
+    "hedge": {
+      "src": "../../shared/grounding/ground-ancient-hedge.png",
+      "y": 558,
+      "height": 50,
+      "parallax": 1,
+      "alpha": 0.90,
+      "seamlessBlend": 64,
+      "tint": "rgba(52, 64, 48, 0.08)"
+    },
+    "baseMist": {
+      "y": 486,
+      "height": 70,
+      "topColor": "rgba(226, 232, 226, 0)",
+      "midColor": "rgba(196, 212, 206, 0.14)",
+      "bottomColor": "rgba(96, 102, 84, 0.22)"
+    }
+  },
+  "layers": [
+    {
+      "id": "midfar-linzi-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.62,
+      "depthTint": "rgba(198, 218, 222, 0.28)",
+      "items": [
+        {
+          "asset": "prop-zg-midfar-linzi",
+          "x": 0,
+          "y": 560,
+          "scale": 0.365,
+          "anchorY": 1,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthAlpha": 1.0,
+      "items": [
+        {
+          "asset": "prop-bamboo-bookstall",
+          "x": 820,
+          "y": 556,
+          "scale": 0.205,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.48,
+            "feather": 24
+          },
+          "shadow": {
+            "rx": 106,
+            "ry": 9,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": 0,
+            "y": -95,
+            "r": 130,
+            "color": "rgba(255, 228, 168, 0.22)",
+            "pulseAmp": 0.1,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-sword-bronze",
+          "x": 1140,
+          "y": 555,
+          "scale": 0.205,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.48,
+            "feather": 24
+          },
+          "shadow": {
+            "rx": 108,
+            "ry": 10,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -100,
+            "r": 145,
+            "color": "rgba(218, 242, 232, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "asset": "prop-zeng-bianzhong",
+          "x": 1960,
+          "y": 555,
+          "scale": 0.282,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.54,
+            "feather": 30
+          },
+          "shadow": {
+            "rx": 150,
+            "ry": 12,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 0,
+            "y": -148,
+            "r": 190,
+            "color": "rgba(255, 222, 146, 0.28)",
+            "pulseAmp": 0.13,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "asset": "prop-iron-plow",
+          "x": 2380,
+          "y": 555,
+          "scale": 0.245,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.50,
+            "feather": 26
+          },
+          "shadow": {
+            "rx": 124,
+            "ry": 10,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -115,
+            "r": 148,
+            "color": "rgba(255, 218, 146, 0.22)",
+            "pulseAmp": 0.1,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-shangyang-fangsheng",
+          "x": 2780,
+          "y": 555,
+          "scale": 0.264,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.52,
+            "feather": 28
+          },
+          "shadow": {
+            "rx": 136,
+            "ry": 12,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": -28,
+            "y": -145,
+            "r": 165,
+            "color": "rgba(255, 216, 138, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        },
+        {
+          "asset": "prop-jixia-academy-hall",
+          "x": 3620,
+          "y": 556,
+          "scale": 0.472,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.58,
+            "feather": 38
+          },
+          "shadow": {
+            "rx": 310,
+            "ry": 15,
+            "alpha": 0.36
+          },
+          "glow": [
+            {
+              "x": -80,
+              "y": -175,
+              "r": 210,
+              "color": "rgba(255, 232, 168, 0.26)",
+              "pulseAmp": 0.1,
+              "pulseFreq": 2.1
+            },
+            {
+              "x": 80,
+              "y": -170,
+              "r": 210,
+              "color": "rgba(216, 240, 232, 0.22)",
+              "pulseAmp": 0.1,
+              "pulseFreq": 2.4
+            }
+          ]
+        },
+        {
+          "asset": "prop-zongheng-table",
+          "x": 4460,
+          "y": 555,
+          "scale": 0.205,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.50,
+            "feather": 24
+          },
+          "shadow": {
+            "rx": 112,
+            "ry": 10,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -135,
+            "r": 155,
+            "color": "rgba(255, 224, 152, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "asset": "prop-sages-screen",
+          "x": 4880,
+          "y": 555,
+          "scale": 0.295,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.56,
+            "feather": 30
+          },
+          "shadow": {
+            "rx": 172,
+            "ry": 12,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 0,
+            "y": -145,
+            "r": 200,
+            "color": "rgba(232, 242, 214, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "asset": "prop-dujiangyan-sluice",
+          "x": 5400,
+          "y": 556,
+          "scale": 0.286,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.56,
+            "feather": 36
+          },
+          "shadow": {
+            "rx": 218,
+            "ry": 14,
+            "alpha": 0.34
+          },
+          "glow": [
+            {
+              "x": -60,
+              "y": -90,
+              "r": 185,
+              "color": "rgba(188, 238, 232, 0.24)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.2
+            },
+            {
+              "x": 85,
+              "y": -160,
+              "r": 170,
+              "color": "rgba(255, 228, 162, 0.24)",
+              "pulseAmp": 0.11,
+              "pulseFreq": 2.4
+            }
+          ]
+        },
+        {
+          "asset": "prop-linzi-pine-gate",
+          "x": 6260,
+          "y": 555,
+          "scale": 0.288,
+          "anchorY": 1,
+          "clearHedgeFront": {
+            "widthRatio": 0.50,
+            "feather": 32
+          },
+          "shadow": {
+            "rx": 156,
+            "ry": 13,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": 0,
+            "y": -155,
+            "r": 175,
+            "color": "rgba(226, 242, 212, 0.20)",
+            "pulseAmp": 0.1,
+            "pulseFreq": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "linzi-citizens",
+          "patrolId": "linzi-citizens",
+          "asset": "npc-linzi-citizens",
+          "x": 380,
+          "y": 560,
+          "scale": 0.237,
+          "anchorY": 1,
+          "bobAmp": 1.3,
+          "bobFreq": 2.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 78,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "artisans-merchants",
+          "patrolId": "artisans-merchants",
+          "asset": "npc-artisans-merchants",
+          "x": 1520,
+          "y": 560,
+          "scale": 0.225,
+          "anchorY": 1,
+          "bobAmp": 1.5,
+          "bobFreq": 2.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 118,
+            "ry": 9,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "mengzi-disciples",
+          "patrolId": "mengzi-disciples",
+          "asset": "npc-mengzi-disciples",
+          "x": 3220,
+          "y": 560,
+          "scale": 0.217,
+          "anchorY": 1,
+          "bobAmp": 1.8,
+          "bobFreq": 2.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 2.4,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 94,
+            "ry": 9,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 18,
+            "y": -145,
+            "r": 165,
+            "color": "rgba(255, 232, 168, 0.24)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "xunzi-masters",
+          "patrolId": "xunzi-masters",
+          "asset": "npc-xunzi-masters",
+          "x": 4080,
+          "y": 560,
+          "scale": 0.238,
+          "anchorY": 1,
+          "flipX": true,
+          "bobAmp": 1.5,
+          "bobFreq": 2.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 3.6,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 136,
+            "ry": 9,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": -18,
+            "y": -145,
+            "r": 175,
+            "color": "rgba(220, 240, 232, 0.24)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "libing-engineer",
+          "patrolId": "libing-engineer",
+          "asset": "npc-libing-engineer",
+          "x": 5860,
+          "y": 560,
+          "scale": 0.224,
+          "anchorY": 1,
+          "bobAmp": 1.4,
+          "bobFreq": 2.1,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 4.8,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 106,
+            "ry": 9,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -135,
+            "r": 165,
+            "color": "rgba(198, 238, 228, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "celadon-mist",
+    "tint": "rgba(220, 234, 226, 0.04)",
+    "tintNight": "rgba(92, 68, 52, 0.14)",
+    "vignette": 0.16
+  }
+}

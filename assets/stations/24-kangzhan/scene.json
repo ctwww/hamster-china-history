@@ -1,0 +1,474 @@
+{
+  "version": 2,
+  "panoramaWidth": 6400,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 384,
+    "height": 146,
+    "color": "rgba(110, 68, 52, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "sparks",
+      "alpha": 0.65,
+      "density": 0.85
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.44,
+      "density": 0.65
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-kz-midfar-horizon": "props/prop-kz-midfar-horizon.png",
+    "prop-lugou-wanping": "props/prop-lugou-wanping.png",
+    "prop-greatwall-battle": "props/prop-greatwall-battle.png",
+    "prop-lianda-hut": "props/prop-lianda-hut.png",
+    "prop-yanan-caves": "props/prop-yanan-caves.png",
+    "prop-yanan-desk": "props/prop-yanan-desk.png",
+    "prop-1945-victory-arch": "props/prop-1945-victory-arch.png"
+  },
+  "npcs": {
+    "npc-lugou-defenders": "npcs/npc-lugou-defenders.png",
+    "npc-guerrilla-resistance": "npcs/npc-guerrilla-resistance.png",
+    "npc-lianda-trek": "npcs/npc-lianda-trek.png",
+    "npc-yanan-crowd": "npcs/npc-yanan-crowd.png",
+    "npc-victory-crowd": "npcs/npc-victory-crowd.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "./assets/shared/grounding/ground-desert-stone-ridge.png",
+      "y": 554,
+      "height": 98,
+      "parallax": 1.0,
+      "alpha": 0.86,
+      "seamlessBlend": 72,
+      "tint": "rgba(42, 30, 26, 0.24)"
+    },
+    "baseMist": {
+      "y": 488,
+      "height": 70,
+      "topColor": "rgba(116, 72, 54, 0)",
+      "midColor": "rgba(86, 52, 42, 0.24)",
+      "bottomColor": "rgba(44, 28, 24, 0.48)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": true,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(242, 198, 138, 0.26)",
+    "mistTop": 360
+  },
+  "layers": [
+    {
+      "id": "midfar-kangzhan-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.54,
+      "items": [
+        {
+          "asset": "prop-kz-midfar-horizon",
+          "x": 0,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ],
+      "depthTint": "rgba(232, 206, 174, 0.16)"
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(52, 36, 28, 0.10)",
+      "depthAlpha": 0.97,
+      "items": [
+        {
+          "asset": "prop-lugou-wanping",
+          "x": 380,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 40,
+          "clearHedgeFront": {
+            "widthRatio": 0.5,
+            "feather": 26
+          },
+          "shadow": {
+            "rx": 205,
+            "ry": 14,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 75,
+            "y": -45,
+            "r": 125,
+            "color": "rgba(255, 186, 98, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "asset": "prop-greatwall-battle",
+          "x": 1620,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 54,
+          "clearHedgeFront": {
+            "widthRatio": 0.52,
+            "feather": 32
+          },
+          "shadow": {
+            "rx": 240,
+            "ry": 15,
+            "alpha": 0.4
+          },
+          "glow": [
+            {
+              "x": 115,
+              "y": -180,
+              "r": 165,
+              "color": "rgba(255, 206, 120, 0.32)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.5
+            },
+            {
+              "x": -85,
+              "y": -260,
+              "r": 160,
+              "color": "rgba(255, 174, 96, 0.24)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.2
+            }
+          ]
+        },
+        {
+          "asset": "prop-lianda-hut",
+          "x": 2860,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "clearHedgeFront": {
+            "widthRatio": 0.5,
+            "feather": 30
+          },
+          "shadow": {
+            "rx": 205,
+            "ry": 14,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 170,
+            "y": -125,
+            "r": 125,
+            "color": "rgba(255, 214, 128, 0.42)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "asset": "prop-yanan-caves",
+          "x": 4160,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 56,
+          "clearHedgeFront": {
+            "widthRatio": 0.52,
+            "feather": 34
+          },
+          "shadow": {
+            "rx": 265,
+            "ry": 16,
+            "alpha": 0.4
+          },
+          "glow": [
+            {
+              "x": 0,
+              "y": -360,
+              "r": 215,
+              "color": "rgba(255, 220, 142, 0.36)",
+              "pulseAmp": 0.13,
+              "pulseFreq": 2.2
+            },
+            {
+              "x": -165,
+              "y": -78,
+              "r": 115,
+              "color": "rgba(255, 198, 106, 0.44)",
+              "pulseAmp": 0.15,
+              "pulseFreq": 2.7
+            },
+            {
+              "x": 0,
+              "y": -78,
+              "r": 118,
+              "color": "rgba(255, 202, 110, 0.46)",
+              "pulseAmp": 0.15,
+              "pulseFreq": 2.9
+            },
+            {
+              "x": 165,
+              "y": -78,
+              "r": 115,
+              "color": "rgba(255, 198, 106, 0.44)",
+              "pulseAmp": 0.15,
+              "pulseFreq": 2.6
+            }
+          ]
+        },
+        {
+          "asset": "prop-yanan-desk",
+          "x": 4600,
+          "y": 558,
+          "scale": 0.125,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 84,
+            "ry": 9,
+            "alpha": 0.36
+          },
+          "glow": [
+            {
+              "x": -38,
+              "y": -82,
+              "r": 115,
+              "color": "rgba(255, 212, 120, 0.50)",
+              "pulseAmp": 0.16,
+              "pulseFreq": 2.5
+            },
+            {
+              "x": -38,
+              "y": -96,
+              "r": 65,
+              "color": "rgba(255, 232, 162, 0.42)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.2
+            }
+          ]
+        },
+        {
+          "asset": "prop-1945-victory-arch",
+          "x": 5520,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 52,
+          "depthTint": "rgba(255, 224, 156, 0.05)",
+          "clearHedgeFront": {
+            "widthRatio": 0.52,
+            "feather": 34
+          },
+          "shadow": {
+            "rx": 255,
+            "ry": 15,
+            "alpha": 0.38
+          },
+          "glow": [
+            {
+              "x": -215,
+              "y": -170,
+              "r": 120,
+              "color": "rgba(255, 182, 92, 0.40)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.5
+            },
+            {
+              "x": 215,
+              "y": -170,
+              "r": 120,
+              "color": "rgba(255, 182, 92, 0.40)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.5
+            },
+            {
+              "x": 0,
+              "y": -295,
+              "r": 195,
+              "color": "rgba(255, 232, 154, 0.42)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "kangzhan-lugou-defenders",
+          "patrolId": "kangzhan-lugou-defenders",
+          "asset": "npc-lugou-defenders",
+          "x": 900,
+          "y": 560,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 84,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 28,
+            "y": -175,
+            "r": 185,
+            "color": "rgba(255, 214, 138, 0.28)",
+            "pulseAmp": 0.13,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "kangzhan-guerrilla-resistance",
+          "patrolId": "kangzhan-guerrilla-resistance",
+          "asset": "npc-guerrilla-resistance",
+          "x": 2160,
+          "y": 560,
+          "scale": 0.228,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 92,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 45,
+            "y": -165,
+            "r": 195,
+            "color": "rgba(255, 214, 140, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "kangzhan-lianda-trek",
+          "patrolId": "kangzhan-lianda-trek",
+          "asset": "npc-lianda-trek",
+          "x": 3460,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 72,
+            "ry": 8,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -145,
+            "r": 185,
+            "color": "rgba(255, 220, 148, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "kangzhan-yanan-crowd",
+          "patrolId": "kangzhan-yanan-crowd",
+          "asset": "npc-yanan-crowd",
+          "x": 4940,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 88,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": [
+            {
+              "x": -55,
+              "y": -195,
+              "r": 145,
+              "color": "rgba(255, 220, 146, 0.28)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.4
+            },
+            {
+              "x": 92,
+              "y": -170,
+              "r": 125,
+              "color": "rgba(255, 166, 84, 0.36)",
+              "pulseAmp": 0.18,
+              "pulseFreq": 3.2
+            }
+          ]
+        },
+        {
+          "id": "kangzhan-victory-crowd",
+          "patrolId": "kangzhan-victory-crowd",
+          "asset": "npc-victory-crowd",
+          "x": 6040,
+          "y": 560,
+          "scale": 0.23,
+          "anchorY": 1.0,
+          "bobAmp": 1.8,
+          "bobFreq": 2.7,
+          "driftSpeed": 12,
+          "driftRange": 60,
+          "pauseSec": 2.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 124,
+            "ry": 10,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 0,
+            "y": -155,
+            "r": 245,
+            "color": "rgba(255, 228, 154, 0.36)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 214, 148, 0.05)",
+    "tintNight": "rgba(52, 34, 28, 0.14)",
+    "vignette": 0.18
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "虎门销烟",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 382,
+    "height": 152,
+    "color": "rgba(218, 232, 236, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.36,
+      "density": 0.56,
+      "speed": 0.52
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.45,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hm-far-estuary": "props/prop-hm-far-estuary.png",
+    "prop-hm-midfar-coast": "props/prop-hm-midfar-coast.png",
+    "prop-hm-fort-dais": "props/prop-hm-fort-dais.png",
+    "prop-hm-pool-sluice": "props/prop-hm-pool-sluice.png",
+    "prop-hm-sea-banners": "props/prop-hm-sea-banners.png"
+  },
+  "npcs": {
+    "npc-hm-linzexu": "npcs/npc-hm-linzexu.png",
+    "npc-hm-workers": "npcs/npc-hm-workers.png",
+    "npc-hm-citizens": "npcs/npc-hm-citizens.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(207, 195, 170, 0)",
+      "midColor": "rgba(164, 150, 126, 0.20)",
+      "bottomColor": "rgba(104, 92, 74, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(196, 218, 226, 0.24)",
+    "mistTop": 368,
+    "items": [
+      {
+        "asset": "prop-hm-far-estuary",
+        "x": 380,
+        "y": 486,
+        "scale": 0.78,
+        "anchorY": 1.0,
+        "alpha": 0.80,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-humen-coast",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.82,
+      "depthTint": "rgba(182, 206, 218, 0.14)",
+      "items": [
+        {
+          "asset": "prop-hm-midfar-coast",
+          "x": 0,
+          "y": 554,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 52, 58, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "humen-fort-dais",
+          "asset": "prop-hm-fort-dais",
+          "x": 560,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "id": "humen-pool-sluice",
+          "asset": "prop-hm-pool-sluice",
+          "x": 1920,
+          "y": 556,
+          "scale": 0.405,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "shadow": { "rx": 192, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -18,
+            "y": -225,
+            "r": 170,
+            "color": "rgba(248, 250, 246, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "humen-sea-banners",
+          "asset": "prop-hm-sea-banners",
+          "x": 3310,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 34,
+          "shadow": { "rx": 184, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hm-linzexu",
+          "patrolId": "hm-linzexu",
+          "asset": "npc-hm-linzexu",
+          "x": 615,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "hm-workers",
+          "patrolId": "hm-workers",
+          "asset": "npc-hm-workers",
+          "x": 1935,
+          "y": 566,
+          "scale": 0.264,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 5,
+          "driftRange": 12,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "hm-citizens",
+          "patrolId": "hm-citizens",
+          "asset": "npc-hm-citizens",
+          "x": 3255,
+          "y": 566,
+          "scale": 0.260,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 178, 0.05)",
+    "tintNight": "rgba(34, 44, 56, 0.14)",
+    "vignette": 0.18
+  }
+}

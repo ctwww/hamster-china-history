@@ -1,0 +1,283 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "设京师同文馆",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 364,
+    "height": 156,
+    "color": "rgba(244, 232, 206, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.34
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.16,
+      "density": 0.36,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-twg-far-beijing": "props/prop-twg-far-beijing.png",
+    "prop-twg-midfar-zongli": "props/prop-twg-midfar-zongli.png",
+    "prop-twg-hutong-gate": "props/prop-twg-hutong-gate.png",
+    "prop-twg-classroom": "props/prop-twg-classroom.png",
+    "prop-twg-translation-desk": "props/prop-twg-translation-desk.png",
+    "fg-twg-sunbeam": "props/fg-twg-sunbeam.png"
+  },
+  "npcs": {
+    "npc-twg-hutong-folk": "npcs/npc-twg-hutong-folk.png",
+    "npc-twg-yixin-teachers": "npcs/npc-twg-yixin-teachers.png",
+    "npc-twg-students": "npcs/npc-twg-students.png",
+    "npc-twg-translators": "npcs/npc-twg-translators.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 220, 196, 0)",
+      "midColor": "rgba(176, 158, 134, 0.18)",
+      "bottomColor": "rgba(104, 92, 78, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(210, 224, 234, 0.26)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-twg-far-beijing",
+        "x": 640,
+        "y": 444,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-zongli-tongwenguan",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "depthTint": "rgba(232, 224, 206, 0.06)",
+      "items": [
+        {
+          "asset": "prop-twg-midfar-zongli",
+          "x": 0,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 52, 46, 0.03)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "twg-hutong-gate",
+          "asset": "prop-twg-hutong-gate",
+          "x": 460,
+          "y": 560,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 192, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "id": "twg-classroom",
+          "asset": "prop-twg-classroom",
+          "x": 1940,
+          "y": 560,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.36 },
+          "glow": [
+            {
+              "x": 0,
+              "y": -152,
+              "r": 160,
+              "color": "rgba(255, 232, 174, 0.24)",
+              "pulseAmp": 0.08,
+              "pulseFreq": 1.8
+            },
+            {
+              "x": -90,
+              "y": -48,
+              "r": 84,
+              "color": "rgba(255, 212, 132, 0.22)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.2
+            }
+          ]
+        },
+        {
+          "id": "twg-translation-desk",
+          "asset": "prop-twg-translation-desk",
+          "x": 2960,
+          "y": 560,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": 42,
+            "y": -82,
+            "r": 118,
+            "color": "rgba(255, 224, 148, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "twg-hutong-folk",
+          "patrolId": "twg-hutong-folk",
+          "asset": "npc-twg-hutong-folk",
+          "x": 880,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "twg-yixin-teachers",
+          "patrolId": "twg-yixin-teachers",
+          "asset": "npc-twg-yixin-teachers",
+          "x": 1520,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 14,
+            "y": -132,
+            "r": 96,
+            "color": "rgba(255, 230, 162, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "twg-students",
+          "patrolId": "twg-students",
+          "asset": "npc-twg-students",
+          "x": 2440,
+          "y": 564,
+          "scale": 0.288,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.5,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "twg-translators",
+          "patrolId": "twg-translators",
+          "asset": "npc-twg-translators",
+          "x": 3400,
+          "y": 564,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-sunbeam-frame",
+      "zOrder": "foreground",
+      "parallax": 1.08,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-twg-sunbeam",
+          "x": 240,
+          "y": 588,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "warm-dawn",
+      "strength": 0.36,
+      "multiply": "rgba(236, 238, 232, 0.03)",
+      "softLight": "rgba(255, 234, 184, 0.08)",
+      "screen": "rgba(252, 246, 232, 0.03)",
+      "saturation": 1.06,
+      "contrast": 1.03
+    },
+    "tint": "rgba(255, 230, 178, 0.04)",
+    "tintNight": "rgba(38, 42, 54, 0.14)",
+    "vignette": 0.15
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "05-chunqiu",
+  "title": "邲之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 362,
+    "height": 172,
+    "color": "rgba(220, 198, 158, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.62
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.46
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bi-far-yellowriver": "props/prop-bi-far-yellowriver.png",
+    "prop-bi-midfar-crossing": "props/prop-bi-midfar-crossing.png",
+    "prop-bi-chu-drums": "props/prop-bi-chu-drums.png",
+    "prop-bi-jin-chariot": "props/prop-bi-jin-chariot.png",
+    "prop-bi-ferry-boat": "props/prop-bi-ferry-boat.png",
+    "fg-bi-reeds": "props/fg-bi-reeds.png"
+  },
+  "npcs": {
+    "npc-bi-chu-command": "npcs/npc-bi-chu-command.png",
+    "npc-bi-jin-generals": "npcs/npc-bi-jin-generals.png",
+    "npc-bi-boatman": "npcs/npc-bi-boatman.png",
+    "npc-bi-jin-vanguard": "npcs/npc-bi-jin-vanguard.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(188, 176, 153, 0)",
+      "midColor": "rgba(136, 122, 98, 0.22)",
+      "bottomColor": "rgba(84, 74, 58, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(218, 198, 162, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-bi-far-yellowriver",
+        "x": 620,
+        "y": 540,
+        "scale": 0.47,
+        "anchorY": 1.0,
+        "alpha": 0.72,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-bi-crossing",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-bi-midfar-crossing",
+          "x": 0,
+          "y": 564,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 38, 28, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "bi-chu-drums",
+          "asset": "prop-bi-chu-drums",
+          "x": 440,
+          "y": 556,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "id": "bi-jin-chariot",
+          "asset": "prop-bi-jin-chariot",
+          "x": 1535,
+          "y": 556,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 210, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "id": "bi-ferry-boat",
+          "asset": "prop-bi-ferry-boat",
+          "x": 3095,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 235, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bi-chu-command",
+          "patrolId": "bi-chu-command",
+          "asset": "npc-bi-chu-command",
+          "x": 910,
+          "y": 560,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 4.0,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 150, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "bi-jin-generals",
+          "patrolId": "bi-jin-generals",
+          "asset": "npc-bi-jin-generals",
+          "x": 1955,
+          "y": 560,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.6,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 142, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "bi-boatman",
+          "patrolId": "bi-boatman",
+          "asset": "npc-bi-boatman",
+          "x": 2690,
+          "y": 560,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.2,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "bi-jin-vanguard",
+          "patrolId": "bi-jin-vanguard",
+          "asset": "npc-bi-jin-vanguard",
+          "x": 3485,
+          "y": 560,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-bi-reeds",
+      "zOrder": "foreground",
+      "parallax": 1.16,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-bi-reeds",
+          "x": 110,
+          "y": 724,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(218, 186, 134, 0.05)",
+    "tintNight": "rgba(38, 44, 54, 0.18)",
+    "vignette": 0.22
+  }
+}

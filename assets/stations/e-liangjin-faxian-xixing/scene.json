@@ -1,0 +1,254 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "11-liangjin",
+  "title": "法显西行",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(228, 218, 200, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.28
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.14,
+      "density": 0.30,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 180,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-fxxx-far-silksea": "props/prop-fxxx-far-silksea.png",
+    "prop-fxxx-midfar-laoshan": "props/prop-fxxx-midfar-laoshan.png",
+    "prop-fxxx-desert-camel": "props/prop-fxxx-desert-camel.png",
+    "prop-fxxx-palm-desk": "props/prop-fxxx-palm-desk.png",
+    "prop-fxxx-merchant-ship": "props/prop-fxxx-merchant-ship.png",
+    "fg-fxxx-pine-sand": "props/fg-fxxx-pine-sand.png"
+  },
+  "npcs": {
+    "npc-fxxx-pilgrims": "npcs/npc-fxxx-pilgrims.png",
+    "npc-fxxx-scribes": "npcs/npc-fxxx-scribes.png",
+    "npc-fxxx-faxian": "npcs/npc-fxxx-faxian.png",
+    "npc-fxxx-sailors-folk": "npcs/npc-fxxx-sailors-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(228, 214, 190, 0)",
+      "midColor": "rgba(176, 158, 132, 0.18)",
+      "bottomColor": "rgba(98, 86, 70, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(226, 222, 210, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-fxxx-far-silksea",
+        "x": 640,
+        "y": 548,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-silksea-laoshan",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-fxxx-midfar-laoshan",
+          "x": 0,
+          "y": 558,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 144,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(66, 56, 44, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-fxxx-desert-camel",
+          "x": 450,
+          "y": 560,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 165, "ry": 11, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-fxxx-palm-desk",
+          "x": 1520,
+          "y": 560,
+          "scale": 0.29,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 120, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-fxxx-merchant-ship",
+          "x": 2960,
+          "y": 560,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "fxxx-pilgrims",
+          "patrolId": "fxxx-pilgrims",
+          "asset": "npc-fxxx-pilgrims",
+          "x": 840,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.2,
+          "driftRange": 7,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "fxxx-scribes",
+          "patrolId": "fxxx-scribes",
+          "asset": "npc-fxxx-scribes",
+          "x": 1860,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "fxxx-faxian",
+          "patrolId": "fxxx-faxian",
+          "asset": "npc-fxxx-faxian",
+          "x": 2480,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.4,
+          "driftSpeed": 2.2,
+          "driftRange": 6,
+          "pauseSec": 4.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 68, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -10,
+            "y": -136,
+            "r": 96,
+            "color": "rgba(255, 226, 162, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "fxxx-sailors-folk",
+          "patrolId": "fxxx-sailors-folk",
+          "asset": "npc-fxxx-sailors-folk",
+          "x": 3420,
+          "y": 564,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.6,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 130, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-pine-sand",
+      "zOrder": "foreground",
+      "parallax": 1.08,
+      "depthAlpha": 0.80,
+      "items": [
+        {
+          "asset": "fg-fxxx-pine-sand",
+          "x": 180,
+          "y": 716,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-fxxx-pine-sand",
+          "x": 3680,
+          "y": 716,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(242, 214, 170, 0.05)",
+    "tintNight": "rgba(32, 42, 58, 0.15)",
+    "vignette": 0.14
+  }
+}

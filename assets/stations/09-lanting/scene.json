@@ -1,0 +1,257 @@
+{
+  "version": 2,
+  "panoramaWidth": 2560,
+  "farParallax": 0.22,
+  "roadTheme": "boardwalk-river",
+  "horizonMist": {
+    "y": 376,
+    "height": 152,
+    "color": "rgba(218, 232, 222, 0.28)"
+  },
+  "waterStrip": {
+    "y": 506,
+    "height": 58,
+    "topColor": "rgba(74, 122, 114, 0.06)",
+    "midColor": "rgba(62, 114, 108, 0.38)",
+    "bottomColor": "rgba(40, 74, 72, 0.56)",
+    "shimmerColor": "rgba(246, 244, 218, 0.38)",
+    "alpha": 0.82,
+    "density": 1.15,
+    "parallax": 0.94
+  },
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-midfar-lanting": "props/prop-midfar-lanting.png",
+    "prop-lanting-pavilion": "props/prop-lanting-pavilion.png",
+    "prop-goose-bridge": "props/prop-goose-bridge.png",
+    "prop-qushui-stream": "props/prop-qushui-stream.png",
+    "prop-calligraphy-desk": "props/prop-calligraphy-desk.png",
+    "prop-wupeng-boat": "props/prop-wupeng-boat.png",
+    "prop-fg-bamboo": "props/prop-fg-bamboo.png"
+  },
+  "npcs": {
+    "npc-wangxizhi": "npcs/npc-wangxizhi.png",
+    "npc-xiean-scholars": "npcs/npc-xiean-scholars.png",
+    "npc-wangxianzhi-boys": "npcs/npc-wangxianzhi-boys.png",
+    "npc-ferry-elder": "npcs/npc-ferry-elder.png"
+  },
+  "far": {
+    "parallax": 0.22,
+    "alpha": 0.48,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(222, 236, 226, 0.28)",
+    "mistTop": 344
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 488,
+      "height": 76,
+      "topColor": "rgba(232, 242, 234, 0)",
+      "midColor": "rgba(176, 200, 188, 0.24)",
+      "bottomColor": "rgba(80, 102, 92, 0.34)"
+    }
+  },
+  "layers": [
+    {
+      "id": "midfar-lanting-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthTint": "rgba(214, 230, 220, 0.20)",
+      "depthAlpha": 0.78,
+      "items": [
+        {
+          "asset": "prop-midfar-lanting",
+          "x": 0,
+          "y": 562,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(28, 46, 40, 0.06)",
+      "depthAlpha": 0.98,
+      "items": [
+        {
+          "asset": "prop-lanting-pavilion",
+          "x": 240,
+          "y": 554,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "shadow": { "rx": 165, "ry": 13, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-goose-bridge",
+          "x": 485,
+          "y": 556,
+          "scale": 0.215,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "shadow": { "rx": 158, "ry": 12, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-qushui-stream",
+          "x": 965,
+          "y": 558,
+          "scale": 0.175,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 124, "ry": 10, "alpha": 0.28 },
+          "glow": { "x": 18, "y": -68, "r": 120, "color": "rgba(218, 96, 82, 0.14)", "pulseAmp": 0.08, "pulseFreq": 1.8 }
+        },
+        {
+          "asset": "prop-calligraphy-desk",
+          "x": 1400,
+          "y": 556,
+          "scale": 0.175,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 122, "ry": 10, "alpha": 0.30 },
+          "glow": { "x": -12, "y": -92, "r": 115, "color": "rgba(248, 234, 190, 0.18)", "pulseAmp": 0.09, "pulseFreq": 1.9 }
+        },
+        {
+          "asset": "prop-wupeng-boat",
+          "x": 2060,
+          "y": 555,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "shadow": { "rx": 162, "ry": 13, "alpha": 0.32 },
+          "glow": { "x": 66, "y": -102, "r": 148, "color": "rgba(255, 210, 120, 0.30)", "pulseAmp": 0.14, "pulseFreq": 2.2 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "wangxianzhi-boys",
+          "patrolId": "wangxianzhi-boys",
+          "asset": "npc-wangxianzhi-boys",
+          "x": 730,
+          "y": 560,
+          "scale": 0.216,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "phaseOffset": 0.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 9, "alpha": 0.34 }
+        },
+        {
+          "id": "wangxizhi",
+          "patrolId": "wangxizhi",
+          "asset": "npc-wangxizhi",
+          "x": 1235,
+          "y": 560,
+          "scale": 0.216,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 66, "ry": 9, "alpha": 0.34 }
+        },
+        {
+          "id": "xiean-scholars",
+          "patrolId": "xiean-scholars",
+          "asset": "npc-xiean-scholars",
+          "x": 1720,
+          "y": 560,
+          "scale": 0.219,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "phaseOffset": 2.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 9, "alpha": 0.34 }
+        },
+        {
+          "id": "ferry-elder",
+          "patrolId": "ferry-elder",
+          "asset": "npc-ferry-elder",
+          "x": 2320,
+          "y": 560,
+          "scale": 0.221,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "phaseOffset": 3.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 9, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-watercolor-bamboo",
+      "zOrder": "foreground",
+      "parallax": 1.14,
+      "alpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-fg-bamboo",
+          "x": 34,
+          "y": 745,
+          "scale": 0.44,
+          "anchorX": 0.0,
+          "anchorY": 1.0,
+          "flipX": true,
+          "tile": true
+        },
+        {
+          "asset": "prop-fg-bamboo",
+          "x": 1246,
+          "y": 745,
+          "scale": 0.44,
+          "anchorX": 1.0,
+          "anchorY": 1.0,
+          "tile": true
+        }
+      ]
+    }
+  ],
+  "ultraForeground": {
+    "parallax": 1.48,
+    "tileWidth": 1680,
+    "alpha": 0.36,
+    "items": [
+      {
+        "asset": "prop-fg-bamboo",
+        "x": 20,
+        "y": 760,
+        "scale": 0.50,
+        "anchorX": 0.0,
+        "anchorY": 1.0,
+        "flipX": true
+      },
+      {
+        "asset": "prop-fg-bamboo",
+        "x": 1220,
+        "y": 760,
+        "scale": 0.50,
+        "anchorX": 1.0,
+        "anchorY": 1.0
+      }
+    ]
+  },
+  "atmosphere": {
+    "tint": "rgba(218, 236, 224, 0.05)",
+    "vignette": 0.16
+  }
+}

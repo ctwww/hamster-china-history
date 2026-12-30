@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "05-chunqiu",
+  "title": "平王东迁",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 374,
+    "height": 162,
+    "color": "rgba(240, 224, 192, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-dq-far-luoshui": "props/prop-dq-far-luoshui.png",
+    "prop-dq-midfar-road-city": "props/prop-dq-midfar-road-city.png",
+    "prop-dq-migrant-cart": "props/prop-dq-migrant-cart.png",
+    "prop-dq-royal-chariot": "props/prop-dq-royal-chariot.png",
+    "prop-dq-luoyi-gate": "props/prop-dq-luoyi-gate.png",
+    "fg-dq-willow": "props/fg-dq-willow.png"
+  },
+  "npcs": {
+    "npc-dq-migrants": "npcs/npc-dq-migrants.png",
+    "npc-dq-pingwang": "npcs/npc-dq-pingwang.png",
+    "npc-dq-four-lords": "npcs/npc-dq-four-lords.png",
+    "npc-dq-luoyi-folk": "npcs/npc-dq-luoyi-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 222, 198, 0)",
+      "midColor": "rgba(176, 162, 138, 0.22)",
+      "bottomColor": "rgba(108, 96, 80, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(236, 224, 198, 0.26)",
+    "mistTop": 366,
+    "items": [
+      {
+        "asset": "prop-dq-far-luoshui",
+        "x": 520,
+        "y": 536,
+        "scale": 0.45,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-road-city-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-dq-midfar-road-city",
+          "x": 0,
+          "y": 562,
+          "scale": 0.60,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 80,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 40, 32, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-dq-migrant-cart",
+          "x": 440,
+          "y": 556,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 140, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-dq-royal-chariot",
+          "x": 1480,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.35 }
+        },
+        {
+          "asset": "prop-dq-luoyi-gate",
+          "x": 3060,
+          "y": 556,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 158, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "dq-migrants",
+          "patrolId": "dq-migrants",
+          "asset": "npc-dq-migrants",
+          "x": 950,
+          "y": 560,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 120, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "dq-pingwang",
+          "patrolId": "dq-pingwang",
+          "asset": "npc-dq-pingwang",
+          "x": 1850,
+          "y": 560,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "dq-four-lords",
+          "patrolId": "dq-four-lords",
+          "asset": "npc-dq-four-lords",
+          "x": 2480,
+          "y": 560,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "dq-luoyi-folk",
+          "patrolId": "dq-luoyi-folk",
+          "asset": "npc-dq-luoyi-folk",
+          "x": 3440,
+          "y": 560,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-dq-willow",
+          "x": 3720,
+          "y": 736,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 174, 0.05)",
+    "tintNight": "rgba(36, 44, 58, 0.14)",
+    "vignette": 0.16
+  }
+}

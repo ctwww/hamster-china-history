@@ -1,0 +1,313 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "甲午海战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-boardwalk",
+  "waterStrip": {
+    "y": 500,
+    "height": 58,
+    "topColor": "rgba(52, 73, 92, 0.14)",
+    "midColor": "rgba(64, 86, 106, 0.34)",
+    "bottomColor": "rgba(28, 38, 50, 0.56)",
+    "shimmerColor": "rgba(216, 226, 234, 0.32)",
+    "rippleColor": "rgba(186, 204, 218, 0.26)",
+    "reflectionColor": "rgba(214, 164, 108, 0.20)",
+    "alpha": 0.72,
+    "density": 1.1,
+    "parallax": 0.92
+  },
+  "horizonMist": {
+    "y": 356,
+    "height": 164,
+    "color": "rgba(72, 92, 112, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.54,
+      "speed": 0.52
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.36,
+      "speed": 0.44
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jwhz-far-yellowsea": "props/prop-jwhz-far-yellowsea.png",
+    "prop-jwhz-midfar-zhiyuan": "props/prop-jwhz-midfar-zhiyuan.png",
+    "prop-jwhz-engine-room": "props/prop-jwhz-engine-room.png",
+    "prop-jwhz-bridge-helm": "props/prop-jwhz-bridge-helm.png",
+    "prop-jwhz-cliff-lantern": "props/prop-jwhz-cliff-lantern.png",
+    "fg-jwhz-spray": "props/fg-jwhz-spray.png"
+  },
+  "npcs": {
+    "npc-jwhz-stokers": "npcs/npc-jwhz-stokers.png",
+    "npc-jwhz-dengshichang": "npcs/npc-jwhz-dengshichang.png",
+    "npc-jwhz-gunners": "npcs/npc-jwhz-gunners.png",
+    "npc-jwhz-fisherman": "npcs/npc-jwhz-fisherman.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(72, 92, 112, 0)",
+      "midColor": "rgba(46, 62, 78, 0.24)",
+      "bottomColor": "rgba(26, 36, 48, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.30,
+    "mistColor": "rgba(86, 106, 126, 0.28)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-jwhz-far-yellowsea",
+        "x": 640,
+        "y": 558,
+        "scale": 0.96,
+        "anchorY": 1.0,
+        "alpha": 0.56,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-zhiyuan-sea",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "depthTint": "rgba(42, 58, 74, 0.08)",
+      "items": [
+        {
+          "asset": "prop-jwhz-midfar-zhiyuan",
+          "x": 2450,
+          "y": 560,
+          "scale": 0.92,
+          "anchorY": 1.0,
+          "seamlessTile": false,
+          "edgeFeather": 68,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(26, 38, 52, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "jwhz-engine-room",
+          "asset": "prop-jwhz-engine-room",
+          "x": 460,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 212, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -110,
+            "r": 120,
+            "color": "rgba(216, 166, 72, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "jwhz-bridge-helm",
+          "asset": "prop-jwhz-bridge-helm",
+          "x": 1850,
+          "y": 556,
+          "scale": 0.78,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 365, "ry": 12, "alpha": 0.40 },
+          "glow": [
+            {
+              "x": -195,
+              "y": -132,
+              "r": 110,
+              "color": "rgba(216, 166, 72, 0.24)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 2.1
+            },
+            {
+              "x": 310,
+              "y": -170,
+              "r": 95,
+              "color": "rgba(228, 232, 236, 0.18)",
+              "pulseAmp": 0.08,
+              "pulseFreq": 1.8
+            }
+          ]
+        },
+        {
+          "id": "jwhz-cliff-lantern",
+          "asset": "prop-jwhz-cliff-lantern",
+          "x": 3020,
+          "y": 556,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 258, "ry": 12, "alpha": 0.40 },
+          "glow": {
+            "x": 136,
+            "y": -274,
+            "r": 118,
+            "color": "rgba(236, 162, 74, 0.40)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jwhz-stokers",
+          "patrolId": "jwhz-stokers",
+          "asset": "npc-jwhz-stokers",
+          "x": 860,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.40 }
+        },
+        {
+          "id": "jwhz-dengshichang",
+          "patrolId": "jwhz-dengshichang",
+          "asset": "npc-jwhz-dengshichang",
+          "x": 1630,
+          "y": 564,
+          "scale": 0.270,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.42 },
+          "glow": {
+            "x": 22,
+            "y": -130,
+            "r": 92,
+            "color": "rgba(224, 174, 84, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "jwhz-gunners",
+          "patrolId": "jwhz-gunners",
+          "asset": "npc-jwhz-gunners",
+          "x": 2360,
+          "y": 564,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.40 }
+        },
+        {
+          "id": "jwhz-fisherman",
+          "patrolId": "jwhz-fisherman",
+          "asset": "npc-jwhz-fisherman",
+          "x": 3385,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": -28,
+            "y": -124,
+            "r": 88,
+            "color": "rgba(236, 162, 74, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-spray-frame",
+      "zOrder": "foreground",
+      "parallax": 1.08,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-jwhz-spray",
+          "x": 40,
+          "y": 642,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "ash-tragic",
+      "strength": 0.56,
+      "multiply": "rgba(154, 166, 182, 0.08)",
+      "softLight": "rgba(146, 162, 180, 0.12)",
+      "screen": "rgba(218, 178, 124, 0.04)",
+      "vignette": "rgba(14, 20, 28, 0.22)",
+      "halationColor": "rgba(216, 178, 128, 1)",
+      "halationAlpha": 0.045
+    },
+    "tint": "rgba(52, 73, 92, 0.05)",
+    "tintNight": "rgba(22, 32, 46, 0.18)",
+    "vignette": 0.20
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "11-liangjin",
+  "title": "兰亭雅集",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 372,
+    "height": 162,
+    "color": "rgba(216, 232, 224, 0.28)"
+  },
+  "waterStrip": {
+    "y": 510,
+    "height": 54,
+    "topColor": "rgba(116, 166, 158, 0.08)",
+    "midColor": "rgba(92, 148, 144, 0.30)",
+    "bottomColor": "rgba(66, 110, 108, 0.42)",
+    "shimmerColor": "rgba(246, 246, 228, 0.34)",
+    "alpha": 0.72,
+    "density": 1.05,
+    "parallax": 0.96
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.52,
+      "speed": 0.36
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.36,
+      "density": 0.42,
+      "speed": 0.40
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-lt-far-kuaiji": "props/prop-lt-far-kuaiji.png",
+    "prop-lt-midfar-hills": "props/prop-lt-midfar-hills.png",
+    "prop-lt-pavilion": "props/prop-lt-pavilion.png",
+    "prop-lt-stream-cups": "props/prop-lt-stream-cups.png",
+    "prop-lt-bamboo-grove": "props/prop-lt-bamboo-grove.png",
+    "prop-lt-ink-table": "props/prop-lt-ink-table.png"
+  },
+  "npcs": {
+    "npc-lt-xizhi": "npcs/npc-lt-xizhi.png",
+    "npc-lt-xiean-sunchuo": "npcs/npc-lt-xiean-sunchuo.png",
+    "npc-lt-attendants": "npcs/npc-lt-attendants.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 232, 224, 0)",
+      "midColor": "rgba(146, 170, 160, 0.20)",
+      "bottomColor": "rgba(76, 86, 78, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(212, 230, 222, 0.26)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-lt-far-kuaiji",
+        "x": 640,
+        "y": 516,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.64,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-shanyin-hills",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-lt-midfar-hills",
+          "x": 0,
+          "y": 562,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(32, 54, 48, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-lt-pavilion",
+          "x": 380,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 168, "ry": 12, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-lt-stream-cups",
+          "x": 1130,
+          "y": 560,
+          "scale": 0.21,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.24 }
+        },
+        {
+          "asset": "prop-lt-bamboo-grove",
+          "x": 1560,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 34,
+          "shadow": { "rx": 126, "ry": 11, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-lt-ink-table",
+          "x": 2860,
+          "y": 558,
+          "scale": 0.20,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 115, "ry": 10, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "lt-xizhi",
+          "patrolId": "lt-xizhi",
+          "asset": "npc-lt-xizhi",
+          "x": 820,
+          "y": 562,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "lt-xiean-sunchuo",
+          "patrolId": "lt-xiean-sunchuo",
+          "asset": "npc-lt-xiean-sunchuo",
+          "x": 2060,
+          "y": 562,
+          "scale": 0.21,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 8, "alpha": 0.32 }
+        },
+        {
+          "id": "lt-attendants",
+          "patrolId": "lt-attendants",
+          "asset": "npc-lt-attendants",
+          "x": 3380,
+          "y": 562,
+          "scale": 0.215,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "celadon-mist",
+    "tint": "rgba(210, 236, 224, 0.04)",
+    "tintNight": "rgba(28, 42, 46, 0.14)",
+    "vignette": 0.16
+  }
+}

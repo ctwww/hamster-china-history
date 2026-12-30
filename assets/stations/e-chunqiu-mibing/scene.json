@@ -1,0 +1,240 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "05-chunqiu",
+  "title": "弭兵之会",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 360,
+    "height": 148,
+    "color": "rgba(247, 230, 196, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "warm-dust",
+      "alpha": 0.22,
+      "density": 0.34,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-mb-far-plains": "props/prop-mb-far-plains.png",
+    "prop-mb-midfar-songdu": "props/prop-mb-midfar-songdu.png",
+    "prop-mb-welcome-wash": "props/prop-mb-welcome-wash.png",
+    "prop-mb-peace-altar": "props/prop-mb-peace-altar.png",
+    "prop-mb-village-loom": "props/prop-mb-village-loom.png",
+    "fg-mb-left": "props/fg-mb-left.png",
+    "fg-mb-right": "props/fg-mb-right.png"
+  },
+  "npcs": {
+    "npc-mb-xiangxu": "npcs/npc-mb-xiangxu.png",
+    "npc-mb-zhaowu-qujian": "npcs/npc-mb-zhaowu-qujian.png",
+    "npc-mb-envoys": "npcs/npc-mb-envoys.png",
+    "npc-mb-villagers": "npcs/npc-mb-villagers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(247, 230, 196, 0)",
+      "midColor": "rgba(203, 192, 166, 0.22)",
+      "bottomColor": "rgba(125, 114, 92, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(240, 232, 210, 0.24)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-mb-far-plains",
+        "x": 640,
+        "y": 520,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.35,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-songdu-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.91,
+      "items": [
+        {
+          "asset": "prop-mb-midfar-songdu",
+          "x": -180,
+          "y": 560,
+          "scale": 0.58,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 136,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(96, 76, 44, 0.03)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-mb-welcome-wash",
+          "x": 460,
+          "y": 558,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-mb-peace-altar",
+          "x": 1540,
+          "y": 558,
+          "scale": 0.270,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-mb-village-loom",
+          "x": 3040,
+          "y": 558,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 218, "ry": 11, "alpha": 0.30 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "mb-xiangxu",
+          "patrolId": "mb-xiangxu",
+          "asset": "npc-mb-xiangxu",
+          "x": 880,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 126, "ry": 8, "alpha": 0.32 }
+        },
+        {
+          "id": "mb-zhaowu-qujian",
+          "patrolId": "mb-zhaowu-qujian",
+          "asset": "npc-mb-zhaowu-qujian",
+          "x": 1980,
+          "y": 560,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 128, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "mb-envoys",
+          "patrolId": "mb-envoys",
+          "asset": "npc-mb-envoys",
+          "x": 2680,
+          "y": 560,
+          "scale": 0.240,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 138, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "mb-villagers",
+          "patrolId": "mb-villagers",
+          "asset": "npc-mb-villagers",
+          "x": 3480,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 140, "ry": 8, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "fg-mulberry-wheat",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-mb-left",
+          "x": 118,
+          "y": 678,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-mb-right",
+          "x": 3716,
+          "y": 706,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-noon",
+    "tint": "rgba(255, 238, 198, 0.04)",
+    "tintNight": "rgba(42, 48, 60, 0.14)",
+    "vignette": 0.13
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "戊戌变法",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 376,
+    "height": 156,
+    "color": "rgba(66, 80, 106, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.32,
+      "density": 0.52,
+      "speed": 0.46
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.42,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-wx-far-beijing": "props/prop-wx-far-beijing.png",
+    "prop-wx-midfar-hutong": "props/prop-wx-midfar-hutong.png",
+    "prop-wx-press-books": "props/prop-wx-press-books.png",
+    "prop-wx-hall-desk": "props/prop-wx-hall-desk.png",
+    "prop-wx-univ-gate": "props/prop-wx-univ-gate.png"
+  },
+  "npcs": {
+    "npc-wx-students": "npcs/npc-wx-students.png",
+    "npc-wx-reformers": "npcs/npc-wx-reformers.png",
+    "npc-wx-scholars": "npcs/npc-wx-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 492,
+      "height": 68,
+      "topColor": "rgba(110, 118, 132, 0)",
+      "midColor": "rgba(68, 70, 78, 0.24)",
+      "bottomColor": "rgba(42, 42, 48, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(68, 84, 112, 0.26)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-wx-far-beijing",
+        "x": 380,
+        "y": 456,
+        "scale": 0.90,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-wuxu-hutong",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "depthTint": "rgba(38, 50, 74, 0.16)",
+      "items": [
+        {
+          "asset": "prop-wx-midfar-hutong",
+          "x": 120,
+          "y": 554,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 148,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(28, 36, 52, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "wuxu-press-books",
+          "asset": "prop-wx-press-books",
+          "x": 450,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": -6,
+            "y": -276,
+            "r": 165,
+            "color": "rgba(248, 190, 98, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "wuxu-hall-desk",
+          "asset": "prop-wx-hall-desk",
+          "x": 1720,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.38 },
+          "glow": [
+            {
+              "x": 78,
+              "y": -158,
+              "r": 160,
+              "color": "rgba(250, 194, 102, 0.36)",
+              "pulseAmp": 0.15,
+              "pulseFreq": 2.2
+            },
+            {
+              "x": 0,
+              "y": -228,
+              "r": 185,
+              "color": "rgba(246, 182, 94, 0.22)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 1.8
+            }
+          ]
+        },
+        {
+          "id": "wuxu-univ-gate",
+          "asset": "prop-wx-univ-gate",
+          "x": 3120,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.38 },
+          "glow": [
+            {
+              "x": -82,
+              "y": -212,
+              "r": 135,
+              "color": "rgba(248, 186, 98, 0.30)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.3
+            },
+            {
+              "x": 82,
+              "y": -212,
+              "r": 135,
+              "color": "rgba(248, 186, 98, 0.30)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "wx-students",
+          "patrolId": "wx-students",
+          "asset": "npc-wx-students",
+          "x": 910,
+          "y": 566,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 136, "ry": 9, "alpha": 0.40 }
+        },
+        {
+          "id": "wx-reformers",
+          "patrolId": "wx-reformers",
+          "asset": "npc-wx-reformers",
+          "x": 2120,
+          "y": 566,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.40 }
+        },
+        {
+          "id": "wx-scholars",
+          "patrolId": "wx-scholars",
+          "asset": "npc-wx-scholars",
+          "x": 3480,
+          "y": 566,
+          "scale": 0.272,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 138, "ry": 9, "alpha": 0.40 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 198, 126, 0.05)",
+    "tintNight": "rgba(28, 38, 56, 0.16)",
+    "vignette": 0.20
+  }
+}

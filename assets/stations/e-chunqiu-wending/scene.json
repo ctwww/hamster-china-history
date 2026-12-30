@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "05-chunqiu",
+  "title": "楚庄问鼎",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 370,
+    "height": 166,
+    "color": "rgba(232, 218, 196, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-wd-far-luoshui": "props/prop-wd-far-luoshui.png",
+    "prop-wd-midfar-luoyang": "props/prop-wd-midfar-luoyang.png",
+    "prop-wd-chu-camp": "props/prop-wd-chu-camp.png",
+    "prop-wd-chu-ding": "props/prop-wd-chu-ding.png",
+    "prop-wd-zhou-gate": "props/prop-wd-zhou-gate.png",
+    "prop-wd-fg-reeds": "props/prop-wd-fg-reeds.png"
+  },
+  "npcs": {
+    "npc-wd-chu-crafters": "npcs/npc-wd-chu-crafters.png",
+    "npc-wd-chuzhuang": "npcs/npc-wd-chuzhuang.png",
+    "npc-wd-wangsunman": "npcs/npc-wd-wangsunman.png",
+    "npc-wd-zhou-scholars": "npcs/npc-wd-zhou-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(224, 212, 186, 0)",
+      "midColor": "rgba(176, 162, 136, 0.22)",
+      "bottomColor": "rgba(112, 98, 80, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(224, 216, 200, 0.24)",
+    "mistTop": 362,
+    "items": [
+      {
+        "asset": "prop-wd-far-luoshui",
+        "x": 520,
+        "y": 542,
+        "scale": 0.58,
+        "anchorY": 1.0,
+        "alpha": 0.62,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-luoyang-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.80,
+      "items": [
+        {
+          "asset": "prop-wd-midfar-luoyang",
+          "x": 0,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 88,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(42, 38, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-wd-chu-camp",
+          "x": 460,
+          "y": 558,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 148, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-wd-chu-ding",
+          "x": 1600,
+          "y": 556,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-wd-zhou-gate",
+          "x": 3120,
+          "y": 556,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 200, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "wd-chu-crafters",
+          "patrolId": "wd-chu-crafters",
+          "asset": "npc-wd-chu-crafters",
+          "x": 880,
+          "y": 560,
+          "scale": 0.23,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "wd-chuzhuang",
+          "patrolId": "wd-chuzhuang",
+          "asset": "npc-wd-chuzhuang",
+          "x": 1855,
+          "y": 560,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "wd-wangsunman",
+          "patrolId": "wd-wangsunman",
+          "asset": "npc-wd-wangsunman",
+          "x": 2740,
+          "y": 560,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "wd-zhou-scholars",
+          "patrolId": "wd-zhou-scholars",
+          "asset": "npc-wd-zhou-scholars",
+          "x": 3545,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-reeds-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "prop-wd-fg-reeds",
+          "x": 115,
+          "y": 732,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(244, 212, 168, 0.05)",
+    "tintNight": "rgba(32, 38, 52, 0.14)",
+    "vignette": 0.16
+  }
+}

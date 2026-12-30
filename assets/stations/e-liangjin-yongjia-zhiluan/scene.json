@@ -1,0 +1,275 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "11-liangjin",
+  "title": "永嘉之乱",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 356,
+    "height": 172,
+    "color": "rgba(196, 178, 152, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.48,
+      "speed": 0.36
+    },
+    {
+      "preset": "warm-dust",
+      "alpha": 0.34,
+      "density": 0.44,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yjz-far-hills": "props/prop-yjz-far-hills.png",
+    "prop-yjz-midfar-exodus": "props/prop-yjz-midfar-exodus.png",
+    "prop-yjz-tongtuo-ruins": "props/prop-yjz-tongtuo-ruins.png",
+    "prop-yjz-pavilion-cart": "props/prop-yjz-pavilion-cart.png",
+    "prop-yjz-ferry-boat": "props/prop-yjz-ferry-boat.png",
+    "fg-yjz-reeds-dusk": "props/fg-yjz-reeds-dusk.png"
+  },
+  "npcs": {
+    "npc-yjz-elders": "npcs/npc-yjz-elders.png",
+    "npc-yjz-nobles": "npcs/npc-yjz-nobles.png",
+    "npc-yjz-ferrymen": "npcs/npc-yjz-ferrymen.png",
+    "npc-yjz-guardians": "npcs/npc-yjz-guardians.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(182, 166, 144, 0)",
+      "midColor": "rgba(128, 114, 98, 0.22)",
+      "bottomColor": "rgba(74, 66, 58, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(164, 174, 184, 0.24)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-yjz-far-hills",
+        "x": 640,
+        "y": 496,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-exodus-panorama",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-yjz-midfar-exodus",
+          "x": 0,
+          "y": 576,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 116,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(44, 48, 58, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "yjz-tongtuo-ruins",
+          "asset": "prop-yjz-tongtuo-ruins",
+          "x": 430,
+          "y": 568,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 158, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "yjz-pavilion-cart",
+          "asset": "prop-yjz-pavilion-cart",
+          "x": 1560,
+          "y": 566,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 192, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "yjz-ferry-boat",
+          "asset": "prop-yjz-ferry-boat",
+          "x": 3060,
+          "y": 572,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": -102,
+            "y": -272,
+            "r": 136,
+            "color": "rgba(245, 192, 88, 0.36)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yjz-elders",
+          "patrolId": "yjz-elders",
+          "asset": "npc-yjz-elders",
+          "x": 860,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "yjz-nobles",
+          "patrolId": "yjz-nobles",
+          "asset": "npc-yjz-nobles",
+          "x": 1910,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3.0,
+          "driftRange": 8,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 18,
+            "y": -124,
+            "r": 96,
+            "color": "rgba(245, 206, 138, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "yjz-ferrymen",
+          "patrolId": "yjz-ferrymen",
+          "asset": "npc-yjz-ferrymen",
+          "x": 2720,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -66,
+            "y": -168,
+            "r": 122,
+            "color": "rgba(245, 192, 88, 0.40)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "yjz-guardians",
+          "patrolId": "yjz-guardians",
+          "asset": "npc-yjz-guardians",
+          "x": 3420,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.5,
+          "driftSpeed": 2.2,
+          "driftRange": 5,
+          "pauseSec": 4.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-reeds-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-yjz-reeds-dusk",
+          "x": -148,
+          "y": 684,
+          "scale": 0.42,
+          "anchorY": 0.5,
+          "alpha": 0.82,
+          "shadow": false
+        },
+        {
+          "asset": "fg-yjz-reeds-dusk",
+          "x": 3400,
+          "y": 690,
+          "scale": 0.38,
+          "anchorY": 0.5,
+          "flipX": true,
+          "alpha": 0.74,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dusk",
+    "tint": "rgba(218, 178, 126, 0.06)",
+    "tintNight": "rgba(32, 38, 52, 0.16)",
+    "vignette": 0.16
+  }
+}

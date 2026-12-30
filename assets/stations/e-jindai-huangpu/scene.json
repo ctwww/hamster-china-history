@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "黄埔军校开学",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 364,
+    "height": 148,
+    "color": "rgba(247, 228, 190, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.38,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hp-far-pearlriver": "props/prop-hp-far-pearlriver.png",
+    "prop-hp-midfar-whampoa": "props/prop-hp-midfar-whampoa.png",
+    "prop-hp-pier-gate": "props/prop-hp-pier-gate.png",
+    "prop-hp-hall-podium": "props/prop-hp-hall-podium.png",
+    "prop-hp-corridor-desk": "props/prop-hp-corridor-desk.png",
+    "prop-hp-drill-ground": "props/prop-hp-drill-ground.png",
+    "fg-hp-banyan-sun": "props/fg-hp-banyan-sun.png",
+    "fg-hp-palm-sun": "props/fg-hp-palm-sun.png"
+  },
+  "npcs": {
+    "npc-hp-new-cadets": "npcs/npc-hp-new-cadets.png",
+    "npc-hp-sun-liao": "npcs/npc-hp-sun-liao.png",
+    "npc-hp-zhouenlai": "npcs/npc-hp-zhouenlai.png",
+    "npc-hp-drill-cadets": "npcs/npc-hp-drill-cadets.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(242, 224, 186, 0)",
+      "midColor": "rgba(196, 174, 138, 0.18)",
+      "bottomColor": "rgba(128, 112, 86, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(182, 212, 228, 0.24)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-hp-far-pearlriver",
+        "x": 580,
+        "y": 468,
+        "scale": 0.52,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-whampoa-island",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-hp-midfar-whampoa",
+          "x": 0,
+          "y": 552,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 129, 181, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "hp-pier-gate",
+          "asset": "prop-hp-pier-gate",
+          "x": 460,
+          "y": 558,
+          "scale": 0.68,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 240, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "id": "hp-hall-podium",
+          "asset": "prop-hp-hall-podium",
+          "x": 1500,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 10,
+            "y": -110,
+            "r": 125,
+            "color": "rgba(255, 232, 168, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "hp-corridor-desk",
+          "asset": "prop-hp-corridor-desk",
+          "x": 2310,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.35 }
+        },
+        {
+          "id": "hp-drill-ground",
+          "asset": "prop-hp-drill-ground",
+          "x": 3080,
+          "y": 558,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 215, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hp-new-cadets",
+          "patrolId": "hp-new-cadets",
+          "asset": "npc-hp-new-cadets",
+          "x": 930,
+          "y": 562,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.5,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "hp-sun-liao",
+          "patrolId": "hp-sun-liao",
+          "asset": "npc-hp-sun-liao",
+          "x": 1685,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 16,
+            "y": -132,
+            "r": 96,
+            "color": "rgba(255, 234, 168, 0.26)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "hp-zhouenlai",
+          "patrolId": "hp-zhouenlai",
+          "asset": "npc-hp-zhouenlai",
+          "x": 2610,
+          "y": 562,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "hp-drill-cadets",
+          "patrolId": "hp-drill-cadets",
+          "asset": "npc-hp-drill-cadets",
+          "x": 3435,
+          "y": 566,
+          "scale": 0.260,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-banyan-frame",
+      "zOrder": "foreground",
+      "parallax": 1.08,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-hp-banyan-sun",
+          "x": 145,
+          "y": 680,
+          "scale": 0.60,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-hp-palm-sun",
+          "x": 3620,
+          "y": 680,
+          "scale": 0.60,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 230, 178, 0.05)",
+    "tintNight": "rgba(38, 48, 68, 0.14)",
+    "vignette": 0.15
+  }
+}

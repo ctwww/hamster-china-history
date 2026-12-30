@@ -1,0 +1,269 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "詹天佑筑京张铁路",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 156,
+    "color": "rgba(232, 224, 206, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.48,
+      "speed": 0.42
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.46
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jz-far-badaling": "props/prop-jz-far-badaling.png",
+    "prop-jz-midfar-railway": "props/prop-jz-midfar-railway.png",
+    "prop-jz-tunnel-wall": "props/prop-jz-tunnel-wall.png",
+    "prop-jz-locomotive-switch": "props/prop-jz-locomotive-switch.png",
+    "prop-jz-station-house": "props/prop-jz-station-house.png"
+  },
+  "npcs": {
+    "npc-jz-tunnel-workers": "npcs/npc-jz-tunnel-workers.png",
+    "npc-jz-zhantianyou": "npcs/npc-jz-zhantianyou.png",
+    "npc-jz-switchman": "npcs/npc-jz-switchman.png",
+    "npc-jz-crowd": "npcs/npc-jz-crowd.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(214, 206, 190, 0)",
+      "midColor": "rgba(156, 148, 134, 0.20)",
+      "bottomColor": "rgba(98, 92, 82, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.30,
+    "mistColor": "rgba(222, 228, 220, 0.30)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-jz-far-badaling",
+        "x": 640,
+        "y": 488,
+        "scale": 0.84,
+        "anchorY": 1.0,
+        "alpha": 0.62,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-jingzhang-railway",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "depthTint": "rgba(218, 224, 216, 0.08)",
+      "items": [
+        {
+          "asset": "prop-jz-midfar-railway",
+          "x": 0,
+          "y": 560,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(42, 46, 40, 0.03)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "jz-tunnel-wall",
+          "asset": "prop-jz-tunnel-wall",
+          "x": 465,
+          "y": 556,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 225, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "id": "jz-locomotive-switch",
+          "asset": "prop-jz-locomotive-switch",
+          "x": 1920,
+          "y": 558,
+          "scale": 0.355,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 228, "ry": 11, "alpha": 0.36 },
+          "glow": [
+            {
+              "x": 214,
+              "y": -98,
+              "r": 68,
+              "color": "rgba(255, 224, 138, 0.38)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.8
+            },
+            {
+              "x": -26,
+              "y": -224,
+              "r": 116,
+              "color": "rgba(252, 248, 238, 0.22)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 1.9
+            }
+          ]
+        },
+        {
+          "id": "jz-station-house",
+          "asset": "prop-jz-station-house",
+          "x": 3485,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 232, "ry": 11, "alpha": 0.34 },
+          "glow": [
+            {
+              "x": -222,
+              "y": -168,
+              "r": 64,
+              "color": "rgba(255, 210, 122, 0.34)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.4
+            },
+            {
+              "x": 10,
+              "y": -112,
+              "r": 124,
+              "color": "rgba(255, 216, 138, 0.18)",
+              "pulseAmp": 0.08,
+              "pulseFreq": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jz-tunnel-workers",
+          "patrolId": "jz-tunnel-workers",
+          "asset": "npc-jz-tunnel-workers",
+          "x": 910,
+          "y": 564,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jz-zhantianyou",
+          "patrolId": "jz-zhantianyou",
+          "asset": "npc-jz-zhantianyou",
+          "x": 1445,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "jz-switchman",
+          "patrolId": "jz-switchman",
+          "asset": "npc-jz-switchman",
+          "x": 2375,
+          "y": 564,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jz-crowd",
+          "patrolId": "jz-crowd",
+          "asset": "npc-jz-crowd",
+          "x": 2975,
+          "y": 566,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.6,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "warm-dawn",
+      "strength": 0.42,
+      "multiply": "rgba(232, 234, 224, 0.04)",
+      "softLight": "rgba(255, 230, 178, 0.07)",
+      "screen": "rgba(248, 245, 232, 0.02)",
+      "vignette": "rgba(26, 30, 28, 0.14)",
+      "halationColor": "rgba(255, 232, 180, 1)",
+      "halationAlpha": 0.03
+    },
+    "tint": "rgba(255, 236, 194, 0.03)",
+    "tintNight": "rgba(22, 32, 48, 0.16)",
+    "vignette": 0.14
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "11-liangjin",
+  "title": "王濬下建业",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "waterStrip": {
+    "y": 498,
+    "height": 62,
+    "topColor": "rgba(70, 124, 168, 0.14)",
+    "midColor": "rgba(76, 134, 174, 0.28)",
+    "bottomColor": "rgba(44, 78, 108, 0.34)",
+    "shimmerColor": "rgba(252, 232, 178, 0.44)",
+    "rippleColor": "rgba(232, 242, 248, 0.30)",
+    "reflectionColor": "rgba(246, 217, 168, 0.32)",
+    "alpha": 0.72,
+    "density": 1.0,
+    "parallax": 0.92
+  },
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(246, 226, 192, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.44,
+      "speed": 0.32
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-wjw-far-zhongshan": "props/prop-wjw-far-zhongshan.png",
+    "prop-wjw-midfar-river": "props/prop-wjw-midfar-river.png",
+    "prop-wjw-yizhou-shipyard": "props/prop-wjw-yizhou-shipyard.png",
+    "prop-wjw-tower-ship": "props/prop-wjw-tower-ship.png",
+    "prop-wjw-shitou-gate": "props/prop-wjw-shitou-gate.png",
+    "fg-wjw-willows": "props/fg-wjw-willows.png"
+  },
+  "npcs": {
+    "npc-wjw-shipwrights": "npcs/npc-wjw-shipwrights.png",
+    "npc-wjw-wangjun-duyu": "npcs/npc-wjw-wangjun-duyu.png",
+    "npc-wjw-sunhao": "npcs/npc-wjw-sunhao.png",
+    "npc-wjw-jianye-folk": "npcs/npc-wjw-jianye-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 224, 206, 0)",
+      "midColor": "rgba(154, 166, 178, 0.18)",
+      "bottomColor": "rgba(74, 92, 108, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(246, 224, 188, 0.24)",
+    "mistTop": 310,
+    "items": [
+      {
+        "asset": "prop-wjw-far-zhongshan",
+        "x": 1160,
+        "y": 456,
+        "scale": 0.64,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yangtze-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-wjw-midfar-river",
+          "x": 240,
+          "y": 568,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(56, 44, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "wjw-yizhou-shipyard",
+          "asset": "prop-wjw-yizhou-shipyard",
+          "x": 430,
+          "y": 558,
+          "scale": 0.72,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 255, "ry": 11, "alpha": 0.32 }
+        },
+        {
+          "id": "wjw-tower-ship",
+          "asset": "prop-wjw-tower-ship",
+          "x": 1540,
+          "y": 556,
+          "scale": 0.64,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 245, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 220,
+            "y": -148,
+            "r": 92,
+            "color": "rgba(255, 214, 136, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "wjw-shitou-gate",
+          "asset": "prop-wjw-shitou-gate",
+          "x": 3050,
+          "y": 558,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 225, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "wjw-shipwrights",
+          "patrolId": "wjw-shipwrights",
+          "asset": "npc-wjw-shipwrights",
+          "x": 910,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "wjw-wangjun-duyu",
+          "patrolId": "wjw-wangjun-duyu",
+          "asset": "npc-wjw-wangjun-duyu",
+          "x": 1930,
+          "y": 562,
+          "scale": 0.240,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 18,
+            "y": -132,
+            "r": 88,
+            "color": "rgba(255, 224, 152, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "wjw-sunhao",
+          "patrolId": "wjw-sunhao",
+          "asset": "npc-wjw-sunhao",
+          "x": 2440,
+          "y": 562,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.5,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "wjw-jianye-folk",
+          "patrolId": "wjw-jianye-folk",
+          "asset": "npc-wjw-jianye-folk",
+          "x": 3440,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.8,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 80, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willows-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-wjw-willows",
+          "x": 3500,
+          "y": 518,
+          "scale": 0.46,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 178, 0.05)",
+    "tintNight": "rgba(38, 42, 56, 0.14)",
+    "vignette": 0.15
+  }
+}

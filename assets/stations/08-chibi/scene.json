@@ -1,0 +1,627 @@
+{
+  "version": 2,
+  "panoramaWidth": 8960,
+  "farParallax": 0.24,
+  "roadTheme": "boardwalk-river",
+  "atmosphereExtras": "sparks",
+  "waterStrip": {
+    "y": 496,
+    "height": 68,
+    "topColor": "rgba(182, 74, 34, 0.14)",
+    "midColor": "rgba(218, 96, 40, 0.56)",
+    "bottomColor": "rgba(54, 24, 28, 0.78)",
+    "shimmerColor": "rgba(255, 198, 92, 0.62)",
+    "rippleColor": "rgba(255, 224, 152, 0.42)",
+    "reflectionColor": "rgba(255, 132, 48, 0.48)",
+    "alpha": 0.96,
+    "density": 1.35,
+    "parallax": 0.92
+  },
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.025,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-chibi-midfar-river": "props/prop-chibi-midfar-river.png",
+    "prop-chibi-rail-wall": "props/prop-chibi-rail-wall.png",
+    "prop-sunliu-camp": "props/prop-sunliu-camp.png",
+    "prop-featherfan-banner": "props/prop-featherfan-banner.png",
+    "prop-guqin-desk": "props/prop-guqin-desk.png",
+    "prop-fireship-small": "props/prop-fireship-small.png",
+    "prop-chibi-fire-arrow": "props/prop-chibi-fire-arrow.png",
+    "prop-chibi-warships": "props/prop-chibi-warships.png",
+    "prop-wulin-camp": "props/prop-wulin-camp.png",
+    "prop-wu-flagship": "props/prop-wu-flagship.png",
+    "prop-chibi-cliff": "props/prop-chibi-cliff.png",
+    "prop-three-kingdoms-stele": "props/prop-three-kingdoms-stele.png",
+    "prop-chibi-foreground": "props/prop-chibi-foreground.png"
+  },
+  "npcs": {
+    "npc-liu-guan-zhang": "npcs/npc-liu-guan-zhang.png",
+    "npc-zhugeliang-zhouyu": "npcs/npc-zhugeliang-zhouyu.png",
+    "npc-huanggai-fire": "npcs/npc-huanggai-fire.png",
+    "npc-caocao-chibi": "npcs/npc-caocao-chibi.png",
+    "npc-chibi-boatman": "npcs/npc-chibi-boatman.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "props/prop-chibi-rail-wall.png",
+      "y": 546,
+      "height": 78,
+      "parallax": 1.0,
+      "alpha": 0.74,
+      "seamlessBlend": 72,
+      "tint": "rgba(44, 18, 12, 0.24)"
+    },
+    "baseMist": {
+      "y": 486,
+      "height": 72,
+      "topColor": "rgba(184, 72, 34, 0)",
+      "midColor": "rgba(78, 32, 24, 0.34)",
+      "bottomColor": "rgba(28, 14, 14, 0.60)"
+    }
+  },
+  "far": {
+    "parallax": 0.24,
+    "alpha": 0.62,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(218, 86, 38, 0.26)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-wulin-camp",
+        "x": 620,
+        "y": 518,
+        "scale": 0.22,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "alpha": 0.50,
+        "tile": true
+      },
+      {
+        "asset": "prop-chibi-warships",
+        "x": 1660,
+        "y": 520,
+        "scale": 0.24,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "alpha": 0.52,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-chibi-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.78,
+      "items": [
+        {
+          "asset": "prop-chibi-midfar-river",
+          "x": 0,
+          "y": 554,
+          "scale": 0.70,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 140,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 16, 14, 0.14)",
+      "depthAlpha": 0.97,
+      "items": [
+        {
+          "id": "sunliu-camp-post",
+          "asset": "prop-sunliu-camp",
+          "x": 700,
+          "y": 554,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 56,
+          "shadow": {
+            "rx": 205,
+            "ry": 14,
+            "alpha": 0.40
+          },
+          "glow": {
+            "x": 195,
+            "y": -80,
+            "r": 150,
+            "color": "rgba(255, 146, 56, 0.38)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 3.4
+          }
+        },
+        {
+          "id": "guqin-command-desk",
+          "asset": "prop-guqin-desk",
+          "x": 1480,
+          "y": 560,
+          "scale": 0.185,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": {
+            "rx": 115,
+            "ry": 10,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 82,
+            "y": -64,
+            "r": 115,
+            "color": "rgba(255, 162, 62, 0.36)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 3.2
+          }
+        },
+        {
+          "id": "wu-command-platform",
+          "asset": "prop-featherfan-banner",
+          "x": 2160,
+          "y": 554,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "shadow": {
+            "rx": 175,
+            "ry": 13,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": -80,
+            "y": -190,
+            "r": 165,
+            "color": "rgba(255, 174, 78, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "id": "chibi-fireboats",
+          "patrolId": "chibi-fireboats",
+          "asset": "prop-fireship-small",
+          "x": 3240,
+          "y": 554,
+          "scale": 0.29,
+          "anchorY": 1.0,
+          "bobAmp": 2.4,
+          "bobFreq": 2.6,
+          "driftSpeed": 18,
+          "driftRange": 75,
+          "pauseSec": 1.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "edgeFeather": 44,
+          "shadow": {
+            "rx": 195,
+            "ry": 14,
+            "alpha": 0.42
+          },
+          "glow": [
+            {
+              "x": 155,
+              "y": -105,
+              "r": 210,
+              "color": "rgba(255, 128, 38, 0.48)",
+              "pulseAmp": 0.24,
+              "pulseFreq": 4.2
+            },
+            {
+              "x": -110,
+              "y": -70,
+              "r": 135,
+              "color": "rgba(255, 148, 52, 0.32)",
+              "pulseAmp": 0.18,
+              "pulseFreq": 3.6
+            }
+          ]
+        },
+        {
+          "id": "fire-arrow-weapons",
+          "asset": "prop-chibi-fire-arrow",
+          "x": 3720,
+          "y": 558,
+          "scale": 0.175,
+          "anchorY": 1.0,
+          "edgeFeather": 34,
+          "shadow": {
+            "rx": 120,
+            "ry": 10,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 20,
+            "y": -88,
+            "r": 115,
+            "color": "rgba(255, 142, 48, 0.38)",
+            "pulseAmp": 0.20,
+            "pulseFreq": 3.8
+          }
+        },
+        {
+          "id": "chibi-chained-warships-main",
+          "asset": "prop-chibi-warships",
+          "x": 4420,
+          "y": 554,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 56,
+          "shadow": {
+            "rx": 275,
+            "ry": 16,
+            "alpha": 0.44
+          },
+          "glow": [
+            {
+              "x": -185,
+              "y": -255,
+              "r": 340,
+              "color": "rgba(255, 126, 36, 0.54)",
+              "pulseAmp": 0.24,
+              "pulseFreq": 4.2
+            },
+            {
+              "x": 75,
+              "y": -195,
+              "r": 240,
+              "color": "rgba(255, 168, 66, 0.32)",
+              "pulseAmp": 0.16,
+              "pulseFreq": 3.2
+            }
+          ]
+        },
+        {
+          "id": "chibi-assault-fireship",
+          "asset": "prop-fireship-small",
+          "x": 4980,
+          "y": 554,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "shadow": {
+            "rx": 170,
+            "ry": 13,
+            "alpha": 0.40
+          },
+          "glow": {
+            "x": 135,
+            "y": -90,
+            "r": 180,
+            "color": "rgba(255, 128, 38, 0.44)",
+            "pulseAmp": 0.22,
+            "pulseFreq": 4.0
+          }
+        },
+        {
+          "id": "wulin-iron-chains-post",
+          "asset": "prop-chibi-fire-arrow",
+          "x": 5280,
+          "y": 558,
+          "scale": 0.175,
+          "flipX": true,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "shadow": {
+            "rx": 120,
+            "ry": 10,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": -18,
+            "y": -85,
+            "r": 115,
+            "color": "rgba(255, 138, 46, 0.34)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 3.4
+          }
+        },
+        {
+          "id": "wulin-north-camp-main",
+          "asset": "prop-wulin-camp",
+          "x": 5660,
+          "y": 554,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 58,
+          "shadow": {
+            "rx": 225,
+            "ry": 15,
+            "alpha": 0.42
+          },
+          "glow": {
+            "x": -85,
+            "y": -225,
+            "r": 230,
+            "color": "rgba(255, 134, 44, 0.46)",
+            "pulseAmp": 0.22,
+            "pulseFreq": 3.8
+          }
+        },
+        {
+          "id": "wu-vanguard-fireship",
+          "asset": "prop-fireship-small",
+          "x": 6580,
+          "y": 554,
+          "scale": 0.24,
+          "alpha": 0.90,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "shadow": {
+            "rx": 165,
+            "ry": 13,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 115,
+            "y": -85,
+            "r": 160,
+            "color": "rgba(255, 142, 48, 0.36)",
+            "pulseAmp": 0.20,
+            "pulseFreq": 3.6
+          }
+        },
+        {
+          "id": "wu-flagship-main",
+          "asset": "prop-wu-flagship",
+          "x": 7020,
+          "y": 554,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 56,
+          "shadow": {
+            "rx": 230,
+            "ry": 16,
+            "alpha": 0.42
+          },
+          "glow": {
+            "x": -30,
+            "y": -245,
+            "r": 260,
+            "color": "rgba(255, 186, 86, 0.32)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.0
+          }
+        },
+        {
+          "id": "chibi-danxia-cliff",
+          "asset": "prop-chibi-cliff",
+          "x": 8020,
+          "y": 552,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 56,
+          "shadow": {
+            "rx": 230,
+            "ry": 16,
+            "alpha": 0.44
+          },
+          "glow": [
+            {
+              "x": -80,
+              "y": -220,
+              "r": 290,
+              "color": "rgba(255, 118, 38, 0.48)",
+              "pulseAmp": 0.22,
+              "pulseFreq": 3.8
+            },
+            {
+              "x": 40,
+              "y": -360,
+              "r": 210,
+              "color": "rgba(255, 168, 72, 0.28)",
+              "pulseAmp": 0.16,
+              "pulseFreq": 3.0
+            }
+          ]
+        },
+        {
+          "id": "three-kingdoms-stele",
+          "asset": "prop-three-kingdoms-stele",
+          "x": 8740,
+          "y": 558,
+          "scale": 0.185,
+          "anchorY": 1.0,
+          "edgeFeather": 44,
+          "shadow": {
+            "rx": 130,
+            "ry": 11,
+            "alpha": 0.40
+          },
+          "glow": {
+            "x": 0,
+            "y": -88,
+            "r": 155,
+            "color": "rgba(255, 192, 96, 0.32)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "liu-guan-zhang",
+          "asset": "npc-liu-guan-zhang",
+          "x": 320,
+          "y": 560,
+          "scale": 0.221,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 78,
+            "ry": 8,
+            "alpha": 0.44
+          },
+          "glow": {
+            "x": 0,
+            "y": -130,
+            "r": 190,
+            "color": "rgba(255, 148, 62, 0.24)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 3.0
+          }
+        },
+        {
+          "id": "zhugeliang-zhouyu",
+          "asset": "npc-zhugeliang-zhouyu",
+          "x": 1780,
+          "y": 560,
+          "scale": 0.218,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 66,
+            "ry": 8,
+            "alpha": 0.42
+          },
+          "glow": {
+            "x": 15,
+            "y": -125,
+            "r": 180,
+            "color": "rgba(255, 182, 88, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "id": "huanggai-fire",
+          "asset": "npc-huanggai-fire",
+          "x": 2740,
+          "y": 560,
+          "scale": 0.205,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 68,
+            "ry": 8,
+            "alpha": 0.44
+          },
+          "glow": {
+            "x": 78,
+            "y": -172,
+            "r": 190,
+            "color": "rgba(255, 146, 48, 0.44)",
+            "pulseAmp": 0.22,
+            "pulseFreq": 3.8
+          }
+        },
+        {
+          "id": "caocao-chibi",
+          "asset": "npc-caocao-chibi",
+          "x": 6080,
+          "y": 560,
+          "scale": 0.217,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 78,
+            "ry": 8,
+            "alpha": 0.44
+          },
+          "glow": {
+            "x": -45,
+            "y": -130,
+            "r": 195,
+            "color": "rgba(255, 142, 54, 0.28)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 3.4
+          }
+        },
+        {
+          "id": "chibi-boatman",
+          "asset": "npc-chibi-boatman",
+          "x": 8380,
+          "y": 560,
+          "scale": 0.22,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 62,
+            "ry": 8,
+            "alpha": 0.42
+          },
+          "glow": {
+            "x": -20,
+            "y": -125,
+            "r": 170,
+            "color": "rgba(255, 164, 72, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.8
+          }
+        }
+      ]
+    }
+  ],
+  "foreground": {
+    "parallax": 1.22,
+    "depthBlurAlpha": 0.68,
+    "tint": "rgba(24, 10, 10, 0.36)",
+    "tileWidth": 2560,
+    "items": [
+      {
+        "asset": "prop-chibi-foreground",
+        "x": 180,
+        "y": 756,
+        "scale": 0.22,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "alpha": 0.64,
+        "swayAmp": 2.2,
+        "swayFreq": 1.8
+      },
+      {
+        "asset": "prop-chibi-foreground",
+        "x": 1520,
+        "y": 760,
+        "scale": 0.21,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "flipX": true,
+        "alpha": 0.62,
+        "swayAmp": 2.0,
+        "swayFreq": 1.9
+      }
+    ]
+  },
+  "atmosphere": {
+    "tint": "rgba(218, 92, 42, 0.08)",
+    "tintNight": "rgba(182, 58, 28, 0.14)",
+    "vignette": 0.3
+  }
+}

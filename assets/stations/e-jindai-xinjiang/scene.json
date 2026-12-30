@@ -1,0 +1,255 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "左宗棠复新疆",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 360,
+    "height": 168,
+    "color": "rgba(236, 212, 168, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.40,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-zgfx-far-qilian": "props/prop-zgfx-far-qilian.png",
+    "prop-zgfx-midfar-hexi": "props/prop-zgfx-midfar-hexi.png",
+    "prop-zgfx-willow-post": "props/prop-zgfx-willow-post.png",
+    "prop-zgfx-suzhou-camp": "props/prop-zgfx-suzhou-camp.png",
+    "prop-zgfx-tianshan-beacon": "props/prop-zgfx-tianshan-beacon.png",
+    "fg-zgfx-willow": "props/fg-zgfx-willow.png"
+  },
+  "npcs": {
+    "npc-zgfx-post-riders": "npcs/npc-zgfx-post-riders.png",
+    "npc-zgfx-zuo-liu": "npcs/npc-zgfx-zuo-liu.png",
+    "npc-zgfx-guides": "npcs/npc-zgfx-guides.png",
+    "npc-zgfx-frontier-folk": "npcs/npc-zgfx-frontier-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 206, 162, 0)",
+      "midColor": "rgba(182, 148, 102, 0.20)",
+      "bottomColor": "rgba(116, 88, 56, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(196, 212, 224, 0.24)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-zgfx-far-qilian",
+        "x": 640,
+        "y": 452,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-hexi-corridor",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-zgfx-midfar-hexi",
+          "x": 0,
+          "y": 560,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(84, 62, 38, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-zgfx-willow-post",
+          "x": 440,
+          "y": 558,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 210, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-zgfx-suzhou-camp",
+          "x": 1560,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 195, "ry": 10, "alpha": 0.36 },
+          "glow": {
+            "x": -90,
+            "y": -115,
+            "r": 125,
+            "color": "rgba(255, 224, 156, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-zgfx-tianshan-beacon",
+          "x": 3060,
+          "y": 558,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 220, "ry": 10, "alpha": 0.35 },
+          "glow": {
+            "x": 160,
+            "y": -72,
+            "r": 110,
+            "color": "rgba(255, 212, 132, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "zgfx-post-riders",
+          "patrolId": "zgfx-post-riders",
+          "asset": "npc-zgfx-post-riders",
+          "x": 885,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.0,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "zgfx-zuo-liu",
+          "patrolId": "zgfx-zuo-liu",
+          "asset": "npc-zgfx-zuo-liu",
+          "x": 1900,
+          "y": 562,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -142,
+            "r": 96,
+            "color": "rgba(255, 224, 152, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "zgfx-guides",
+          "patrolId": "zgfx-guides",
+          "asset": "npc-zgfx-guides",
+          "x": 2455,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "zgfx-frontier-folk",
+          "patrolId": "zgfx-frontier-folk",
+          "asset": "npc-zgfx-frontier-folk",
+          "x": 3480,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 3.8,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-zgfx-willow",
+          "x": -100,
+          "y": 360,
+          "scale": 0.48,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 174, 0.05)",
+    "tintNight": "rgba(36, 38, 48, 0.14)",
+    "vignette": 0.16
+  }
+}

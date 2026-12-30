@@ -1,0 +1,300 @@
+{
+  "version": 2,
+  "panoramaWidth": 6400,
+  "farParallax": 0.22,
+  "roadTheme": "boardwalk-river",
+  "atmosphereExtras": "mist",
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-mj-midfar-horizon": "props/prop-mj-midfar-horizon.png",
+    "prop-mj-street-wall": "props/prop-mj-street-wall.png",
+    "prop-suzhou-garden-wall": "props/prop-suzhou-garden-wall.png",
+    "prop-ming-study-table": "props/prop-ming-study-table.png",
+    "prop-waterwheel-loom": "props/prop-waterwheel-loom.png",
+    "prop-bencao-tiangong-desk": "props/prop-bencao-tiangong-desk.png",
+    "prop-canal-customs-pier": "props/prop-canal-customs-pier.png",
+    "prop-jinshang-silver-counter": "props/prop-jinshang-silver-counter.png",
+    "prop-ming-greatwall-tower": "props/prop-ming-greatwall-tower.png",
+    "prop-jiayuguan-fort": "props/prop-jiayuguan-fort.png"
+  },
+  "npcs": {
+    "npc-taizhou-scholar": "npcs/npc-taizhou-scholar.png",
+    "npc-shixue-scholars": "npcs/npc-shixue-scholars.png",
+    "npc-jinshang-caravan": "npcs/npc-jinshang-caravan.png",
+    "npc-qijiguang": "npcs/npc-qijiguang.png",
+    "npc-qi-army-mandarinduck": "npcs/npc-qi-army-mandarinduck.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "props/prop-mj-street-wall.png",
+      "y": 554,
+      "height": 112,
+      "parallax": 1.0,
+      "alpha": 0.9,
+      "seamlessBlend": 72,
+      "tint": "rgba(42, 52, 54, 0.14)"
+    },
+    "hedge": {
+      "src": "./assets/shared/grounding/ground-bamboo-hedge.png",
+      "y": 558,
+      "height": 42,
+      "parallax": 1.0,
+      "alpha": 0.88,
+      "seamlessBlend": 64,
+      "tint": "rgba(36, 52, 48, 0.10)"
+    },
+    "baseMist": {
+      "y": 492,
+      "height": 70,
+      "topColor": "rgba(218, 236, 230, 0)",
+      "midColor": "rgba(154, 184, 176, 0.22)",
+      "bottomColor": "rgba(58, 82, 78, 0.34)"
+    }
+  },
+  "waterStrip": {
+    "y": 522,
+    "height": 50,
+    "topColor": "rgba(56,96,88,0)",
+    "midColor": "rgba(62,106,96,0.34)",
+    "bottomColor": "rgba(42,74,68,0.48)",
+    "shimmerColor": "rgba(255,232,168,0.24)",
+    "parallax": 0.92
+  },
+  "layers": [
+    {
+      "id": "midfar-jiangnan-greatwall",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-mj-midfar-horizon",
+          "x": 0,
+          "y": 562,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(34, 48, 46, 0.06)",
+      "depthAlpha": 0.98,
+      "items": [
+        {
+          "asset": "prop-suzhou-garden-wall",
+          "x": 290,
+          "y": 554,
+          "scale": 0.4,
+          "anchorY": 1.0,
+          "edgeFeather": 52,
+          "clearHedgeFront": { "widthRatio": 0.56, "feather": 34 },
+          "shadow": { "rx": 240, "ry": 14, "alpha": 0.34 },
+          "glow": { "x": 0, "y": -150, "r": 140, "color": "rgba(255, 232, 180, 0.18)", "pulseAmp": 0.09, "pulseFreq": 1.8 }
+        },
+        {
+          "asset": "prop-ming-study-table",
+          "x": 1090,
+          "y": 556,
+          "scale": 0.21,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "clearHedgeFront": { "widthRatio": 0.52, "feather": 28 },
+          "shadow": { "rx": 100, "ry": 10, "alpha": 0.32 },
+          "glow": { "x": 68, "y": -125, "r": 68, "color": "rgba(255, 214, 134, 0.28)", "pulseAmp": 0.12, "pulseFreq": 2.2 }
+        },
+        {
+          "asset": "prop-waterwheel-loom",
+          "x": 1580,
+          "y": 555,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "clearHedgeFront": { "widthRatio": 0.58, "feather": 34 },
+          "shadow": { "rx": 240, "ry": 14, "alpha": 0.34 },
+          "glow": [
+            { "x": -160, "y": -175, "r": 120, "color": "rgba(206, 236, 232, 0.22)", "pulseAmp": 0.11, "pulseFreq": 2.1 },
+            { "x": 80, "y": -190, "r": 130, "color": "rgba(255, 234, 188, 0.20)", "pulseAmp": 0.10, "pulseFreq": 1.9 }
+          ]
+        },
+        {
+          "asset": "prop-bencao-tiangong-desk",
+          "x": 2290,
+          "y": 556,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "clearHedgeFront": { "widthRatio": 0.54, "feather": 28 },
+          "shadow": { "rx": 108, "ry": 10, "alpha": 0.32 },
+          "glow": { "x": -45, "y": -120, "r": 78, "color": "rgba(255, 236, 194, 0.22)", "pulseAmp": 0.10, "pulseFreq": 2.0 }
+        },
+        {
+          "asset": "prop-canal-customs-pier",
+          "x": 2880,
+          "y": 555,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 46,
+          "clearHedgeFront": { "widthRatio": 0.60, "feather": 34 },
+          "shadow": { "rx": 210, "ry": 14, "alpha": 0.35 },
+          "glow": { "x": -60, "y": -170, "r": 120, "color": "rgba(255, 224, 166, 0.20)", "pulseAmp": 0.10, "pulseFreq": 2.0 }
+        },
+        {
+          "asset": "prop-jinshang-silver-counter",
+          "x": 3560,
+          "y": 556,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "clearHedgeFront": { "widthRatio": 0.54, "feather": 28 },
+          "shadow": { "rx": 115, "ry": 10, "alpha": 0.32 },
+          "glow": { "x": 15, "y": -125, "r": 82, "color": "rgba(235, 244, 255, 0.24)", "pulseAmp": 0.12, "pulseFreq": 2.1 }
+        },
+        {
+          "asset": "prop-ming-greatwall-tower",
+          "x": 4220,
+          "y": 554,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 56,
+          "clearHedgeFront": { "widthRatio": 0.68, "feather": 36 },
+          "shadow": { "rx": 250, "ry": 15, "alpha": 0.38 },
+          "glow": { "x": -40, "y": -240, "r": 150, "color": "rgba(255, 214, 152, 0.18)", "pulseAmp": 0.10, "pulseFreq": 1.9 }
+        },
+        {
+          "asset": "prop-jiayuguan-fort",
+          "x": 5960,
+          "y": 555,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 62,
+          "clearHedgeFront": { "widthRatio": 0.66, "feather": 38 },
+          "shadow": { "rx": 280, "ry": 16, "alpha": 0.40 },
+          "glow": [
+            { "x": 0, "y": -320, "r": 165, "color": "rgba(255, 218, 146, 0.24)", "pulseAmp": 0.12, "pulseFreq": 2.0 },
+            { "x": -180, "y": -250, "r": 105, "color": "rgba(255, 198, 120, 0.18)", "pulseAmp": 0.11, "pulseFreq": 2.3 },
+            { "x": 180, "y": -250, "r": 105, "color": "rgba(255, 198, 120, 0.18)", "pulseAmp": 0.11, "pulseFreq": 2.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "taizhou-scholar",
+          "patrolId": "taizhou-scholar",
+          "asset": "npc-taizhou-scholar",
+          "x": 810,
+          "y": 560,
+          "scale": 0.222,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.0,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 3,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "shixue-scholars",
+          "patrolId": "shixue-scholars",
+          "asset": "npc-shixue-scholars",
+          "x": 2020,
+          "y": 560,
+          "scale": 0.228,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.1,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 3,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 80, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jinshang-caravan",
+          "patrolId": "jinshang-caravan",
+          "asset": "npc-jinshang-caravan",
+          "x": 3260,
+          "y": 560,
+          "scale": 0.278,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 1.9,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 3,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "qijiguang",
+          "patrolId": "qijiguang",
+          "asset": "npc-qijiguang",
+          "x": 4660,
+          "y": 560,
+          "scale": 0.22,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 3,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 62, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "qi-army-mandarinduck",
+          "patrolId": "qi-army-mandarinduck",
+          "asset": "npc-qi-army-mandarinduck",
+          "x": 5360,
+          "y": 560,
+          "scale": 0.272,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 3,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 135, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "tint": "rgba(176, 198, 206, 0.04)",
+    "tintNight": "rgba(168, 214, 200, 0.05)",
+    "colorGrade": "celadon-mist",
+    "vignette": 0.15
+  }
+}

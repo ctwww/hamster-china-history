@@ -1,0 +1,264 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "井冈山会师",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 356,
+    "height": 152,
+    "color": "rgba(244, 228, 196, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.32
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.36,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jgs-far-jinggang": "props/prop-jgs-far-jinggang.png",
+    "prop-jgs-midfar-bamboo": "props/prop-jgs-midfar-bamboo.png",
+    "prop-jgs-grain-trail": "props/prop-jgs-grain-trail.png",
+    "prop-jgs-longjiang-academy": "props/prop-jgs-longjiang-academy.png",
+    "prop-jgs-longshi-bridge": "props/prop-jgs-longshi-bridge.png",
+    "fg-jgs-bamboo-mist": "props/fg-jgs-bamboo-mist.png"
+  },
+  "npcs": {
+    "npc-jgs-villagers-cook": "npcs/npc-jgs-villagers-cook.png",
+    "npc-jgs-mao-zhu-chen": "npcs/npc-jgs-mao-zhu-chen.png",
+    "npc-jgs-bugler-rep": "npcs/npc-jgs-bugler-rep.png",
+    "npc-jgs-red-army": "npcs/npc-jgs-red-army.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 214, 180, 0)",
+      "midColor": "rgba(176, 158, 126, 0.20)",
+      "bottomColor": "rgba(104, 88, 66, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(236, 238, 224, 0.26)",
+    "mistTop": 312,
+    "items": [
+      {
+        "asset": "prop-jgs-far-jinggang",
+        "x": 640,
+        "y": 444,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.48,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-jinggang-bamboo",
+      "zOrder": "behind-road",
+      "parallax": 0.38,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-jgs-midfar-bamboo",
+          "x": 0,
+          "y": 556,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 62, 46, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "jgs-grain-trail",
+          "asset": "prop-jgs-grain-trail",
+          "x": 460,
+          "y": 558,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 115, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "id": "jgs-longjiang-academy",
+          "asset": "prop-jgs-longjiang-academy",
+          "x": 1660,
+          "y": 558,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 165, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -12,
+            "y": -126,
+            "r": 122,
+            "color": "rgba(255, 224, 152, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "jgs-longshi-bridge",
+          "asset": "prop-jgs-longshi-bridge",
+          "x": 2980,
+          "y": 558,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jgs-villagers-cook",
+          "patrolId": "jgs-villagers-cook",
+          "asset": "npc-jgs-villagers-cook",
+          "x": 860,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jgs-mao-zhu-chen",
+          "patrolId": "jgs-mao-zhu-chen",
+          "asset": "npc-jgs-mao-zhu-chen",
+          "x": 1780,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -132,
+            "r": 108,
+            "color": "rgba(255, 224, 152, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "jgs-bugler-rep",
+          "patrolId": "jgs-bugler-rep",
+          "asset": "npc-jgs-bugler-rep",
+          "x": 2480,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jgs-red-army",
+          "patrolId": "jgs-red-army",
+          "asset": "npc-jgs-red-army",
+          "x": 3330,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.5,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-bamboo-mist-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.80,
+      "items": [
+        {
+          "asset": "fg-jgs-bamboo-mist",
+          "x": -18,
+          "y": 654,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-jgs-bamboo-mist",
+          "x": 3460,
+          "y": 654,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 180, 0.05)",
+    "tintNight": "rgba(38, 44, 58, 0.12)",
+    "vignette": 0.15
+  }
+}

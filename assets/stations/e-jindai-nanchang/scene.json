@@ -1,0 +1,278 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "南昌起义",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 152,
+    "color": "rgba(86, 98, 128, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.42
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.36,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-nc-far-ganjiang": "props/prop-nc-far-ganjiang.png",
+    "prop-nc-midfar-nanchang": "props/prop-nc-midfar-nanchang.png",
+    "prop-nc-rickshaw-alley": "props/prop-nc-rickshaw-alley.png",
+    "prop-nc-jiangxi-hotel": "props/prop-nc-jiangxi-hotel.png",
+    "prop-nc-city-wall": "props/prop-nc-city-wall.png",
+    "fg-nc-dawn-ribbon": "props/fg-nc-dawn-ribbon.png"
+  },
+  "npcs": {
+    "npc-nc-rickshaw-guide": "npcs/npc-nc-rickshaw-guide.png",
+    "npc-nc-zhou-zhu-liu": "npcs/npc-nc-zhou-zhu-liu.png",
+    "npc-nc-he-ye-troops": "npcs/npc-nc-he-ye-troops.png",
+    "npc-nc-city-flagbearers": "npcs/npc-nc-city-flagbearers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(138, 134, 126, 0)",
+      "midColor": "rgba(88, 92, 106, 0.22)",
+      "bottomColor": "rgba(46, 50, 62, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(94, 108, 138, 0.24)",
+    "mistTop": 300,
+    "items": [
+      {
+        "asset": "prop-nc-far-ganjiang",
+        "x": 560,
+        "y": 438,
+        "scale": 0.52,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-nanchang-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.64,
+      "depthTint": "rgba(38, 48, 76, 0.24)",
+      "items": [
+        {
+          "asset": "prop-nc-midfar-nanchang",
+          "x": 0,
+          "y": 556,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(36, 44, 66, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "nanchang-rickshaw-alley",
+          "asset": "prop-nc-rickshaw-alley",
+          "x": 425,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 218, "ry": 12, "alpha": 0.36 },
+          "glow": [
+            { "x": -152, "y": -130, "r": 88, "color": "rgba(255, 206, 122, 0.28)", "pulseAmp": 0.12, "pulseFreq": 2.3 },
+            { "x": -65, "y": -115, "r": 80, "color": "rgba(255, 206, 122, 0.26)", "pulseAmp": 0.12, "pulseFreq": 2.5 }
+          ]
+        },
+        {
+          "id": "nanchang-jiangxi-hotel",
+          "asset": "prop-nc-jiangxi-hotel",
+          "x": 1935,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 208, "ry": 12, "alpha": 0.38 },
+          "glow": [
+            { "x": 0, "y": -84, "r": 138, "color": "rgba(255, 212, 128, 0.30)", "pulseAmp": 0.12, "pulseFreq": 2.2 },
+            { "x": -98, "y": -66, "r": 88, "color": "rgba(255, 202, 114, 0.28)", "pulseAmp": 0.14, "pulseFreq": 2.5 },
+            { "x": 98, "y": -66, "r": 76, "color": "rgba(255, 210, 128, 0.24)", "pulseAmp": 0.12, "pulseFreq": 2.4 }
+          ]
+        },
+        {
+          "id": "nanchang-city-wall",
+          "asset": "prop-nc-city-wall",
+          "x": 3075,
+          "y": 558,
+          "scale": 0.49,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 230, "ry": 12, "alpha": 0.38 },
+          "glow": [
+            { "x": 0, "y": -102, "r": 112, "color": "rgba(255, 194, 128, 0.24)", "pulseAmp": 0.10, "pulseFreq": 2.1 },
+            { "x": 128, "y": -238, "r": 102, "color": "rgba(244, 168, 108, 0.22)", "pulseAmp": 0.12, "pulseFreq": 2.0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "nc-rickshaw-guide",
+          "patrolId": "nc-rickshaw-guide",
+          "asset": "npc-nc-rickshaw-guide",
+          "x": 875,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 4.0,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "nc-zhou-zhu-liu",
+          "patrolId": "nc-zhou-zhu-liu",
+          "asset": "npc-nc-zhou-zhu-liu",
+          "x": 1620,
+          "y": 562,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": 40,
+            "y": -136,
+            "r": 96,
+            "color": "rgba(255, 214, 130, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "nc-he-ye-troops",
+          "patrolId": "nc-he-ye-troops",
+          "asset": "npc-nc-he-ye-troops",
+          "x": 2375,
+          "y": 562,
+          "scale": 0.292,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.6,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 138, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": -108,
+            "y": -136,
+            "r": 96,
+            "color": "rgba(255, 208, 120, 0.30)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        },
+        {
+          "id": "nc-city-flagbearers",
+          "patrolId": "nc-city-flagbearers",
+          "asset": "npc-nc-city-flagbearers",
+          "x": 3545,
+          "y": 562,
+          "scale": 0.345,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 4.0,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 162, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": -20,
+            "y": -236,
+            "r": 112,
+            "color": "rgba(255, 192, 118, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-dawn-ribbon-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-nc-dawn-ribbon",
+          "x": 3225,
+          "y": 666,
+          "scale": 0.35,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 186, 134, 0.06)",
+    "tintNight": "rgba(28, 38, 62, 0.18)",
+    "vignette": 0.18
+  }
+}

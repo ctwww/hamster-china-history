@@ -1,0 +1,260 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "宋教仁遇刺",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 152,
+    "color": "rgba(68, 84, 108, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.42
+    },
+    {
+      "preset": "rain",
+      "alpha": 0.22,
+      "density": 0.35,
+      "speed": 0.55
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-sjr-far-shanghai": "props/prop-sjr-far-shanghai.png",
+    "prop-sjr-midfar-northstation": "props/prop-sjr-midfar-northstation.png",
+    "prop-sjr-press-desk": "props/prop-sjr-press-desk.png",
+    "prop-sjr-station-hall": "props/prop-sjr-station-hall.png",
+    "prop-sjr-morning-kiosk": "props/prop-sjr-morning-kiosk.png",
+    "fg-sjr-rain-mist": "props/fg-sjr-rain-mist.png"
+  },
+  "npcs": {
+    "npc-sjr-editors": "npcs/npc-sjr-editors.png",
+    "npc-sjr-songjiaoren": "npcs/npc-sjr-songjiaoren.png",
+    "npc-sjr-colleagues": "npcs/npc-sjr-colleagues.png",
+    "npc-sjr-newsboy-citizens": "npcs/npc-sjr-newsboy-citizens.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(44, 56, 74, 0)",
+      "midColor": "rgba(72, 82, 96, 0.22)",
+      "bottomColor": "rgba(46, 52, 62, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(74, 88, 110, 0.26)",
+    "mistTop": 310,
+    "items": [
+      {
+        "asset": "prop-sjr-far-shanghai",
+        "x": 540,
+        "y": 510,
+        "scale": 0.60,
+        "anchorY": 1.0,
+        "alpha": 0.34,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-northstation",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.68,
+      "depthTint": "rgba(38, 48, 66, 0.22)",
+      "items": [
+        {
+          "asset": "prop-sjr-midfar-northstation",
+          "x": 1240,
+          "y": 558,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 46, 62, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "sjr-press-desk",
+          "asset": "prop-sjr-press-desk",
+          "x": 470,
+          "y": 558,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 190, "ry": 11, "alpha": 0.36 },
+          "glow": [
+            { "x": 0, "y": -120, "r": 125, "color": "rgba(248, 206, 126, 0.28)", "pulseAmp": 0.10, "pulseFreq": 2.2 }
+          ]
+        },
+        {
+          "id": "sjr-station-hall",
+          "asset": "prop-sjr-station-hall",
+          "x": 1580,
+          "y": 558,
+          "scale": 0.53,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 250, "ry": 13, "alpha": 0.38 },
+          "glow": [
+            { "x": -75, "y": -150, "r": 96, "color": "rgba(242, 197, 109, 0.28)", "pulseAmp": 0.11, "pulseFreq": 2.3 },
+            { "x": 75, "y": -150, "r": 96, "color": "rgba(242, 197, 109, 0.28)", "pulseAmp": 0.11, "pulseFreq": 2.1 },
+            { "x": 0, "y": -295, "r": 76, "color": "rgba(245, 224, 174, 0.22)", "pulseAmp": 0.09, "pulseFreq": 1.8 }
+          ]
+        },
+        {
+          "id": "sjr-morning-kiosk",
+          "asset": "prop-sjr-morning-kiosk",
+          "x": 2980,
+          "y": 558,
+          "scale": 0.53,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 235, "ry": 12, "alpha": 0.36 },
+          "glow": [
+            { "x": 188, "y": -245, "r": 86, "color": "rgba(210, 228, 242, 0.24)", "pulseAmp": 0.10, "pulseFreq": 2.0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "sjr-editors",
+          "patrolId": "sjr-editors",
+          "asset": "npc-sjr-editors",
+          "x": 910,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.6,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "sjr-songjiaoren",
+          "patrolId": "sjr-songjiaoren",
+          "asset": "npc-sjr-songjiaoren",
+          "x": 1945,
+          "y": 564,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": 14,
+            "y": -132,
+            "r": 96,
+            "color": "rgba(242, 197, 109, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "sjr-colleagues",
+          "patrolId": "sjr-colleagues",
+          "asset": "npc-sjr-colleagues",
+          "x": 2495,
+          "y": 564,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.40 }
+        },
+        {
+          "id": "sjr-newsboy-citizens",
+          "patrolId": "sjr-newsboy-citizens",
+          "asset": "npc-sjr-newsboy-citizens",
+          "x": 3415,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.8,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-rain-mist-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-sjr-rain-mist",
+          "x": 92,
+          "y": 636,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "sepia-republic",
+    "tint": "rgba(44, 56, 74, 0.06)",
+    "tintNight": "rgba(24, 34, 52, 0.20)",
+    "vignette": 0.22
+  }
+}

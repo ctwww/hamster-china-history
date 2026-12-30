@@ -1,0 +1,475 @@
+{
+  "version": 2,
+  "panoramaWidth": 6400,
+  "farParallax": 0.22,
+  "roadTheme": {
+    "preset": "modern-rail",
+    "rails": true
+  },
+  "horizonMist": {
+    "y": 388,
+    "height": 148,
+    "color": "rgba(148, 156, 166, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.68,
+      "density": 0.86
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.46,
+      "density": 0.66
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.025,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-wq-midfar-horizon": "props/prop-wq-midfar-horizon.png",
+    "prop-humen-lime-pit": "props/prop-humen-lime-pit.png",
+    "prop-coastal-cannon-v2": "props/prop-coastal-cannon-v2.png",
+    "prop-beiyang-warship-v2": "props/prop-beiyang-warship-v2.png",
+    "prop-jiangnan-arsenal-v2": "props/prop-jiangnan-arsenal-v2.png",
+    "prop-beiyang-naval-chart-v2": "props/prop-beiyang-naval-chart-v2.png",
+    "prop-wuxu-peking-univ": "props/prop-wuxu-peking-univ.png",
+    "prop-jingzhang-station-v2": "props/prop-jingzhang-station-v2.png",
+    "prop-jingzhang-switch-v2": "props/prop-jingzhang-switch-v2.png",
+    "prop-mallet-locomotive-v2": "props/prop-mallet-locomotive-v2.png",
+    "prop-rail-monument": "props/prop-rail-monument.png"
+  },
+  "npcs": {
+    "npc-linzexu-v2": "npcs/npc-linzexu-v2.png",
+    "npc-dengshichang-v2": "npcs/npc-dengshichang-v2.png",
+    "npc-scholar-students": "npcs/npc-scholar-students.png",
+    "npc-zhan-engineers": "npcs/npc-zhan-engineers.png",
+    "npc-jingzhang-switchman": "npcs/npc-jingzhang-switchman.png",
+    "npc-railway-workers-crowd": "npcs/npc-railway-workers-crowd.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "./assets/shared/grounding/ground-palace-wall-clean.png",
+      "y": 536,
+      "height": 54,
+      "parallax": 1.0,
+      "alpha": 0.36,
+      "seamlessBlend": 72,
+      "tint": "rgba(42, 46, 54, 0.22)"
+    },
+    "baseMist": {
+      "y": 488,
+      "height": 68,
+      "topColor": "rgba(150, 158, 168, 0)",
+      "midColor": "rgba(74, 78, 86, 0.26)",
+      "bottomColor": "rgba(34, 34, 38, 0.50)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "alpha": 0.48,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.30,
+    "mistColor": "rgba(138, 148, 160, 0.28)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-coastal-cannon-v2",
+        "x": 780,
+        "y": 520,
+        "scale": 0.22,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tint": "rgba(26, 32, 42, 0.45)",
+        "tile": true
+      },
+      {
+        "asset": "prop-jiangnan-arsenal-v2",
+        "x": 2360,
+        "y": 520,
+        "scale": 0.23,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tint": "rgba(34, 34, 40, 0.42)",
+        "tile": true
+      },
+      {
+        "asset": "prop-jingzhang-station-v2",
+        "x": 4180,
+        "y": 520,
+        "scale": 0.21,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tint": "rgba(32, 36, 44, 0.42)",
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-wanqing-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.64,
+      "depthTint": "rgba(116, 126, 140, 0.22)",
+      "items": [
+        {
+          "asset": "prop-wq-midfar-horizon",
+          "x": 0,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(30, 32, 38, 0.12)",
+      "depthAlpha": 0.98,
+      "items": [
+        {
+          "id": "humen-lime-pit",
+          "asset": "prop-humen-lime-pit",
+          "x": 210,
+          "y": 556,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "edgeFeather": 42,
+          "shadow": { "rx": 122, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 10,
+            "y": -175,
+            "r": 140,
+            "color": "rgba(244, 246, 250, 0.22)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "coastal-cannon",
+          "asset": "prop-coastal-cannon-v2",
+          "x": 740,
+          "y": 556,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.40 },
+          "glow": {
+            "x": 85,
+            "y": -148,
+            "r": 135,
+            "color": "rgba(255, 168, 92, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "id": "beiyang-warship",
+          "asset": "prop-beiyang-warship-v2",
+          "x": 1220,
+          "y": 554,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 52,
+          "tint": "rgba(24, 30, 38, 0.14)",
+          "shadow": { "rx": 225, "ry": 14, "alpha": 0.42 },
+          "glow": [
+            { "x": -45, "y": -172, "r": 150, "color": "rgba(255, 166, 86, 0.26)", "pulseAmp": 0.14, "pulseFreq": 2.5 },
+            { "x": 115, "y": -115, "r": 140, "color": "rgba(255, 148, 72, 0.30)", "pulseAmp": 0.16, "pulseFreq": 3.0 }
+          ]
+        },
+        {
+          "id": "jiangnan-arsenal",
+          "asset": "prop-jiangnan-arsenal-v2",
+          "x": 2040,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 54,
+          "shadow": { "rx": 245, "ry": 14, "alpha": 0.40 },
+          "glow": [
+            { "x": -140, "y": -145, "r": 155, "color": "rgba(255, 204, 118, 0.34)", "pulseAmp": 0.13, "pulseFreq": 2.5 },
+            { "x": 0, "y": -148, "r": 180, "color": "rgba(255, 196, 108, 0.36)", "pulseAmp": 0.14, "pulseFreq": 2.7 },
+            { "x": 145, "y": -145, "r": 155, "color": "rgba(255, 204, 118, 0.34)", "pulseAmp": 0.13, "pulseFreq": 2.4 }
+          ]
+        },
+        {
+          "id": "beiyang-naval-chart",
+          "asset": "prop-beiyang-naval-chart-v2",
+          "x": 2480,
+          "y": 560,
+          "scale": 0.145,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "shadow": { "rx": 96, "ry": 10, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -82,
+            "r": 115,
+            "color": "rgba(255, 210, 136, 0.32)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "wuxu-peking-univ",
+          "asset": "prop-wuxu-peking-univ",
+          "x": 2960,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 54,
+          "shadow": { "rx": 228, "ry": 14, "alpha": 0.40 },
+          "glow": [
+            { "x": 0, "y": -185, "r": 165, "color": "rgba(255, 214, 132, 0.38)", "pulseAmp": 0.13, "pulseFreq": 2.3 },
+            { "x": 0, "y": -98, "r": 135, "color": "rgba(255, 200, 116, 0.32)", "pulseAmp": 0.12, "pulseFreq": 2.5 }
+          ]
+        },
+        {
+          "id": "jingzhang-station",
+          "asset": "prop-jingzhang-station-v2",
+          "x": 3940,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 56,
+          "shadow": { "rx": 248, "ry": 14, "alpha": 0.42 },
+          "glow": [
+            { "x": 0, "y": -108, "r": 180, "color": "rgba(255, 216, 128, 0.44)", "pulseAmp": 0.14, "pulseFreq": 2.5 },
+            { "x": -205, "y": -280, "r": 115, "color": "rgba(255, 186, 98, 0.30)", "pulseAmp": 0.16, "pulseFreq": 2.8 }
+          ]
+        },
+        {
+          "id": "jingzhang-switch",
+          "asset": "prop-jingzhang-switch-v2",
+          "x": 4720,
+          "y": 558,
+          "scale": 0.22,
+          "anchorY": 1.0,
+          "edgeFeather": 42,
+          "shadow": { "rx": 100, "ry": 10, "alpha": 0.40 },
+          "glow": {
+            "x": 4,
+            "y": -124,
+            "r": 108,
+            "color": "rgba(255, 214, 128, 0.36)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "id": "rail-monument",
+          "asset": "prop-rail-monument",
+          "x": 6240,
+          "y": 556,
+          "scale": 0.21,
+          "anchorY": 1.0,
+          "edgeFeather": 44,
+          "shadow": { "rx": 100, "ry": 10, "alpha": 0.40 },
+          "glow": {
+            "x": 0,
+            "y": -110,
+            "r": 118,
+            "color": "rgba(255, 220, 146, 0.34)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "linzexu-v2",
+          "patrolId": "linzexu-v2",
+          "asset": "npc-linzexu-v2",
+          "x": 450,
+          "y": 560,
+          "scale": 0.221,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.9,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 58, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": 0,
+            "y": -125,
+            "r": 165,
+            "color": "rgba(255, 218, 162, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "dengshichang-v2",
+          "patrolId": "dengshichang-v2",
+          "asset": "npc-dengshichang-v2",
+          "x": 1580,
+          "y": 560,
+          "scale": 0.218,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 58, "ry": 8, "alpha": 0.42 },
+          "glow": {
+            "x": -10,
+            "y": -132,
+            "r": 168,
+            "color": "rgba(255, 196, 124, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "scholar-students",
+          "patrolId": "scholar-students",
+          "asset": "npc-scholar-students",
+          "x": 3340,
+          "y": 560,
+          "scale": 0.226,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.40 }
+        },
+        {
+          "id": "zhan-engineers",
+          "patrolId": "zhan-engineers",
+          "asset": "npc-zhan-engineers",
+          "x": 4340,
+          "y": 560,
+          "scale": 0.229,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.1,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 9, "alpha": 0.42 },
+          "glow": {
+            "x": -28,
+            "y": -126,
+            "r": 175,
+            "color": "rgba(255, 224, 156, 0.26)",
+            "pulseAmp": 0.13,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "jingzhang-switchman",
+          "patrolId": "jingzhang-switchman",
+          "asset": "npc-jingzhang-switchman",
+          "x": 4920,
+          "y": 560,
+          "scale": 0.227,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 2.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 54, "ry": 8, "alpha": 0.40 }
+        },
+        {
+          "id": "jingzhang-steam-train",
+          "patrolId": "jingzhang-steam-train",
+          "asset": "prop-mallet-locomotive-v2",
+          "x": 5460,
+          "y": 566,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 3.0,
+          "driftSpeed": 18,
+          "driftRange": 90,
+          "pauseSec": 1.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 255, "ry": 14, "alpha": 0.44 },
+          "glow": [
+            { "x": 268, "y": -256, "r": 210, "color": "rgba(255, 228, 142, 0.50)", "pulseAmp": 0.14, "pulseFreq": 2.8 },
+            { "x": -115, "y": -285, "r": 175, "color": "rgba(244, 246, 250, 0.22)", "pulseAmp": 0.12, "pulseFreq": 2.3 }
+          ]
+        },
+        {
+          "id": "railway-workers-crowd",
+          "patrolId": "railway-workers-crowd",
+          "asset": "npc-railway-workers-crowd",
+          "x": 5980,
+          "y": 560,
+          "scale": 0.223,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.5,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 3.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": 0,
+            "y": -132,
+            "r": 168,
+            "color": "rgba(255, 220, 148, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "sepia-republic",
+    "tint": "rgba(255, 206, 148, 0.04)",
+    "tintNight": "rgba(42, 46, 56, 0.14)",
+    "vignette": 0.22
+  }
+}

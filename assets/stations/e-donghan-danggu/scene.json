@@ -1,0 +1,245 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "09-donghan",
+  "title": "党锢之祸",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-earth",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(182, 194, 204, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.30
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.28,
+      "density": 0.34,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-dg-far-hills": "props/prop-dg-far-hills.png",
+    "prop-dg-midfar-taixue-road": "props/prop-dg-midfar-taixue-road.png",
+    "prop-dg-taixue-steps": "props/prop-dg-taixue-steps.png",
+    "prop-dg-runan-tree": "props/prop-dg-runan-tree.png",
+    "prop-dg-palace-gate": "props/prop-dg-palace-gate.png",
+    "fg-dg-autumn-leaves": "props/fg-dg-autumn-leaves.png"
+  },
+  "npcs": {
+    "npc-dg-students": "npcs/npc-dg-students.png",
+    "npc-dg-fanpang": "npcs/npc-dg-fanpang.png",
+    "npc-dg-villagers": "npcs/npc-dg-villagers.png",
+    "npc-dg-liying": "npcs/npc-dg-liying.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(176, 186, 196, 0)",
+      "midColor": "rgba(126, 122, 114, 0.22)",
+      "bottomColor": "rgba(74, 70, 66, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(166, 178, 190, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-dg-far-hills",
+        "x": 560,
+        "y": 524,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-taixue-road",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-dg-midfar-taixue-road",
+          "x": 0,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 66, 76, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-dg-taixue-steps",
+          "x": 420,
+          "y": 554,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 162, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-dg-runan-tree",
+          "x": 1520,
+          "y": 554,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-dg-palace-gate",
+          "x": 2980,
+          "y": 554,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "dg-students",
+          "patrolId": "dg-students",
+          "asset": "npc-dg-students",
+          "x": 840,
+          "y": 558,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "dg-fanpang",
+          "patrolId": "dg-fanpang",
+          "asset": "npc-dg-fanpang",
+          "x": 1840,
+          "y": 558,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.35 },
+          "glow": {
+            "x": 0,
+            "y": -132,
+            "r": 118,
+            "color": "rgba(232, 212, 168, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "dg-villagers",
+          "patrolId": "dg-villagers",
+          "asset": "npc-dg-villagers",
+          "x": 2405,
+          "y": 558,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "dg-liying",
+          "patrolId": "dg-liying",
+          "asset": "npc-dg-liying",
+          "x": 3340,
+          "y": 558,
+          "scale": 0.250,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.9,
+          "driftSpeed": 2,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-dg-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-dg-autumn-leaves",
+          "x": 130,
+          "y": 710,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(96, 114, 132, 0.05)",
+    "tintNight": "rgba(24, 30, 38, 0.14)",
+    "vignette": 0.16
+  }
+}

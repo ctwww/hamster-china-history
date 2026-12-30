@@ -1,0 +1,237 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "09-donghan",
+  "title": "镌刻熹平石经",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(246, 232, 202, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "leaves",
+      "alpha": 0.30,
+      "density": 0.34,
+      "speed": 0.38
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.32,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-xp-far-luoyang": "props/prop-xp-far-luoyang.png",
+    "prop-xp-midfar-taixue": "props/prop-xp-midfar-taixue.png",
+    "prop-xp-caiyong-desk": "props/prop-xp-caiyong-desk.png",
+    "prop-xp-shijing-steles": "props/prop-xp-shijing-steles.png",
+    "prop-xp-carriages": "props/prop-xp-carriages.png",
+    "fg-xp-ginkgo": "props/fg-xp-ginkgo.png"
+  },
+  "npcs": {
+    "npc-xp-caiyong": "npcs/npc-xp-caiyong.png",
+    "npc-xp-masons": "npcs/npc-xp-masons.png",
+    "npc-xp-scholars": "npcs/npc-xp-scholars.png",
+    "npc-xp-carriage-folk": "npcs/npc-xp-carriage-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 492,
+      "height": 68,
+      "topColor": "rgba(244, 230, 200, 0)",
+      "midColor": "rgba(184, 166, 138, 0.20)",
+      "bottomColor": "rgba(116, 102, 84, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(240, 232, 212, 0.26)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-xp-far-luoyang",
+        "x": 540,
+        "y": 496,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-taixue-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-xp-midfar-taixue",
+          "x": 0,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(96, 78, 52, 0.03)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-xp-caiyong-desk",
+          "x": 440,
+          "y": 556,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-xp-shijing-steles",
+          "x": 1890,
+          "y": 556,
+          "scale": 0.475,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 206, "ry": 13, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-xp-carriages",
+          "x": 3480,
+          "y": 556,
+          "scale": 0.455,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "xp-caiyong",
+          "patrolId": "xp-caiyong",
+          "asset": "npc-xp-caiyong",
+          "x": 870,
+          "y": 562,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.5,
+          "driftSpeed": 2.5,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "xp-masons",
+          "patrolId": "xp-masons",
+          "asset": "npc-xp-masons",
+          "x": 1510,
+          "y": 562,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "xp-scholars",
+          "patrolId": "xp-scholars",
+          "asset": "npc-xp-scholars",
+          "x": 2690,
+          "y": 562,
+          "scale": 0.292,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "xp-carriage-folk",
+          "patrolId": "xp-carriage-folk",
+          "asset": "npc-xp-carriage-folk",
+          "x": 3070,
+          "y": 562,
+          "scale": 0.282,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-ginkgo-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-xp-ginkgo",
+          "x": 110,
+          "y": 716,
+          "scale": 0.62,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-golden",
+    "tint": "rgba(255, 226, 170, 0.05)",
+    "tintNight": "rgba(38, 42, 54, 0.14)",
+    "vignette": 0.12
+  }
+}

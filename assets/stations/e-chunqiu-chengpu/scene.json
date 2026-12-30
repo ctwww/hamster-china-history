@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "05-chunqiu",
+  "title": "城濮之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 370,
+    "height": 164,
+    "color": "rgba(235, 198, 138, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.28,
+      "density": 0.46,
+      "speed": 0.56
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-cp-far-plains": "props/prop-cp-far-plains.png",
+    "prop-cp-midfar-battlefield": "props/prop-cp-midfar-battlefield.png",
+    "prop-cp-jin-platform": "props/prop-cp-jin-platform.png",
+    "prop-cp-tiger-chariot": "props/prop-cp-tiger-chariot.png",
+    "prop-cp-chu-ridge": "props/prop-cp-chu-ridge.png",
+    "prop-cp-willow-field": "props/prop-cp-willow-field.png",
+    "prop-cp-fg-willow": "props/prop-cp-fg-willow.png"
+  },
+  "npcs": {
+    "npc-cp-chonger-huyan": "npcs/npc-cp-chonger-huyan.png",
+    "npc-cp-xianzhen-chariot": "npcs/npc-cp-xianzhen-chariot.png",
+    "npc-cp-ziyu-doubo": "npcs/npc-cp-ziyu-doubo.png",
+    "npc-cp-farmers": "npcs/npc-cp-farmers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(224, 198, 156, 0)",
+      "midColor": "rgba(196, 180, 152, 0.22)",
+      "bottomColor": "rgba(117, 103, 79, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(232, 206, 168, 0.24)",
+    "mistTop": 362,
+    "items": [
+      {
+        "asset": "prop-cp-far-plains",
+        "x": 540,
+        "y": 530,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+    "layers": [
+    {
+      "id": "midfar-chengpu-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-cp-midfar-battlefield",
+          "x": 0,
+          "y": 568,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 72,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 38, 26, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-cp-jin-platform",
+          "x": 460,
+          "y": 558,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-cp-tiger-chariot",
+          "x": 1575,
+          "y": 560,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-cp-chu-ridge",
+          "x": 3055,
+          "y": 558,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-cp-willow-field",
+          "x": 3618,
+          "y": 560,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 160, "ry": 11, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "cp-chonger-huyan",
+          "patrolId": "cp-chonger-huyan",
+          "asset": "npc-cp-chonger-huyan",
+          "x": 920,
+          "y": 562,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "cp-xianzhen-chariot",
+          "patrolId": "cp-xianzhen-chariot",
+          "asset": "npc-cp-xianzhen-chariot",
+          "x": 2015,
+          "y": 562,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "cp-ziyu-doubo",
+          "patrolId": "cp-ziyu-doubo",
+          "asset": "npc-cp-ziyu-doubo",
+          "x": 2755,
+          "y": 562,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 132, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "cp-farmers",
+          "patrolId": "cp-farmers",
+          "asset": "npc-cp-farmers",
+          "x": 3370,
+          "y": 562,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "prop-cp-fg-willow",
+          "x": 110,
+          "y": 736,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 212, 148, 0.06)",
+    "tintNight": "rgba(38, 42, 54, 0.14)",
+    "vignette": 0.18
+  }
+}

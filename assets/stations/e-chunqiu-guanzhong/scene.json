@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "05-chunqiu",
+  "title": "管仲相齐",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(245, 224, 186, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-gz-far-qihills": "props/prop-gz-far-qihills.png",
+    "prop-gz-midfar-linzi": "props/prop-gz-midfar-linzi.png",
+    "prop-gz-palace-steps": "props/prop-gz-palace-steps.png",
+    "prop-gz-altar-scrolls": "props/prop-gz-altar-scrolls.png",
+    "prop-gz-salt-market": "props/prop-gz-salt-market.png",
+    "prop-gz-fg-willow": "props/prop-gz-fg-willow.png"
+  },
+  "npcs": {
+    "npc-gz-baoshuya": "npcs/npc-gz-baoshuya.png",
+    "npc-gz-huangong-guanzhong": "npcs/npc-gz-huangong-guanzhong.png",
+    "npc-gz-officials-salt": "npcs/npc-gz-officials-salt.png",
+    "npc-gz-merchants": "npcs/npc-gz-merchants.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(236, 224, 198, 0)",
+      "midColor": "rgba(178, 166, 144, 0.20)",
+      "bottomColor": "rgba(116, 106, 90, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(242, 228, 200, 0.26)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-gz-far-qihills",
+        "x": 520,
+        "y": 534,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.40,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-linzi-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-gz-midfar-linzi",
+          "x": 0,
+          "y": 562,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 80,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 42, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-gz-palace-steps",
+          "x": 460,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-gz-altar-scrolls",
+          "x": 1560,
+          "y": 556,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 170, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-gz-salt-market",
+          "x": 3205,
+          "y": 556,
+          "scale": 0.325,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "gz-baoshuya",
+          "patrolId": "gz-baoshuya",
+          "asset": "npc-gz-baoshuya",
+          "x": 960,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "gz-huangong-guanzhong",
+          "patrolId": "gz-huangong-guanzhong",
+          "asset": "npc-gz-huangong-guanzhong",
+          "x": 2080,
+          "y": 560,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "gz-officials-salt",
+          "patrolId": "gz-officials-salt",
+          "asset": "npc-gz-officials-salt",
+          "x": 2740,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "gz-merchants",
+          "patrolId": "gz-merchants",
+          "asset": "npc-gz-merchants",
+          "x": 3595,
+          "y": 560,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 136, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-gz-fg-willow",
+          "x": 110,
+          "y": 736,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 178, 0.05)",
+    "tintNight": "rgba(36, 44, 54, 0.14)",
+    "vignette": 0.16
+  }
+}

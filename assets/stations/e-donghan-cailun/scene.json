@@ -1,0 +1,200 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "09-donghan",
+  "title": "蔡伦献新纸",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 372,
+    "height": 164,
+    "color": "rgba(232, 224, 206, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.30
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.22,
+      "density": 0.28,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-cl-far-mangshan": "props/prop-cl-far-mangshan.png",
+    "prop-cl-midfar-luoyang": "props/prop-cl-midfar-luoyang.png",
+    "prop-cl-steaming-vat": "props/prop-cl-steaming-vat.png",
+    "prop-cl-drying-wall": "props/prop-cl-drying-wall.png",
+    "prop-cl-scroll-table": "props/prop-cl-scroll-table.png"
+  },
+  "npcs": {
+    "npc-cl-craftsmen": "npcs/npc-cl-craftsmen.png",
+    "npc-cl-cailun": "npcs/npc-cl-cailun.png",
+    "npc-cl-scholars": "npcs/npc-cl-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(224, 214, 196, 0)",
+      "midColor": "rgba(166, 156, 138, 0.20)",
+      "bottomColor": "rgba(96, 86, 74, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(226, 224, 214, 0.24)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-cl-far-mangshan",
+        "x": 640,
+        "y": 518,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.72,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-luoyang-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-cl-midfar-luoyang",
+          "x": 0,
+          "y": 562,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(88, 76, 58, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-cl-steaming-vat",
+          "x": 380,
+          "y": 558,
+          "scale": 0.335,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 152, "ry": 10, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-cl-drying-wall",
+          "x": 1620,
+          "y": 556,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-cl-scroll-table",
+          "x": 2890,
+          "y": 558,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 136, "ry": 10, "alpha": 0.30 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "cl-craftsmen",
+          "patrolId": "cl-craftsmen",
+          "asset": "npc-cl-craftsmen",
+          "x": 900,
+          "y": 560,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 4,
+          "driftRange": 12,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.34 }
+        },
+        {
+          "id": "cl-cailun",
+          "patrolId": "cl-cailun",
+          "asset": "npc-cl-cailun",
+          "x": 2140,
+          "y": 560,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 10,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "cl-scholars",
+          "patrolId": "cl-scholars",
+          "asset": "npc-cl-scholars",
+          "x": 3420,
+          "y": 560,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 168, 0.05)",
+    "tintNight": "rgba(44, 38, 34, 0.12)",
+    "vignette": 0.14
+  }
+}

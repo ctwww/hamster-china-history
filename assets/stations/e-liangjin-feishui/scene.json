@@ -1,0 +1,219 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "11-liangjin",
+  "title": "淝水之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(154, 174, 184, 0.28)"
+  },
+  "waterStrip": {
+    "y": 506,
+    "height": 54,
+    "topColor": "rgba(102, 132, 142, 0.12)",
+    "midColor": "rgba(78, 112, 126, 0.34)",
+    "bottomColor": "rgba(48, 72, 84, 0.46)",
+    "shimmerColor": "rgba(232, 220, 198, 0.36)",
+    "rippleColor": "rgba(210, 224, 228, 0.28)",
+    "reflectionColor": "rgba(164, 188, 196, 0.30)",
+    "alpha": 0.74,
+    "density": 1.12,
+    "parallax": 0.94
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.38,
+      "density": 0.56,
+      "speed": 0.44
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.46,
+      "density": 0.52,
+      "speed": 0.62
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-fs-far-bagong": "props/prop-fs-far-bagong.png",
+    "prop-fs-midfar-river": "props/prop-fs-midfar-river.png",
+    "prop-fs-wooden-bridge": "props/prop-fs-wooden-bridge.png",
+    "prop-fs-shouyang-pavilion": "props/prop-fs-shouyang-pavilion.png",
+    "prop-fs-north-watchtower": "props/prop-fs-north-watchtower.png"
+  },
+  "npcs": {
+    "npc-fs-beifu-soldiers": "npcs/npc-fs-beifu-soldiers.png",
+    "npc-fs-xiean-xiexuan": "npcs/npc-fs-xiean-xiexuan.png",
+    "npc-fs-fujian": "npcs/npc-fs-fujian.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(154, 174, 184, 0)",
+      "midColor": "rgba(96, 114, 122, 0.22)",
+      "bottomColor": "rgba(52, 58, 62, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(154, 176, 186, 0.28)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-fs-far-bagong",
+        "x": 640,
+        "y": 516,
+        "scale": 0.85,
+        "anchorY": 1.0,
+        "alpha": 0.54,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-feishui-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-fs-midfar-river",
+          "x": 0,
+          "y": 562,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 50, 58, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "feishui-wooden-bridge",
+          "asset": "prop-fs-wooden-bridge",
+          "x": 420,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 220, "ry": 11, "alpha": 0.30 }
+        },
+        {
+          "id": "feishui-shouyang-pavilion",
+          "asset": "prop-fs-shouyang-pavilion",
+          "x": 1620,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "id": "feishui-north-watchtower",
+          "asset": "prop-fs-north-watchtower",
+          "x": 3060,
+          "y": 556,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "fs-beifu-soldiers",
+          "patrolId": "fs-beifu-soldiers",
+          "asset": "npc-fs-beifu-soldiers",
+          "x": 980,
+          "y": 562,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 6,
+          "driftRange": 12,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "fs-xiean-xiexuan",
+          "patrolId": "fs-xiean-xiexuan",
+          "asset": "npc-fs-xiean-xiexuan",
+          "x": 2140,
+          "y": 562,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "fs-fujian",
+          "patrolId": "fs-fujian",
+          "asset": "npc-fs-fujian",
+          "x": 3510,
+          "y": 562,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "ash-tragic",
+      "strength": 0.46
+    },
+    "tint": "rgba(146, 170, 182, 0.05)",
+    "tintNight": "rgba(26, 36, 46, 0.16)",
+    "vignette": 0.20
+  }
+}

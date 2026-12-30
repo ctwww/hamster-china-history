@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "05-chunqiu",
+  "title": "葵丘会盟",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 372,
+    "height": 164,
+    "color": "rgba(244, 222, 180, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-kc-far-plains": "props/prop-kc-far-plains.png",
+    "prop-kc-midfar-altar": "props/prop-kc-midfar-altar.png",
+    "prop-kc-envoy-stage": "props/prop-kc-envoy-stage.png",
+    "prop-kc-alliance-altar": "props/prop-kc-alliance-altar.png",
+    "prop-kc-song-stall": "props/prop-kc-song-stall.png",
+    "fg-kc-banners": "props/fg-kc-banners.png"
+  },
+  "npcs": {
+    "npc-kc-zaikong": "npcs/npc-kc-zaikong.png",
+    "npc-kc-huangong-guanzhong": "npcs/npc-kc-huangong-guanzhong.png",
+    "npc-kc-lords": "npcs/npc-kc-lords.png",
+    "npc-kc-villagers": "npcs/npc-kc-villagers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 214, 184, 0)",
+      "midColor": "rgba(176, 158, 128, 0.20)",
+      "bottomColor": "rgba(123, 110, 87, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(240, 226, 198, 0.24)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-kc-far-plains",
+        "x": 520,
+        "y": 534,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.40,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-altar-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-kc-midfar-altar",
+          "x": 0,
+          "y": 562,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 72,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 38, 28, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-kc-envoy-stage",
+          "x": 400,
+          "y": 558,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 180, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-kc-alliance-altar",
+          "x": 1500,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.35 }
+        },
+        {
+          "asset": "prop-kc-song-stall",
+          "x": 3060,
+          "y": 558,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "kc-zaikong",
+          "patrolId": "kc-zaikong",
+          "asset": "npc-kc-zaikong",
+          "x": 920,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "kc-huangong-guanzhong",
+          "patrolId": "kc-huangong-guanzhong",
+          "asset": "npc-kc-huangong-guanzhong",
+          "x": 2020,
+          "y": 560,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "kc-lords",
+          "patrolId": "kc-lords",
+          "asset": "npc-kc-lords",
+          "x": 2580,
+          "y": 560,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 140, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "kc-villagers",
+          "patrolId": "kc-villagers",
+          "asset": "npc-kc-villagers",
+          "x": 3520,
+          "y": 560,
+          "scale": 0.260,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-banners-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-kc-banners",
+          "x": 110,
+          "y": 730,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-autumn",
+    "tint": "rgba(248, 224, 178, 0.05)",
+    "tintNight": "rgba(32, 40, 56, 0.14)",
+    "vignette": 0.16
+  }
+}

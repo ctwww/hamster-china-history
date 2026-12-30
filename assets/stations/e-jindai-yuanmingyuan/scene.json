@@ -1,0 +1,276 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "火烧圆明园",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 360,
+    "height": 176,
+    "color": "rgba(182, 138, 108, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.48,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.44,
+      "speed": 0.38
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ymy-far-gardens": "props/prop-ymy-far-gardens.png",
+    "prop-ymy-midfar-ruins": "props/prop-ymy-midfar-ruins.png",
+    "prop-ymy-haidian-cart": "props/prop-ymy-haidian-cart.png",
+    "prop-ymy-xianliang-scroll": "props/prop-ymy-xianliang-scroll.png",
+    "prop-ymy-dashuifa-ruins": "props/prop-ymy-dashuifa-ruins.png",
+    "fg-ymy-lotus": "props/fg-ymy-lotus.png",
+    "fg-ymy-haze": "props/fg-ymy-haze.png"
+  },
+  "npcs": {
+    "npc-ymy-farmers": "npcs/npc-ymy-farmers.png",
+    "npc-ymy-guardians": "npcs/npc-ymy-guardians.png",
+    "npc-ymy-plunderers": "npcs/npc-ymy-plunderers.png",
+    "npc-ymy-awakened": "npcs/npc-ymy-awakened.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 492,
+      "height": 68,
+      "topColor": "rgba(154, 130, 114, 0)",
+      "midColor": "rgba(104, 92, 86, 0.24)",
+      "bottomColor": "rgba(58, 52, 52, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(180, 146, 120, 0.24)",
+    "mistTop": 328,
+    "items": [
+      {
+        "asset": "prop-ymy-far-gardens",
+        "x": 520,
+        "y": 432,
+        "scale": 0.42,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yuanmingyuan-ruins",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "depthTint": "rgba(68, 56, 52, 0.08)",
+      "items": [
+        {
+          "asset": "prop-ymy-midfar-ruins",
+          "x": 0,
+          "y": 548,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(54, 46, 44, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "ymy-haidian-cart",
+          "asset": "prop-ymy-haidian-cart",
+          "x": 440,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "ymy-xianliang-scroll",
+          "asset": "prop-ymy-xianliang-scroll",
+          "x": 1410,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 172, "ry": 11, "alpha": 0.38 }
+        },
+        {
+          "id": "ymy-dashuifa-ruins",
+          "asset": "prop-ymy-dashuifa-ruins",
+          "x": 2390,
+          "y": 560,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.40 },
+          "glow": [
+            {
+              "x": -16,
+              "y": -268,
+              "r": 168,
+              "color": "rgba(232, 152, 88, 0.24)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 1.6
+            },
+            {
+              "x": 92,
+              "y": -46,
+              "r": 86,
+              "color": "rgba(222, 166, 98, 0.22)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ymy-farmers",
+          "patrolId": "ymy-farmers",
+          "asset": "npc-ymy-farmers",
+          "x": 860,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.2,
+          "driftRange": 6,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ymy-guardians",
+          "patrolId": "ymy-guardians",
+          "asset": "npc-ymy-guardians",
+          "x": 1760,
+          "y": 562,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ymy-plunderers",
+          "patrolId": "ymy-plunderers",
+          "asset": "npc-ymy-plunderers",
+          "x": 2800,
+          "y": 562,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ymy-awakened",
+          "patrolId": "ymy-awakened",
+          "asset": "npc-ymy-awakened",
+          "x": 3280,
+          "y": 562,
+          "scale": 0.240,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -24,
+            "y": -132,
+            "r": 84,
+            "color": "rgba(118, 192, 206, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-lotus-haze-frame",
+      "zOrder": "foreground",
+      "parallax": 1.14,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-ymy-lotus",
+          "x": 110,
+          "y": 626,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-ymy-haze",
+          "x": 3560,
+          "y": 598,
+          "scale": 0.38,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(180, 148, 128, 0.06)",
+    "tintNight": "rgba(32, 30, 36, 0.16)",
+    "vignette": 0.22
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "version": 2,
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth",
+  "atmosphereExtras": "dust",
+  "horizonMist": {
+    "y": 390,
+    "height": 140,
+    "color": "rgba(224, 184, 138, 0.24)"
+  },
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.022,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-donghan-midfar-luoyang": "props/prop-donghan-midfar-luoyang.png",
+    "prop-paper-workshop-hall": "props/prop-paper-workshop-hall.png",
+    "prop-paper-vat": "props/prop-paper-vat.png",
+    "prop-taixue-hall": "props/prop-taixue-hall.png",
+    "prop-baima-temple": "props/prop-baima-temple.png",
+    "prop-seismoscope": "props/prop-seismoscope.png",
+    "prop-bronze-horse-stage": "props/prop-bronze-horse-stage.png",
+    "prop-city-gate-post": "props/prop-city-gate-post.png",
+    "prop-flying-papers": "props/prop-flying-papers.png"
+  },
+  "npcs": {
+    "npc-cailun-artisans": "npcs/npc-cailun-artisans.png",
+    "npc-taixue-scholars": "npcs/npc-taixue-scholars.png",
+    "npc-zhangheng": "npcs/npc-zhangheng.png",
+    "npc-refugees-daoist": "npcs/npc-refugees-daoist.png",
+    "npc-han-courier": "npcs/npc-han-courier.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "../../shared/grounding/ground-palace-wall-clean.png",
+      "y": 554,
+      "height": 92,
+      "parallax": 1.0,
+      "alpha": 0.74,
+      "seamlessBlend": 72,
+      "tint": "rgba(58, 44, 34, 0.14)"
+    },
+    "baseMist": {
+      "y": 488,
+      "height": 70,
+      "topColor": "rgba(232, 198, 152, 0)",
+      "midColor": "rgba(148, 114, 82, 0.20)",
+      "bottomColor": "rgba(62, 46, 36, 0.42)"
+    }
+  },
+  "layers": [
+    {
+      "id": "midfar-luoyang-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-donghan-midfar-luoyang",
+          "x": 0,
+          "y": 562,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "flying-papers-sky",
+      "zOrder": "behind-road",
+      "parallax": 1.0,
+      "depthAlpha": 0.95,
+      "items": [
+        {
+          "asset": "prop-flying-papers",
+          "x": 485,
+          "y": 248,
+          "scale": 0.145,
+          "anchorY": 0.5,
+          "bobAmp": 5,
+          "bobFreq": 1.4,
+          "phaseOffset": 0.2,
+          "alpha": 0.94,
+          "shadow": false
+        },
+        {
+          "asset": "prop-flying-papers",
+          "x": 1685,
+          "y": 236,
+          "scale": 0.135,
+          "anchorY": 0.5,
+          "flipX": true,
+          "bobAmp": 6,
+          "bobFreq": 1.25,
+          "phaseOffset": 1.9,
+          "alpha": 0.92,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 36, 28, 0.08)",
+      "depthAlpha": 0.98,
+      "items": [
+        {
+          "asset": "prop-paper-workshop-hall",
+          "x": 300,
+          "y": 554,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "shadow": {
+            "rx": 215,
+            "ry": 14,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -165,
+            "r": 210,
+            "color": "rgba(255, 232, 184, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-paper-vat",
+          "x": 1030,
+          "y": 556,
+          "scale": 0.118,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": {
+            "rx": 88,
+            "ry": 10,
+            "alpha": 0.32
+          }
+        },
+        {
+          "asset": "prop-taixue-hall",
+          "x": 1510,
+          "y": 554,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "shadow": {
+            "rx": 240,
+            "ry": 14,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -190,
+            "r": 230,
+            "color": "rgba(255, 224, 168, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-baima-temple",
+          "x": 2290,
+          "y": 554,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "edgeFeather": 34,
+          "shadow": {
+            "rx": 185,
+            "ry": 13,
+            "alpha": 0.34
+          }
+        },
+        {
+          "asset": "prop-seismoscope",
+          "x": 2710,
+          "y": 556,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": {
+            "rx": 112,
+            "ry": 12,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -140,
+            "r": 165,
+            "color": "rgba(235, 206, 138, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "asset": "prop-bronze-horse-stage",
+          "x": 3115,
+          "y": 556,
+          "scale": 0.185,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": {
+            "rx": 116,
+            "ry": 11,
+            "alpha": 0.34
+          }
+        },
+        {
+          "asset": "prop-city-gate-post",
+          "x": 3440,
+          "y": 554,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 38,
+          "shadow": {
+            "rx": 220,
+            "ry": 14,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": -60,
+            "y": -210,
+            "r": 220,
+            "color": "rgba(226, 138, 86, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "cailun-artisans",
+          "patrolId": "cailun-artisans",
+          "asset": "npc-cailun-artisans",
+          "x": 685,
+          "y": 560,
+          "scale": 0.222,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 88,
+            "ry": 8,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 58,
+            "y": -145,
+            "r": 125,
+            "color": "rgba(255, 242, 208, 0.30)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "taixue-scholars",
+          "patrolId": "taixue-scholars",
+          "asset": "npc-taixue-scholars",
+          "x": 1925,
+          "y": 560,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.1,
+          "driftSpeed": 12,
+          "driftRange": 42,
+          "pauseSec": 2.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 92,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "zhangheng",
+          "patrolId": "zhangheng",
+          "asset": "npc-zhangheng",
+          "x": 2895,
+          "y": 560,
+          "scale": 0.218,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 102,
+            "ry": 9,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "refugees-daoist",
+          "patrolId": "refugees-daoist",
+          "asset": "npc-refugees-daoist",
+          "x": 3445,
+          "y": 560,
+          "scale": 0.222,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.0,
+          "driftSpeed": 10,
+          "driftRange": 28,
+          "pauseSec": 2.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 96,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "han-courier",
+          "patrolId": "han-courier",
+          "asset": "npc-han-courier",
+          "x": 3695,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 2.2,
+          "bobFreq": 3.0,
+          "driftSpeed": 22,
+          "driftRange": 55,
+          "pauseSec": 1.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.2,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 115,
+            "ry": 9,
+            "alpha": 0.38
+          }
+        }
+      ]
+    }
+  ],
+  "foreground": {
+    "parallax": 1.38,
+    "depthBlurAlpha": 0.45,
+    "tint": "rgba(42, 32, 24, 0.18)",
+    "tileWidth": 2560,
+    "items": [
+      {
+        "asset": "prop-flying-papers",
+        "x": 880,
+        "y": 168,
+        "scale": 0.14,
+        "anchorY": 0.5,
+        "alpha": 0.42,
+        "swayAmp": 2.0,
+        "swayFreq": 1.4
+      },
+      {
+        "asset": "prop-flying-papers",
+        "x": 2280,
+        "y": 176,
+        "scale": 0.135,
+        "flipX": true,
+        "anchorY": 0.5,
+        "alpha": 0.36,
+        "swayAmp": 2.2,
+        "swayFreq": 1.25
+      }
+    ]
+  },
+  "atmosphere": {
+    "tint": "rgba(238, 206, 162, 0.05)",
+    "tintNight": "rgba(116, 62, 42, 0.14)",
+    "vignette": 0.20
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "签订《辛丑条约》",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 358,
+    "height": 162,
+    "color": "rgba(92, 108, 134, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.44,
+      "speed": 0.40
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.34,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-xcty-far-beijing": "props/prop-xcty-far-beijing.png",
+    "prop-xcty-midfar-legation": "props/prop-xcty-midfar-legation.png",
+    "prop-xcty-treaty-hall": "props/prop-xcty-treaty-hall.png",
+    "prop-xcty-iron-gate": "props/prop-xcty-iron-gate.png",
+    "prop-xcty-street-corner": "props/prop-xcty-street-corner.png",
+    "fg-xcty-seal-leaves": "props/fg-xcty-seal-leaves.png"
+  },
+  "npcs": {
+    "npc-xcty-qing-envoys": "npcs/npc-xcty-qing-envoys.png",
+    "npc-xcty-foreign-envoys": "npcs/npc-xcty-foreign-envoys.png",
+    "npc-xcty-scholar-artisan": "npcs/npc-xcty-scholar-artisan.png",
+    "npc-xcty-watchman-youth": "npcs/npc-xcty-watchman-youth.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 66,
+      "topColor": "rgba(74, 86, 106, 0)",
+      "midColor": "rgba(44, 52, 66, 0.24)",
+      "bottomColor": "rgba(24, 28, 36, 0.40)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(64, 80, 108, 0.28)",
+    "mistTop": 318,
+    "items": [
+      {
+        "asset": "prop-xcty-far-beijing",
+        "x": 420,
+        "y": 496,
+        "scale": 0.70,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-xcty-legation",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "depthTint": "rgba(36, 46, 62, 0.12)",
+      "items": [
+        {
+          "asset": "prop-xcty-midfar-legation",
+          "x": 160,
+          "y": 554,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(28, 36, 52, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "xcty-treaty-hall",
+          "asset": "prop-xcty-treaty-hall",
+          "x": 1130,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 198, "ry": 12, "alpha": 0.40 },
+          "glow": [
+            {
+              "x": -78,
+              "y": -282,
+              "r": 120,
+              "color": "rgba(216, 232, 250, 0.24)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 1.9
+            },
+            {
+              "x": 78,
+              "y": -282,
+              "r": 120,
+              "color": "rgba(216, 232, 250, 0.24)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 1.9
+            },
+            {
+              "x": 62,
+              "y": -124,
+              "r": 68,
+              "color": "rgba(244, 198, 114, 0.22)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.5
+            }
+          ]
+        },
+        {
+          "id": "xcty-iron-gate",
+          "asset": "prop-xcty-iron-gate",
+          "x": 2320,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.40 },
+          "glow": [
+            {
+              "x": -110,
+              "y": -292,
+              "r": 92,
+              "color": "rgba(216, 232, 250, 0.24)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 2.0
+            },
+            {
+              "x": 110,
+              "y": -292,
+              "r": 92,
+              "color": "rgba(216, 232, 250, 0.24)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 2.0
+            }
+          ]
+        },
+        {
+          "id": "xcty-street-corner",
+          "asset": "prop-xcty-street-corner",
+          "x": 3080,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 184, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": -12,
+            "y": -148,
+            "r": 115,
+            "color": "rgba(236, 164, 72, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "xcty-qing-envoys",
+          "patrolId": "xcty-qing-envoys",
+          "asset": "npc-xcty-qing-envoys",
+          "x": 815,
+          "y": 566,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 9, "alpha": 0.40 }
+        },
+        {
+          "id": "xcty-foreign-envoys",
+          "patrolId": "xcty-foreign-envoys",
+          "asset": "npc-xcty-foreign-envoys",
+          "x": 1420,
+          "y": 566,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.40 }
+        },
+        {
+          "id": "xcty-scholar-artisan",
+          "patrolId": "xcty-scholar-artisan",
+          "asset": "npc-xcty-scholar-artisan",
+          "x": 2655,
+          "y": 566,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 9, "alpha": 0.40 }
+        },
+        {
+          "id": "xcty-watchman-youth",
+          "patrolId": "xcty-watchman-youth",
+          "asset": "npc-xcty-watchman-youth",
+          "x": 3445,
+          "y": 566,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": -86,
+            "y": -108,
+            "r": 110,
+            "color": "rgba(236, 164, 72, 0.36)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-seal-leaves-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-xcty-seal-leaves",
+          "x": 290,
+          "y": 735,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "cool-night",
+    "tint": "rgba(38, 52, 74, 0.08)",
+    "tintNight": "rgba(22, 30, 46, 0.20)",
+    "vignette": 0.22
+  }
+}

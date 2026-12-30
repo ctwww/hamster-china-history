@@ -1,0 +1,261 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "09-donghan",
+  "title": "地动仪验陇西震",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(236, 226, 206, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.32
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.16,
+      "density": 0.30,
+      "speed": 0.24
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ddy-far-luoyang": "props/prop-ddy-far-luoyang.png",
+    "prop-ddy-midfar-lingtai": "props/prop-ddy-midfar-lingtai.png",
+    "prop-ddy-clepsydra": "props/prop-ddy-clepsydra.png",
+    "prop-ddy-seismoscope": "props/prop-ddy-seismoscope.png",
+    "prop-ddy-post-gate": "props/prop-ddy-post-gate.png",
+    "fg-ddy-sunbeam": "props/fg-ddy-sunbeam.png"
+  },
+  "npcs": {
+    "npc-ddy-clerk": "npcs/npc-ddy-clerk.png",
+    "npc-ddy-assistants": "npcs/npc-ddy-assistants.png",
+    "npc-ddy-zhangheng": "npcs/npc-ddy-zhangheng.png",
+    "npc-ddy-courier": "npcs/npc-ddy-courier.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(226, 220, 206, 0)",
+      "midColor": "rgba(156, 150, 140, 0.22)",
+      "bottomColor": "rgba(94, 88, 80, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(218, 226, 230, 0.24)",
+    "mistTop": 358,
+    "items": [
+      {
+        "asset": "prop-ddy-far-luoyang",
+        "x": 0,
+        "y": 530,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-lingtai-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-ddy-midfar-lingtai",
+          "x": 0,
+          "y": 562,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(76, 68, 56, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ddy-clepsydra",
+          "x": 500,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-ddy-seismoscope",
+          "x": 1790,
+          "y": 556,
+          "scale": 0.355,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 146, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": -96,
+            "y": -98,
+            "r": 96,
+            "color": "rgba(248, 214, 102, 0.38)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "asset": "prop-ddy-post-gate",
+          "x": 2980,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 208, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ddy-clerk",
+          "patrolId": "ddy-clerk",
+          "asset": "npc-ddy-clerk",
+          "x": 885,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.3,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ddy-assistants",
+          "patrolId": "ddy-assistants",
+          "asset": "npc-ddy-assistants",
+          "x": 1410,
+          "y": 560,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ddy-zhangheng",
+          "patrolId": "ddy-zhangheng",
+          "asset": "npc-ddy-zhangheng",
+          "x": 2315,
+          "y": 560,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -52,
+            "y": -140,
+            "r": 102,
+            "color": "rgba(246, 224, 166, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "ddy-courier",
+          "patrolId": "ddy-courier",
+          "asset": "npc-ddy-courier",
+          "x": 3465,
+          "y": 560,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 58,
+            "y": -145,
+            "r": 96,
+            "color": "rgba(218, 86, 62, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-sunbeam-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-ddy-sunbeam",
+          "x": 85,
+          "y": -6,
+          "scale": 0.44,
+          "anchorY": 0.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 178, 0.05)",
+    "tintNight": "rgba(38, 42, 56, 0.14)",
+    "vignette": 0.14
+  }
+}

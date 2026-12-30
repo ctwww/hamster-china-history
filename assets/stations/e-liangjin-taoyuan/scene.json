@@ -1,0 +1,220 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "11-liangjin",
+  "title": "陶渊明归隐",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(244, 218, 178, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.45,
+      "speed": 0.30
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.42,
+      "density": 0.48,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ty-far-nanshan": "props/prop-ty-far-nanshan.png",
+    "prop-ty-midfar-village": "props/prop-ty-midfar-village.png",
+    "prop-ty-ferry-boat": "props/prop-ty-ferry-boat.png",
+    "prop-ty-fence-chrysanthemum": "props/prop-ty-fence-chrysanthemum.png",
+    "prop-ty-five-willows": "props/prop-ty-five-willows.png"
+  },
+  "npcs": {
+    "npc-ty-ferry-clerk": "npcs/npc-ty-ferry-clerk.png",
+    "npc-ty-farmers": "npcs/npc-ty-farmers.png",
+    "npc-ty-taoyuanming": "npcs/npc-ty-taoyuanming.png",
+    "npc-ty-children": "npcs/npc-ty-children.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(240, 214, 174, 0)",
+      "midColor": "rgba(182, 158, 126, 0.18)",
+      "bottomColor": "rgba(104, 88, 68, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(244, 222, 188, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-ty-far-nanshan",
+        "x": 640,
+        "y": 508,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.58,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-chaisang-village",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-ty-midfar-village",
+          "x": 0,
+          "y": 562,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 54, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ty-ferry-boat",
+          "x": 400,
+          "y": 558,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 185, "ry": 12, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-ty-fence-chrysanthemum",
+          "x": 1910,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 160, "ry": 11, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-ty-five-willows",
+          "x": 2920,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 205, "ry": 12, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ty-ferry-clerk",
+          "patrolId": "ty-ferry-clerk",
+          "asset": "npc-ty-ferry-clerk",
+          "x": 900,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.32 }
+        },
+        {
+          "id": "ty-farmers",
+          "patrolId": "ty-farmers",
+          "asset": "npc-ty-farmers",
+          "x": 1480,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 8, "alpha": 0.32 }
+        },
+        {
+          "id": "ty-taoyuanming",
+          "patrolId": "ty-taoyuanming",
+          "asset": "npc-ty-taoyuanming",
+          "x": 2380,
+          "y": 562,
+          "scale": 0.240,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.5,
+          "driftSpeed": 2.5,
+          "driftRange": 8,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "ty-children",
+          "patrolId": "ty-children",
+          "asset": "npc-ty-children",
+          "x": 3420,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.32 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(240, 210, 165, 0.05)",
+    "tintNight": "rgba(42, 48, 62, 0.14)",
+    "vignette": 0.14
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "19-jindai",
+  "title": "签订《南京条约》",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 386,
+    "height": 148,
+    "color": "rgba(182, 174, 158, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.50,
+      "speed": 0.44
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.36,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-njt-far-yangtze": "prop-njt-far-yangtze.png",
+    "prop-njt-midfar-nanjing": "prop-njt-midfar-nanjing.png",
+    "prop-njt-port-cloth": "props/prop-njt-port-cloth.png",
+    "prop-njt-jinghai-table": "props/prop-njt-jinghai-table.png",
+    "prop-njt-warship-stele": "props/prop-njt-warship-stele.png",
+    "fg-njt-smoke": "props/fg-njt-smoke.png"
+  },
+  "npcs": {
+    "npc-njt-weavers": "npcs/npc-njt-weavers.png",
+    "npc-njt-qiying": "npcs/npc-njt-qiying.png",
+    "npc-njt-pottinger": "npcs/npc-njt-pottinger.png",
+    "npc-njt-scholars": "npcs/npc-njt-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(182, 174, 158, 0)",
+      "midColor": "rgba(132, 128, 118, 0.22)",
+      "bottomColor": "rgba(76, 74, 68, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(176, 170, 158, 0.24)",
+    "mistTop": 368,
+    "items": [
+      {
+        "asset": "prop-njt-far-yangtze",
+        "x": 1500,
+        "y": 448,
+        "scale": 0.70,
+        "anchorY": 1.0,
+        "alpha": 0.34,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-nanjing-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.40,
+      "depthTint": "rgba(164, 166, 160, 0.20)",
+      "items": [
+        {
+          "asset": "prop-njt-midfar-nanjing",
+          "x": 0,
+          "y": 546,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 46, 44, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "njt-port-cloth",
+          "asset": "prop-njt-port-cloth",
+          "x": 440,
+          "y": 558,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "njt-jinghai-table",
+          "asset": "prop-njt-jinghai-table",
+          "x": 1920,
+          "y": 558,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 205, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -86,
+            "r": 125,
+            "color": "rgba(236, 224, 194, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "njt-warship-stele",
+          "asset": "prop-njt-warship-stele",
+          "x": 3310,
+          "y": 558,
+          "scale": 0.53,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "njt-weavers",
+          "patrolId": "njt-weavers",
+          "asset": "npc-njt-weavers",
+          "x": 920,
+          "y": 564,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "njt-qiying",
+          "patrolId": "njt-qiying",
+          "asset": "npc-njt-qiying",
+          "x": 1470,
+          "y": 564,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "njt-pottinger",
+          "patrolId": "njt-pottinger",
+          "asset": "npc-njt-pottinger",
+          "x": 2375,
+          "y": 564,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "njt-scholars",
+          "patrolId": "njt-scholars",
+          "asset": "npc-njt-scholars",
+          "x": 2810,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-smoke-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-njt-smoke",
+          "x": 68,
+          "y": 668,
+          "scale": 0.34,
+          "anchorY": 0.78,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(104, 102, 96, 0.06)",
+    "tintNight": "rgba(30, 34, 42, 0.16)",
+    "vignette": 0.22
+  }
+}

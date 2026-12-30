@@ -1,0 +1,370 @@
+{
+  "version": 2,
+  "panoramaWidth": 5120,
+  "farParallax": 0.22,
+  "roadTheme": {
+    "preset": "stone-imperial",
+    "nightOverride": 0.14
+  },
+  "horizonMist": {
+    "y": 388,
+    "height": 146,
+    "color": "rgba(255, 224, 158, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.36,
+      "density": 0.58
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-kaiguo-midfar-changan": "props/prop-kaiguo-midfar-changan.png",
+    "prop-tiananmen-rostrum": "props/prop-tiananmen-rostrum.png",
+    "prop-plaza-flagpole-flag": "props/prop-plaza-flagpole-flag.png",
+    "prop-salute-cannons": "props/prop-salute-cannons.png",
+    "prop-changan-archway": "props/prop-changan-archway.png",
+    "prop-beijing-building": "props/prop-beijing-building.png",
+    "prop-vintage-tram": "props/prop-vintage-tram.png"
+  },
+  "npcs": {
+    "npc-kaiguo-youth": "npcs/npc-kaiguo-youth.png",
+    "npc-kaiguo-family": "npcs/npc-kaiguo-family.png",
+    "npc-kaiguo-drummers": "npcs/npc-kaiguo-drummers.png",
+    "npc-kaiguo-recorders": "npcs/npc-kaiguo-recorders.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "./assets/shared/grounding/ground-palace-wall-clean.png",
+      "y": 558,
+      "height": 60,
+      "parallax": 1.0,
+      "alpha": 0.30,
+      "seamlessBlend": 72,
+      "tint": "rgba(146, 52, 34, 0.14)"
+    },
+    "hedge": {
+      "src": "./assets/stations/13-tang-changan/props/prop-street-hedge.png",
+      "y": 562,
+      "height": 30,
+      "parallax": 1.0,
+      "alpha": 0.40,
+      "seamlessBlend": 64,
+      "tint": "rgba(248, 198, 92, 0.14)"
+    },
+    "baseMist": {
+      "y": 498,
+      "height": 58,
+      "topColor": "rgba(255, 232, 168, 0)",
+      "midColor": "rgba(236, 178, 96, 0.16)",
+      "bottomColor": "rgba(118, 68, 42, 0.24)"
+    }
+  },
+  "layers": [
+    {
+      "id": "midfar-changan-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.64,
+      "items": [
+        {
+          "asset": "prop-kaiguo-midfar-changan",
+          "x": 0,
+          "y": 558,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(255, 214, 140, 0.06)",
+      "depthAlpha": 0.98,
+      "items": [
+        {
+          "asset": "prop-tiananmen-rostrum",
+          "x": 340,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 46,
+          "clearHedgeFront": {
+            "widthRatio": 0.62,
+            "feather": 36
+          },
+          "shadow": {
+            "rx": 285,
+            "ry": 15,
+            "alpha": 0.36
+          },
+          "glow": [
+            {
+              "x": -170,
+              "y": -210,
+              "r": 150,
+              "color": "rgba(255, 198, 96, 0.34)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.3
+            },
+            {
+              "x": 170,
+              "y": -210,
+              "r": 150,
+              "color": "rgba(255, 198, 96, 0.34)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.5
+            }
+          ]
+        },
+        {
+          "asset": "prop-plaza-flagpole-flag",
+          "x": 820,
+          "y": 556,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "edgeFeather": 38,
+          "clearHedgeFront": {
+            "widthRatio": 0.56,
+            "feather": 30
+          },
+          "shadow": {
+            "rx": 125,
+            "ry": 12,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": 24,
+            "y": -210,
+            "r": 165,
+            "color": "rgba(255, 216, 118, 0.38)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-salute-cannons",
+          "x": 1410,
+          "y": 558,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "edgeFeather": 38,
+          "clearHedgeFront": {
+            "widthRatio": 0.60,
+            "feather": 28
+          },
+          "shadow": {
+            "rx": 165,
+            "ry": 13,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": -95,
+            "y": -175,
+            "r": 140,
+            "color": "rgba(255, 222, 134, 0.38)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "asset": "prop-changan-archway",
+          "x": 2340,
+          "y": 554,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "clearHedgeFront": {
+            "widthRatio": 0.58,
+            "feather": 34
+          },
+          "shadow": {
+            "rx": 235,
+            "ry": 14,
+            "alpha": 0.35
+          },
+          "glow": [
+            {
+              "x": -110,
+              "y": -195,
+              "r": 145,
+              "color": "rgba(255, 192, 92, 0.34)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.4
+            },
+            {
+              "x": 110,
+              "y": -195,
+              "r": 145,
+              "color": "rgba(255, 192, 92, 0.34)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.6
+            }
+          ]
+        },
+        {
+          "asset": "prop-beijing-building",
+          "x": 3560,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 46,
+          "clearHedgeFront": {
+            "widthRatio": 0.56,
+            "feather": 34
+          },
+          "shadow": {
+            "rx": 200,
+            "ry": 14,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -140,
+            "r": 175,
+            "color": "rgba(255, 212, 128, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-vintage-tram",
+          "x": 4030,
+          "y": 560,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "clearHedgeFront": {
+            "widthRatio": 0.64,
+            "feather": 28
+          },
+          "shadow": {
+            "rx": 155,
+            "ry": 12,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": -130,
+            "y": -88,
+            "r": 72,
+            "color": "rgba(255, 224, 148, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "kaiguo-youth",
+          "patrolId": "kaiguo-youth",
+          "asset": "npc-kaiguo-youth",
+          "x": 1080,
+          "y": 560,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 2.2,
+          "bobFreq": 2.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 88,
+            "ry": 9,
+            "alpha": 0.38
+          }
+        },
+        {
+          "id": "kaiguo-family",
+          "patrolId": "kaiguo-family",
+          "asset": "npc-kaiguo-family",
+          "x": 1750,
+          "y": 560,
+          "scale": 0.239,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 78,
+            "ry": 9,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 52,
+            "y": -88,
+            "r": 125,
+            "color": "rgba(255, 196, 92, 0.36)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        },
+        {
+          "id": "kaiguo-drummers",
+          "patrolId": "kaiguo-drummers",
+          "asset": "npc-kaiguo-drummers",
+          "x": 2860,
+          "y": 560,
+          "scale": 0.250,
+          "anchorY": 1.0,
+          "bobAmp": 2.8,
+          "bobFreq": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 92,
+            "ry": 9,
+            "alpha": 0.38
+          }
+        },
+        {
+          "id": "kaiguo-recorders",
+          "patrolId": "kaiguo-recorders",
+          "asset": "npc-kaiguo-recorders",
+          "x": 4540,
+          "y": 560,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 78,
+            "ry": 9,
+            "alpha": 0.36
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 212, 136, 0.08)",
+    "vignette": 0.16,
+    "halationColor": "rgba(255, 218, 126, 0.30)",
+    "halationAlpha": 0.06
+  }
+}

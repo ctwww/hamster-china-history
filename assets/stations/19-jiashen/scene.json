@@ -1,0 +1,299 @@
+{
+  "version": 2,
+  "panoramaWidth": 5120,
+  "farParallax": 0.24,
+  "roadTheme": "snow-cobble",
+  "atmosphereExtras": "snow",
+  "horizonMist": {
+    "y": 388,
+    "height": 168,
+    "color": "rgba(116, 112, 126, 0.28)"
+  },
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0,
+    "seamless": false,
+    "seamlessBlend": 0,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jiashen-midfar": "props/prop-jiashen-midfar.png",
+    "prop-jingshan-tree-edict": "props/prop-jingshan-tree-edict.png",
+    "prop-forbidden-city-snow": "props/prop-forbidden-city-snow.png",
+    "prop-juyong-watchtower": "props/prop-juyong-watchtower.png",
+    "prop-hongyi-cannon": "props/prop-hongyi-cannon.png",
+    "prop-shanhaiguan-zhendong": "props/prop-shanhaiguan-zhendong.png"
+  },
+  "npcs": {
+    "npc-chongzhen-wang": "npcs/npc-chongzhen-wang.png",
+    "npc-beijing-citizens": "npcs/npc-beijing-citizens.png",
+    "npc-lizicheng-army": "npcs/npc-lizicheng-army.png",
+    "npc-wusangui-guards": "npcs/npc-wusangui-guards.png",
+    "npc-duoergon-banners": "npcs/npc-duoergon-banners.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "./assets/shared/grounding/ground-palace-wall-clean.png",
+      "y": 554,
+      "height": 144,
+      "parallax": 1.0,
+      "alpha": 0.88,
+      "seamlessBlend": 72,
+      "tint": "rgba(32, 30, 42, 0.44)"
+    },
+    "baseMist": {
+      "y": 488,
+      "height": 72,
+      "topColor": "rgba(148, 136, 142, 0)",
+      "midColor": "rgba(92, 86, 102, 0.30)",
+      "bottomColor": "rgba(34, 34, 46, 0.56)"
+    }
+  },
+  "layers": [
+    {
+      "id": "midfar-jiashen-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthTint": "rgba(30, 26, 36, 0.30)",
+      "depthAlpha": 0.78,
+      "items": [
+        {
+          "asset": "prop-jiashen-midfar",
+          "x": 0,
+          "y": 562,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(26, 24, 36, 0.16)",
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-jingshan-tree-edict",
+          "x": 320,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "alpha": 0.97,
+          "edgeFeather": 44,
+          "depthTint": "rgba(26, 24, 36, 0.18)",
+          "clearHedgeFront": { "widthRatio": 0.48, "feather": 34 },
+          "shadow": { "rx": 195, "ry": 14, "alpha": 0.44 }
+        },
+        {
+          "asset": "prop-forbidden-city-snow",
+          "x": 1040,
+          "y": 554,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "alpha": 0.96,
+          "edgeFeather": 56,
+          "depthTint": "rgba(28, 22, 32, 0.20)",
+          "clearHedgeFront": { "widthRatio": 0.48, "feather": 36 },
+          "shadow": { "rx": 310, "ry": 15, "alpha": 0.46 },
+          "glow": {
+            "x": -10,
+            "y": -230,
+            "r": 165,
+            "color": "rgba(218, 108, 68, 0.20)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "asset": "prop-juyong-watchtower",
+          "x": 2860,
+          "y": 554,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "alpha": 0.96,
+          "edgeFeather": 54,
+          "depthTint": "rgba(24, 26, 38, 0.20)",
+          "clearHedgeFront": { "widthRatio": 0.48, "feather": 36 },
+          "shadow": { "rx": 275, "ry": 15, "alpha": 0.46 }
+        },
+        {
+          "asset": "prop-hongyi-cannon",
+          "x": 3420,
+          "y": 556,
+          "scale": 0.29,
+          "anchorY": 1.0,
+          "alpha": 0.97,
+          "edgeFeather": 42,
+          "depthTint": "rgba(24, 26, 38, 0.16)",
+          "clearHedgeFront": { "widthRatio": 0.44, "feather": 30 },
+          "shadow": { "rx": 145, "ry": 13, "alpha": 0.46 }
+        },
+        {
+          "asset": "prop-shanhaiguan-zhendong",
+          "x": 4360,
+          "y": 554,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "alpha": 0.97,
+          "edgeFeather": 56,
+          "depthTint": "rgba(24, 26, 38, 0.18)",
+          "clearHedgeFront": { "widthRatio": 0.50, "feather": 38 },
+          "shadow": { "rx": 330, "ry": 16, "alpha": 0.48 },
+          "glow": {
+            "x": 0,
+            "y": -115,
+            "r": 130,
+            "color": "rgba(236, 152, 84, 0.20)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "chongzhen-wang",
+          "patrolId": "chongzhen-wang",
+          "asset": "npc-chongzhen-wang",
+          "x": 610,
+          "y": 560,
+          "scale": 0.22,
+          "flipX": true,
+          "anchorY": 1.0,
+          "bobAmp": 0.6,
+          "bobFreq": 1.4,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 10, "alpha": 0.44 },
+          "glow": {
+            "x": -18,
+            "y": -115,
+            "r": 145,
+            "color": "rgba(222, 128, 76, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "beijing-citizens",
+          "patrolId": "beijing-citizens",
+          "asset": "npc-beijing-citizens",
+          "x": 1680,
+          "y": 560,
+          "scale": 0.222,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.6,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 66, "ry": 8, "alpha": 0.44 }
+        },
+        {
+          "id": "lizicheng-march",
+          "patrolId": "lizicheng-march",
+          "asset": "npc-lizicheng-army",
+          "x": 2280,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.0,
+          "driftSpeed": 12,
+          "driftRange": 55,
+          "pauseSec": 2.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 126, "ry": 10, "alpha": 0.45 },
+          "glow": {
+            "x": 45,
+            "y": -170,
+            "r": 150,
+            "color": "rgba(226, 98, 62, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "wusangui-guards",
+          "patrolId": "wusangui-guards",
+          "asset": "npc-wusangui-guards",
+          "x": 3920,
+          "y": 560,
+          "scale": 0.22,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 10, "alpha": 0.45 },
+          "glow": {
+            "x": -10,
+            "y": -125,
+            "r": 150,
+            "color": "rgba(232, 134, 78, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "duoergon-banners",
+          "patrolId": "duoergon-banners",
+          "asset": "npc-duoergon-banners",
+          "x": 4880,
+          "y": 560,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 10,
+          "driftRange": 36,
+          "pauseSec": 2.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 136, "ry": 10, "alpha": 0.46 },
+          "glow": {
+            "x": 42,
+            "y": -180,
+            "r": 160,
+            "color": "rgba(246, 200, 92, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "tint": "rgba(148, 114, 108, 0.07)",
+    "tintNight": "rgba(30, 36, 54, 0.16)",
+    "colorGrade": "ash-tragic",
+    "vignette": 0.28
+  }
+}

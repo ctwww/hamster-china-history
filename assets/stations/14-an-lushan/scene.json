@@ -1,0 +1,312 @@
+{
+  "version": 2,
+  "panoramaWidth": 6400,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-earth",
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0,
+    "seamless": false,
+    "seamlessBlend": 0,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-beacon-ruins": "props/prop-beacon-ruins.png",
+    "prop-tang-pavilion-ruin": "props/prop-tang-pavilion-ruin.png",
+    "prop-daming-ruin": "props/prop-daming-ruin.png",
+    "prop-broken-tang-banner": "props/prop-broken-tang-banner.png",
+    "prop-broken-pipa": "props/prop-broken-pipa.png",
+    "prop-mawei-pear-tree": "props/prop-mawei-pear-tree.png",
+    "prop-fanyang-rebel": "props/prop-fanyang-rebel.png",
+    "prop-ruined-westmarket": "props/prop-ruined-westmarket.png",
+    "prop-al-midfar-ruins": "props/prop-al-midfar-ruins.png"
+  },
+  "npcs": {
+    "npc-dufu-xiaowei": "npcs/npc-dufu-xiaowei.png",
+    "npc-tang-refugees": "npcs/npc-tang-refugees.png",
+    "npc-guoziyi-liguangbi": "npcs/npc-guoziyi-liguangbi.png",
+    "npc-musician-guard": "npcs/npc-musician-guard.png"
+  },
+  "streetGrounding": {
+    "wall": {
+      "src": "../../shared/grounding/ground-palace-wall-clean.png",
+      "y": 554,
+      "height": 144,
+      "parallax": 1.0,
+      "alpha": 0.94,
+      "seamlessBlend": 72,
+      "tint": "rgba(28, 18, 16, 0.46)"
+    },
+    "baseMist": {
+      "y": 488,
+      "height": 72,
+      "topColor": "rgba(116, 70, 56, 0)",
+      "midColor": "rgba(62, 42, 38, 0.34)",
+      "bottomColor": "rgba(26, 18, 18, 0.62)"
+    }
+  },
+  "layers": [
+    {
+      "id": "midfar-ruined-changan",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-al-midfar-ruins",
+          "x": 0,
+          "y": 562,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 22, 22, 0.18)",
+      "depthAlpha": 0.95,
+      "items": [
+        {
+          "asset": "prop-broken-pipa",
+          "x": 520,
+          "y": 556,
+          "scale": 0.22,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "shadow": { "rx": 100, "ry": 10, "alpha": 0.38 }
+        },
+        {
+          "asset": "prop-beacon-ruins",
+          "x": 820,
+          "y": 554,
+          "scale": 0.6,
+          "anchorY": 1.0,
+          "edgeFeather": 54,
+          "shadow": { "rx": 135, "ry": 12, "alpha": 0.40 },
+          "glow": { "x": 0, "y": -145, "r": 120, "color": "rgba(255, 112, 48, 0.44)", "pulseAmp": 0.22, "pulseFreq": 4.2 }
+        },
+        {
+          "asset": "prop-fanyang-rebel",
+          "x": 1120,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "shadow": { "rx": 150, "ry": 13, "alpha": 0.42 },
+          "glow": { "x": -60, "y": -230, "r": 100, "color": "rgba(232, 102, 48, 0.32)", "pulseAmp": 0.18, "pulseFreq": 3.6 }
+        },
+        {
+          "asset": "prop-broken-tang-banner",
+          "x": 1660,
+          "y": 554,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "shadow": { "rx": 115, "ry": 11, "alpha": 0.40 }
+        },
+        {
+          "asset": "prop-ruined-westmarket",
+          "x": 1960,
+          "y": 554,
+          "scale": 0.68,
+          "anchorY": 1.0,
+          "edgeFeather": 62,
+          "shadow": { "rx": 165, "ry": 14, "alpha": 0.44 }
+        },
+        {
+          "asset": "prop-mawei-pear-tree",
+          "x": 2820,
+          "y": 554,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "edgeFeather": 56,
+          "shadow": { "rx": 140, "ry": 12, "alpha": 0.40 },
+          "glow": { "x": -40, "y": -165, "r": 95, "color": "rgba(218, 206, 212, 0.18)", "pulseAmp": 0.12, "pulseFreq": 2.0 }
+        },
+        {
+          "asset": "prop-beacon-ruins",
+          "x": 3140,
+          "y": 554,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "flipX": true,
+          "edgeFeather": 52,
+          "shadow": { "rx": 125, "ry": 11, "alpha": 0.38 },
+          "glow": { "x": 0, "y": -135, "r": 115, "color": "rgba(255, 110, 48, 0.40)", "pulseAmp": 0.20, "pulseFreq": 4.0 }
+        },
+        {
+          "asset": "prop-broken-pipa",
+          "x": 3480,
+          "y": 556,
+          "scale": 0.22,
+          "anchorY": 1.0,
+          "flipX": true,
+          "edgeFeather": 48,
+          "shadow": { "rx": 100, "ry": 10, "alpha": 0.38 }
+        },
+        {
+          "asset": "prop-broken-tang-banner",
+          "x": 3900,
+          "y": 554,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "edgeFeather": 40,
+          "shadow": { "rx": 110, "ry": 11, "alpha": 0.40 }
+        },
+        {
+          "asset": "prop-ruined-westmarket",
+          "x": 4380,
+          "y": 554,
+          "scale": 0.58,
+          "anchorY": 1.0,
+          "flipX": true,
+          "edgeFeather": 62,
+          "shadow": { "rx": 160, "ry": 14, "alpha": 0.42 }
+        },
+        {
+          "asset": "prop-ruined-westmarket",
+          "x": 5240,
+          "y": 554,
+          "scale": 0.68,
+          "anchorY": 1.0,
+          "edgeFeather": 62,
+          "shadow": { "rx": 160, "ry": 14, "alpha": 0.42 },
+          "glow": { "x": 0, "y": -135, "r": 95, "color": "rgba(176, 128, 118, 0.16)", "pulseAmp": 0.12, "pulseFreq": 2.2 }
+        },
+        {
+          "asset": "prop-daming-ruin",
+          "x": 5860,
+          "y": 558,
+          "scale": 0.64,
+          "anchorY": 1.0,
+          "edgeFeather": 68,
+          "shadow": { "rx": 340, "ry": 18, "alpha": 0.46 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "asset": "npc-dufu-xiaowei",
+          "x": 220,
+          "y": 560,
+          "scale": 0.22,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.6,
+          "shadow": { "rx": 66, "ry": 8, "alpha": 0.44 }
+        },
+        {
+          "id": "tang-refugees",
+          "patrolId": "tang-refugees",
+          "asset": "npc-tang-refugees",
+          "x": 2290,
+          "y": 560,
+          "scale": 0.226,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.1,
+          "driftSpeed": 16,
+          "driftRange": 140,
+          "pauseSec": 2.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": true,
+          "shadow": { "rx": 68, "ry": 8, "alpha": 0.44 }
+        },
+        {
+          "id": "guoziyi-guards",
+          "patrolId": "guoziyi-guards",
+          "asset": "npc-guoziyi-liguangbi",
+          "x": 4080,
+          "y": 560,
+          "scale": 0.229,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.0,
+          "driftSpeed": 16,
+          "driftRange": 150,
+          "pauseSec": 2.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.5,
+          "turnOnPatrol": true,
+          "shadow": { "rx": 66, "ry": 8, "alpha": 0.44 }
+        },
+        {
+          "asset": "npc-musician-guard",
+          "x": 4680,
+          "y": 560,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.6,
+          "shadow": { "rx": 64, "ry": 8, "alpha": 0.44 }
+        }
+      ]
+    }
+  ],
+  "foreground": {
+    "parallax": 1.16,
+    "depthBlurAlpha": 0.72,
+    "tint": "rgba(32, 22, 20, 0.24)",
+    "tileWidth": 1920,
+    "items": [
+      {
+        "asset": "prop-broken-tang-banner",
+        "x": 420,
+        "y": 604,
+        "scale": 0.28,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "alpha": 0.68
+      },
+      {
+        "asset": "prop-broken-tang-banner",
+        "x": 1440,
+        "y": 608,
+        "scale": 0.26,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "flipX": true,
+        "alpha": 0.62
+      }
+    ]
+  },
+  "ultraForeground": {
+    "parallax": 1.48,
+    "tileWidth": 1920,
+    "alpha": 0.36,
+    "items": [
+      {
+        "asset": "prop-broken-tang-banner",
+        "x": 160,
+        "y": 632,
+        "scale": 0.34,
+        "anchorX": 0.3,
+        "anchorY": 1.0
+      },
+      {
+        "asset": "prop-broken-tang-banner",
+        "x": 1120,
+        "y": 634,
+        "scale": 0.32,
+        "anchorX": 0.7,
+        "anchorY": 1.0,
+        "flipX": true
+      }
+    ]
+  },
+  "atmosphere": {
+    "tint": "rgba(96, 52, 42, 0.10)",
+    "tintNight": "rgba(42, 28, 34, 0.16)",
+    "vignette": 0.28
+  }
+}

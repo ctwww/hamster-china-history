@@ -1,0 +1,254 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "11-liangjin",
+  "title": "洛阳纸贵",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 158,
+    "color": "rgba(246, 226, 184, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.44,
+      "speed": 0.30
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.34,
+      "density": 0.42,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-lyz-far-luoyang": "props/prop-lyz-far-luoyang.png",
+    "prop-lyz-midfar-luoyang": "props/prop-lyz-midfar-luoyang.png",
+    "prop-lyz-paper-mill": "props/prop-lyz-paper-mill.png",
+    "prop-lyz-book-desk": "props/prop-lyz-book-desk.png",
+    "prop-lyz-shop-counter": "props/prop-lyz-shop-counter.png",
+    "fg-lyz-pearblossom": "props/fg-lyz-pearblossom.png"
+  },
+  "npcs": {
+    "npc-lyz-papermakers": "npcs/npc-lyz-papermakers.png",
+    "npc-lyz-zuosi-scholars": "npcs/npc-lyz-zuosi-scholars.png",
+    "npc-lyz-copyists": "npcs/npc-lyz-copyists.png",
+    "npc-lyz-shopkeeper": "npcs/npc-lyz-shopkeeper.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(244, 224, 182, 0)",
+      "midColor": "rgba(176, 146, 114, 0.18)",
+      "bottomColor": "rgba(96, 76, 58, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(232, 236, 226, 0.24)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-lyz-far-luoyang",
+        "x": 640,
+        "y": 460,
+        "scale": 0.72,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "seamlessTile": true,
+        "seamlessBlend": 128
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-luoyang-city",
+      "zOrder": "behind-road",
+      "parallax": 0.36,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-lyz-midfar-luoyang",
+          "x": 0,
+          "y": 568,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 108,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 56, 38, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-lyz-paper-mill",
+          "x": 560,
+          "y": 560,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-lyz-book-desk",
+          "x": 1560,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 152, "ry": 11, "alpha": 0.35 },
+          "glow": {
+            "x": 0,
+            "y": -54,
+            "r": 120,
+            "color": "rgba(255, 232, 168, 0.24)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-lyz-shop-counter",
+          "x": 3020,
+          "y": 560,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "lyz-papermakers",
+          "patrolId": "lyz-papermakers",
+          "asset": "npc-lyz-papermakers",
+          "x": 910,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.5,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "lyz-zuosi-scholars",
+          "patrolId": "lyz-zuosi-scholars",
+          "asset": "npc-lyz-zuosi-scholars",
+          "x": 1890,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -126,
+            "r": 106,
+            "color": "rgba(255, 228, 152, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "lyz-copyists",
+          "patrolId": "lyz-copyists",
+          "asset": "npc-lyz-copyists",
+          "x": 2645,
+          "y": 562,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.8,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "lyz-shopkeeper",
+          "patrolId": "lyz-shopkeeper",
+          "asset": "npc-lyz-shopkeeper",
+          "x": 3340,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-pearblossom-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-lyz-pearblossom",
+          "x": -175,
+          "y": 268,
+          "scale": 0.48,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 232, 186, 0.05)",
+    "tintNight": "rgba(34, 42, 48, 0.14)",
+    "vignette": 0.15
+  }
+}

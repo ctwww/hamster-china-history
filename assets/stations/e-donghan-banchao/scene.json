@@ -1,0 +1,261 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "09-donghan",
+  "title": "班超通西域",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "desert-silk",
+  "horizonMist": {
+    "y": 366,
+    "height": 164,
+    "color": "rgba(196, 206, 224, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "sparks",
+      "alpha": 0.34,
+      "density": 0.44,
+      "speed": 0.52
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.36,
+      "speed": 0.38
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bch-far-kunlun": "props/prop-bch-far-kunlun.png",
+    "prop-bch-midfar-shanshan": "props/prop-bch-midfar-shanshan.png",
+    "prop-bch-camp-gear": "props/prop-bch-camp-gear.png",
+    "prop-bch-beacon-hill": "props/prop-bch-beacon-hill.png",
+    "prop-bch-shanshan-gate": "props/prop-bch-shanshan-gate.png",
+    "fg-bch-sparks": "props/fg-bch-sparks.png"
+  },
+  "npcs": {
+    "npc-bch-thirtysix": "npcs/npc-bch-thirtysix.png",
+    "npc-bch-banchao": "npcs/npc-bch-banchao.png",
+    "npc-bch-shanshan": "npcs/npc-bch-shanshan.png",
+    "npc-bch-ganying": "npcs/npc-bch-ganying.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(182, 174, 162, 0)",
+      "midColor": "rgba(134, 118, 98, 0.24)",
+      "bottomColor": "rgba(82, 68, 54, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(188, 204, 224, 0.24)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-bch-far-kunlun",
+        "x": 640,
+        "y": 518,
+        "scale": 0.78,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-shanshan-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-bch-midfar-shanshan",
+          "x": 0,
+          "y": 562,
+          "scale": 0.62,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 46, 62, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bch-camp-gear",
+          "x": 430,
+          "y": 558,
+          "scale": 0.375,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-bch-beacon-hill",
+          "x": 1480,
+          "y": 558,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -98,
+            "r": 165,
+            "color": "rgba(245, 146, 66, 0.30)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "asset": "prop-bch-shanshan-gate",
+          "x": 2940,
+          "y": 558,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bch-thirtysix",
+          "patrolId": "bch-thirtysix",
+          "asset": "npc-bch-thirtysix",
+          "x": 870,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 18,
+            "y": -182,
+            "r": 96,
+            "color": "rgba(255, 162, 72, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "id": "bch-banchao",
+          "patrolId": "bch-banchao",
+          "asset": "npc-bch-banchao",
+          "x": 1790,
+          "y": 562,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -56,
+            "y": -196,
+            "r": 122,
+            "color": "rgba(255, 166, 74, 0.34)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.9
+          }
+        },
+        {
+          "id": "bch-shanshan",
+          "patrolId": "bch-shanshan",
+          "asset": "npc-bch-shanshan",
+          "x": 2475,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "bch-ganying",
+          "patrolId": "bch-ganying",
+          "asset": "npc-bch-ganying",
+          "x": 3420,
+          "y": 562,
+          "scale": 0.278,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.5,
+          "driftSpeed": 2.2,
+          "driftRange": 5,
+          "pauseSec": 4.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 140, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-sparks-frame",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-bch-sparks",
+          "x": 155,
+          "y": 698,
+          "scale": 0.72,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(240, 198, 138, 0.05)",
+    "tintNight": "rgba(22, 34, 56, 0.16)",
+    "vignette": 0.16
+  }
+}
