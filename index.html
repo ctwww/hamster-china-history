@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#241b15">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="仓鼠游中国史">
+  <title>仓鼠骑游中国史 · 二十朝历史长卷</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='34' r='26' fill='%23f2d3a0' stroke='%235c3b23' stroke-width='4'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23e8b878' stroke='%235c3b23' stroke-width='3'/%3E%3Ccircle cx='48' cy='16' r='9' fill='%23e8b878' stroke='%235c3b23' stroke-width='3'/%3E%3Ccircle cx='23' cy='32' r='3.5' fill='%232e1d12'/%3E%3Ccircle cx='41' cy='32' r='3.5' fill='%232e1d12'/%3E%3Cellipse cx='32' cy='40' rx='6' ry='4' fill='%23d97b66'/%3E%3C/svg%3E">
+  <meta name="description" content="一只圆滚滚的仓鼠骑着专属迷你自行车，从三皇五帝一路骑到1949开国大典，从容穿过盛世与沧桑轮回。">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./src/ui/styles.css">
+</head>
+<body>
+  <div id="app" class="intro-on">
+    <canvas id="stage" aria-label="仓鼠骑着迷你自行车穿过中国历史的动画舞台"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <div class="chrome">
+      <!-- 左上角：展厅展签（支持一键打开事件卷首导览，或收起为古卷印章横签释放最大画幅） -->
+      <section class="plate" id="plate" aria-live="polite">
+        <div class="plate-top">
+          <div class="plate-num">
+            <b id="pNo">上古</b><span id="pTotal">· 事件 1</span>
+            <i id="pActTag">第Ⅰ幕</i>
+          </div>
+          <span class="plate-mini-title" id="pMiniTitle">上古 · 文明初曙</span>
+          <div class="plate-top-right">
+            <span class="plate-mood" id="pMood">启程</span>
+            <button type="button" class="plate-brief-btn" id="btnEventBrief" title="查看当前历史事件的起承转合、因果脉络与人·物·景导览">事件导览</button>
+            <button type="button" class="plate-toggle" id="btnPlateToggle" aria-expanded="true" title="收起或展开本站历史说明">收起 ▴</button>
+          </div>
+        </div>
+        <div class="plate-body" id="plateBody">
+          <h1 id="pTitle">车轮上的第一道辙</h1>
+          <div class="plate-sub" id="pSub">THE FIRST TRACK</div>
+          <div class="plate-meta" id="pMeta">五千年中国历史 · 盛世与沧桑</div>
+          <div class="tags" id="pTags"></div>
+          <p class="plate-dwell" id="pDwell"></p>
+          <div class="beat-bar" id="pBeatBar" hidden>
+            <span class="beat-dot" id="pBeatDot"></span>
+            <span class="beat-text" id="pBeatText"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 右上角：工具条 + 曲目铭牌 + 动态参数面板 -->
+      <aside class="right-rail">
+        <div class="toolbar" role="toolbar" aria-label="控制工具栏">
+          <button class="tbtn" id="btnShowCover" title="返回游戏封面起始页">封面</button>
+          <button class="tbtn" id="btnObserve" aria-pressed="false" title="显示本站考据观察热点">观察</button>
+          <button class="tbtn" id="btnAuto" aria-pressed="false" title="沉浸自动巡游">巡游</button>
+          <button class="tbtn tbtn-profile" id="btnProfile" title="打开个人中心与华夏历史徽章馆">徽章<span class="tbtn-chip" id="badgeCountChip" hidden>0</span></button>
+          <button class="tbtn" id="btnCodex" title="打开史册图鉴与目录">史册</button>
+          <button class="tbtn" id="btnAudio" aria-pressed="true" title="切换配乐与音效">乐</button>
+          <button class="tbtn" id="btnPoster" title="查看或保存华夏行旅长卷海报">长卷</button>
+        </div>
+
+        <!-- 当前 BGM 曲目铭牌 -->
+        <div class="now-playing" id="nowPlaying" aria-live="polite">
+          <span class="np-note" aria-hidden="true">♪</span>
+          <span class="np-title" id="npTitle">待启程</span>
+        </div>
+
+        <!-- 沉浸自动巡游进度条（巡游开启时可见） -->
+        <div class="tour-panel" id="tourPanel" hidden>
+          <div class="tour-head">
+            <span id="tourStatusText">沉浸巡游中</span>
+            <span id="tourClock">00:00 / --:--</span>
+          </div>
+          <div class="tour-progress-track">
+            <div class="tour-progress-fill" id="tourProgressFill"></div>
+          </div>
+          <div class="tour-actions">
+            <button class="mini-btn" id="btnTourPause">暂停</button>
+            <button class="mini-btn" id="btnTourSpeed">1.0x</button>
+            <button class="mini-btn" id="btnTourNext">下一站 →</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 观察热点浮标容器（坐标对齐 1280x720 舞台） -->
+      <div class="hotspots-layer" id="hotspotsLayer" aria-label="历史观察热点"></div>
+
+      <!-- 人物古卷内心独白轻气泡（骑行靠近带独白的历史人物时优雅浮现，点击直达交互对话） -->
+      <button type="button" class="monologue-bubble" id="monologueBubble" hidden aria-label="点击与当前历史人物交互对话">
+        <span class="mb-head">
+          <span class="mb-tone" id="mbTone">心声</span>
+          <strong class="mb-speaker" id="mbSpeaker"></strong>
+          <span class="mb-cta">搭话 →</span>
+        </span>
+        <span class="mb-text" id="mbText"></span>
+      </button>
+
+      <!-- 底部：一级朝代 → 二级事件古卷目录 + 站内进度丝线 + 踩踏踏板 -->
+      <div class="bottom-dock">
+        <div class="timeline-wrap">
+          <div class="stage-progress" id="stageProgress" role="slider" aria-label="本站行旅进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0" title="点击或拖动可定位本站行旅进度">
+            <div class="stage-progress-track">
+              <div class="stage-progress-fill" id="stageProgressFill"></div>
+              <div class="stage-progress-dot" id="stageProgressDot"></div>
+            </div>
+            <span class="stage-progress-tip" id="stageProgressTip">0%</span>
+          </div>
+          <div class="timeline-head">
+            <span id="tlActLabel">华夏五千年 · 一级朝代 → 二级历史事件</span>
+            <span class="tl-tip">← → 切事件 · 空格/长按骑行</span>
+          </div>
+          <div class="dynasty-bar" id="dynastyBar" role="tablist" aria-label="一级目录：中国历史朝代"></div>
+          <div class="event-row">
+            <button type="button" class="dynasty-picker-btn" id="btnDynastyPicker" aria-expanded="false" aria-haspopup="listbox" title="切换一级朝代">
+              <span class="dynasty-picker-name" id="dynastyPickerName">上古</span>
+              <span class="dynasty-picker-caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="timeline event-strip" id="timeline" role="tablist" aria-label="二级目录：当前朝代历史事件"></div>
+          </div>
+          <div class="dynasty-popover" id="dynastyPopover" hidden role="listbox" aria-label="快速切换朝代"></div>
+        </div>
+
+        <button class="pedal-btn" id="btnPedal" type="button" aria-label="按住骑行，让仓鼠向前骑行">
+          <span class="pedal-ring"></span>
+          <span class="pedal-main">骑行</span>
+          <span class="pedal-sub">按住 · SPACE</span>
+        </button>
+
+        <!-- 卷尾引导：骑到本站长卷尽头时出现，可先找太史老爷爷答题赢取本幕专属徽章，再一键衔接下一站 -->
+        <div class="end-station-actions">
+          <button class="elder-cta-btn" id="btnQuizElder" type="button" hidden>📜 幕末考官 · 答题赢徽章</button>
+          <button class="next-station-btn" id="btnNextStation" type="button" hidden>前往下一站 →</button>
+        </div>
+      </div>
+
+      <!-- 全屏吉卜力绘本封面起始页（大大的长城 × 小小的骑车仓鼠阿仓） -->
+      <div class="intro" id="introOverlay" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+        <div class="intro-stage">
+          <img
+            class="intro-art"
+            id="introArt"
+            src="./assets/ui/title-hero.webp"
+            onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./assets/ui/title-hero.png';}"
+            alt="万里长城晨曦云海间，小小可爱仓鼠阿仓骑着复古单车仰望绵延五千年的历史长卷"
+            draggable="false"
+          />
+          <div class="intro-scrim" aria-hidden="true"></div>
+          <div class="intro-motes" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+
+          <header class="intro-header">
+            <div class="intro-kicker">
+              <span class="intro-seal">华夏长卷</span>
+              <span class="intro-eyebrow">A HAMSTER'S RIDE THROUGH CHINESE HISTORY</span>
+            </div>
+            <h2 id="introTitle">仓鼠骑游中国史</h2>
+            <p class="intro-subtitle">大大的长城，小小的阿仓 · 二十朝五千年文明全景巡游</p>
+          </header>
+
+          <div class="intro-dock">
+            <div class="intro-btns">
+              <button class="btn-primary" id="btnStartTour">
+                <span class="btn-main">启程巡游</span>
+                <span class="btn-sub">自动漫游 · 从上古到 1949</span>
+              </button>
+              <button class="btn-secondary" id="btnStartRide">自由骑行探索</button>
+              <button class="btn-ghost" id="btnJumpFinale">直达 1949 开国大典</button>
+            </div>
+            <div class="intro-foot">
+              <span>二十朝 · 全景历史画卷 · 离线可运行</span>
+              <!-- 备案号下发后，去掉下行 hidden 并将占位文字替换为真实备案号即可合规展示 -->
+              <a id="icpBeianLink" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden style="margin-left:8px;color:inherit;text-decoration:underline;text-underline-offset:3px;">京ICP备XXXXXXXX号</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 观察热点四段式考据弹窗 -->
+      <div class="modal" id="observeModal" hidden role="dialog" aria-modal="true" aria-labelledby="obsTitle">
+        <div class="modal-backdrop" data-close="observeModal"></div>
+        <div class="modal-box observe-box">
+          <button class="close-btn" data-close="observeModal" aria-label="关闭">✕</button>
+          <div class="obs-top-row">
+            <div class="obs-kicker" id="obsKind">考据观察</div>
+            <span class="obs-collected-badge" id="obsCollected" hidden>已收录图鉴</span>
+          </div>
+          <h3 id="obsTitle"></h3>
+          <p class="obs-lead" id="obsLead"></p>
+          <section class="obs-dialogue" id="obsDialogue" hidden aria-label="人物独白与交互对话"></section>
+          <div class="obs-sections" id="obsSections"></div>
+          <div class="obs-links" id="obsLinks"></div>
+        </div>
+      </div>
+
+      <!-- 幕末考官「太史老爷爷」互动答题弹窗 -->
+      <div class="modal" id="quizModal" hidden role="dialog" aria-modal="true" aria-labelledby="quizStationTitle">
+        <div class="modal-backdrop" data-close="quizModal"></div>
+        <div class="modal-box quiz-box">
+          <button class="close-btn" data-close="quizModal" aria-label="关闭">✕</button>
+          <div class="quiz-head">
+            <div class="quiz-elder-avatar" aria-hidden="true">
+              <img src="./assets/ui/quiz-elder.webp" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./assets/ui/quiz-elder.png';}" alt="太史老爷爷" />
+            </div>
+            <div class="quiz-head-info">
+              <div class="obs-kicker">幕末考官 · 太史老爷爷</div>
+              <h3 id="quizStationTitle">幕末史实考核</h3>
+              <p class="quiz-station-sub" id="quizStationSub"></p>
+              <div class="quiz-reward-preview" id="quizRewardPreview"></div>
+            </div>
+          </div>
+          <div class="quiz-elder-bubble">
+            <span class="quiz-elder-name">太史老爷爷</span>
+            <p id="quizElderSpeech"></p>
+          </div>
+          <div class="quiz-body" id="quizBody"></div>
+          <div class="quiz-footer" id="quizFooter">
+            <button type="button" class="btn-secondary btn-compact" id="btnQuizRetry" hidden>再考一次</button>
+            <button type="button" class="btn-primary btn-compact" id="btnQuizNext" hidden>下一题 →</button>
+            <button type="button" class="btn-secondary btn-compact" id="btnQuizOpenProfile" hidden>查看个人中心徽章馆</button>
+            <button type="button" class="btn-primary btn-compact" id="btnQuizContinue" hidden>继续旅程 →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 个人中心 · 华夏历史徽章馆 -->
+      <div class="modal" id="profileModal" hidden role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+        <div class="modal-backdrop" data-close="profileModal"></div>
+        <div class="modal-box profile-box">
+          <button class="close-btn" data-close="profileModal" aria-label="关闭">✕</button>
+          <div class="profile-hero">
+            <div class="profile-avatar" aria-hidden="true">
+              <img src="./assets/hamster/skins/watercolor-tang/hamster-head-happy.webp" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./assets/hamster/skins/watercolor-tang/hamster-head-happy.png';}" alt="小仓鼠阿仓" />
+            </div>
+            <div class="profile-hero-main">
+              <div class="obs-kicker">个人中心 · 华夏历史徽章馆</div>
+              <div class="profile-name-row">
+                <h3 id="profileModalTitle"><span id="profileRankTitle">初出茅庐小车手</span></h3>
+                <button type="button" class="profile-name-btn" id="btnEditPlayerName" title="修改玩家昵称">
+                  <span id="profilePlayerName">阿仓的小伙伴</span> ✎
+                </button>
+              </div>
+              <p class="profile-rank-sub" id="profileRankSub">骑到每幕长卷尽头，向太史老爷爷答对全部考题即可点亮该幕专属历史徽章！</p>
+              <div class="profile-progress-bar"><div class="profile-progress-fill" id="profileProgressFill"></div></div>
+            </div>
+            <div class="profile-stats">
+              <div class="profile-stat"><strong id="profileStatBadges">0 / 72</strong><span>历史徽章</span></div>
+              <div class="profile-stat"><strong id="profileStatVisited">0 / 72</strong><span>游历场景</span></div>
+              <div class="profile-stat"><strong id="profileStatItems">0</strong><span>图鉴考据</span></div>
+            </div>
+          </div>
+
+          <div class="profile-controls">
+            <div class="profile-tabs" id="profileFilterTabs" role="tablist">
+              <button type="button" class="profile-tab is-active" data-filter="all">全部徽章</button>
+              <button type="button" class="profile-tab" data-filter="earned">已获得</button>
+              <button type="button" class="profile-tab" data-filter="locked">未解锁</button>
+            </div>
+            <div class="profile-right-tools">
+              <input type="search" class="profile-search" id="profileSearchInput" placeholder="搜索朝代/场景/徽章…" aria-label="搜索徽章" />
+              <select class="profile-select" id="profileDynastySelect" aria-label="按朝代筛选"></select>
+              <button type="button" class="profile-backup-btn" id="btnSaveCodeToggle" title="备份或恢复学籍存档码，换设备不丢徽章">存档码</button>
+            </div>
+          </div>
+
+          <div class="profile-save-panel" id="profileSavePanel" hidden>
+            <div class="profile-save-head">
+              <strong>学籍存档码（换手机 / 换浏览器防丢备份）</strong>
+              <span>纯网页版进度自动保存在当前浏览器；复制下方存档码或粘贴导入即可跨设备同步全部徽章。</span>
+            </div>
+            <div class="profile-save-row">
+              <input type="text" class="profile-save-input" id="profileSaveCodeInput" placeholder="点击「生成存档码」备份，或粘贴 HS1_... 存档码点击「导入恢复」" />
+              <button type="button" class="btn-secondary btn-compact" id="btnExportSaveCode">生成并复制</button>
+              <button type="button" class="btn-primary btn-compact" id="btnImportSaveCode">导入恢复</button>
+            </div>
+          </div>
+
+          <div class="profile-detail" id="profileDetail" hidden></div>
+          <div class="profile-badge-grid" id="profileBadgeGrid"></div>
+        </div>
+      </div>
+
+      <!-- 华夏史册总目抽屉（两级博物图谱 + 实时搜索 + 人·物·景图鉴 + 历史脉络 + 延伸词条） -->
+      <div class="drawer" id="codexDrawer" hidden role="dialog" aria-modal="true" aria-labelledby="codexTitle">
+        <div class="modal-backdrop" data-close="codexDrawer"></div>
+        <div class="drawer-panel">
+          <header class="drawer-header">
+            <div>
+              <h3 id="codexTitle">华夏史册总目</h3>
+              <p class="drawer-sub" id="codexStats"></p>
+            </div>
+            <button class="close-btn" data-close="codexDrawer" aria-label="关闭">✕</button>
+          </header>
+          <div class="drawer-tabs" role="tablist" aria-label="华夏史册分类">
+            <button class="tab-btn is-active" data-tab="dynasties" role="tab">朝代与事件</button>
+            <button class="tab-btn" data-tab="atlas" role="tab">人·物·景图鉴</button>
+            <button class="tab-btn" data-tab="timeline" role="tab">历史脉络</button>
+            <button class="tab-btn" data-tab="glossary" role="tab">延伸词条</button>
+          </div>
+          <div class="drawer-body" id="codexBody"></div>
+        </div>
+      </div>
+
+      <!-- 事件卷首导览弹窗（温润宣纸四联卡片，亦承接规划中事件预告卡与博物馆直达） -->
+      <div class="modal" id="eventBriefModal" hidden role="dialog" aria-modal="true" aria-labelledby="ebTitle">
+        <div class="modal-backdrop" data-close="eventBriefModal"></div>
+        <div class="modal-box event-brief-box">
+          <button class="close-btn" data-close="eventBriefModal" aria-label="关闭">✕</button>
+          <header class="eb-header">
+            <div class="eb-badges">
+              <span class="eb-dynasty-badge" id="ebDynastyBadge">上古</span>
+              <span class="eb-status-badge" id="ebStatusBadge">已上线长卷</span>
+            </div>
+            <h3 id="ebTitle">事件导览</h3>
+            <div class="eb-meta" id="ebMeta"></div>
+            <p class="eb-quote" id="ebQuote" hidden></p>
+          </header>
+          <div class="eb-grid" id="ebGrid">
+            <section class="eb-card">
+              <h4 class="eb-card-title"><span class="eb-card-index">壹</span>事件始末</h4>
+              <div class="eb-card-body" id="ebSummaryBody"></div>
+            </section>
+            <section class="eb-card">
+              <h4 class="eb-card-title"><span class="eb-card-index">贰</span>历史因果脉络</h4>
+              <div class="eb-card-body" id="ebCausalBody"></div>
+            </section>
+            <section class="eb-card">
+              <h4 class="eb-card-title"><span class="eb-card-index">叁</span>本事件「人 · 物 · 景」</h4>
+              <div class="eb-card-body" id="ebItemsBody"></div>
+            </section>
+            <section class="eb-card">
+              <h4 class="eb-card-title"><span class="eb-card-index">肆</span>经典考据要点</h4>
+              <div class="eb-card-body" id="ebHighlightsBody"></div>
+            </section>
+          </div>
+          <footer class="eb-footer" id="ebFooter"></footer>
+        </div>
+      </div>
+
+      <!-- 通关纪念：华夏行旅长卷海报弹窗 -->
+      <div class="modal" id="posterModal" hidden role="dialog" aria-modal="true" aria-labelledby="posterTitle">
+        <div class="modal-backdrop" data-close="posterModal"></div>
+        <div class="modal-box poster-box">
+          <button class="close-btn" data-close="posterModal" aria-label="关闭">✕</button>
+          <h3 id="posterTitle">华夏廿五朝行旅长卷</h3>
+          <p class="poster-sub">根据你走过的朝代与历史印记实时绘制，可保存为 PNG</p>
+          <div class="poster-preview-wrap">
+            <canvas id="posterCanvas" width="1080" height="1440"></canvas>
+            <img id="posterPreviewImg" class="poster-preview-img" alt="华夏行旅长卷海报预览" hidden />
+          </div>
+          <p class="poster-save-hint" id="posterSaveHint" hidden>若在手机浏览器或微信内未自动下载，可长按上方海报图片直接保存至相册</p>
+          <div class="poster-actions">
+            <button class="btn-primary" id="btnDownloadPoster">保存 PNG 海报</button>
+            <button class="btn-ghost" data-close="posterModal">继续漫游</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 轻提示 Toast -->
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

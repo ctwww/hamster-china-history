@@ -1,0 +1,6 @@
+/* 仓鼠骑游中国史 · 古卷绘本 UI 样式入口（与手绘国风动画画具库 PALETTE 严格同源）
+   按严格层叠顺序组织：基础视觉 → 博物图谱与两级目录 → 全端响应式媒体查询。
+   开发态由浏览器原生 CSS @import 加载；生产态由 esbuild 打包展开并压缩内联。 */
+@import './styles/base.css';
+@import './styles/atlas.css';
+@import './styles/responsive.css';

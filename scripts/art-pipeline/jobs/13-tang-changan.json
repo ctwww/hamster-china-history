@@ -1,0 +1,108 @@
+{
+  "stationId": "13-tang-changan",
+  "title": "盛唐 · 长安十二时辰（垂直切片标杆模板）",
+  "outputDir": "art-raw/13-tang-changan",
+  "sceneBlueprint": "assets/stations/13-tang-changan/scene.json",
+  "defaults": {
+    "model": "tob-glm-image",
+    "mode": "t2i",
+    "size": "1024x1024"
+  },
+  "_reuseNote": "后续 24 站直接复制本文件，保留 styleLocks 三套锁死词与 outputDir 结构，仅替换各任务 prompt 主体描述与参考图即可保证全 25 站画风统一。",
+  "styleLocks": {
+    "scene_panorama": "国风2D精品动画绘本场景插画，扁平赛璐璐平涂与柔和手绘水彩晕染结合，细腻均匀的细墨勾线，宣纸微颗粒质感，温暖清透的盛唐青绿与朱红鎏金配色；严格平视正交横版卷轴构图，画面严格平行于画布水平展开，严禁纵深街道一点透视与斜向消失点，平直青石御道地平线位于画面底部百分之二十处，建筑立面沿横向错落排布，远景采用低对比淡青空气透视；画面干净无主角人物、无仓鼠、无文字、无水印、无边框、无右下角角标",
+    "isolated_prop": "国风2D精品动画绘本单体建筑道具立绘，扁平赛璐璐平涂与柔和手绘水彩质感，闭合清晰的均匀细墨勾线，严禁3D渲染与写实厚重光影；严格正交平视建筑立面视角，无俯视斜透视畸变；纯白无杂质背景（#FFFFFF），严禁出现天空、街道、地面投影或多余环境元素；主体居中完整呈现不裁切，四周必须保留充足纯白留白边距（至少15%宽度），主体轮廓严格避开画面右下角区域；无文字、无水印、无角标、无画框",
+    "character_npc": "国风2D精品动画绘本历史人物单人全身立绘，4.5头身Q版微写实绘本比例，圆润亲和五官与生动神态，2D扁平赛璐璐平涂上色配干净细墨勾边，严禁欧美3D渲染、严禁写实皮肤毛孔与写实毛发质感；考据严谨的中国古代衣冠器物，微侧身四分之三角度朝向右前方，全身从头顶发冠到脚底鞋履完整无裁切；纯白无杂质背景（#FFFFFF），无场景、无底座、无地面投影、无文字气泡；主体居中且四周留足15%纯白留白，身体与衣袖严格避开画面右下角区域；无水印、无角标"
+  },
+  "jobs": [
+    {
+      "id": "bg-changan-day",
+      "mode": "t2i",
+      "size": "1280x704",
+      "styleLock": "scene_panorama",
+      "output": "bg/bg-changan-day.png",
+      "prompt": "盛唐长安白昼平视横卷远景底图：下方百分之二十为平直宽阔的浅灰青石御道；中景沿水平方向舒缓展开错落的唐风青瓦朱柱坊墙与翠绿垂柳轮廓；远景左上方为淡青色终南山层叠青绿山脉，右上方为薄雾空气透视中的大明宫含元殿重檐剪影；晴朗暖阳微云天际，整体清透克制留白，为中景模块化建筑与前景人物提供柔和衬底"
+    },
+    {
+      "id": "bg-changan-night",
+      "mode": "edit",
+      "size": "1280x704",
+      "styleLock": "scene_panorama",
+      "inputImage": "bg/bg-changan-day.png",
+      "output": "bg/bg-changan-night.png",
+      "prompt": "严格保持原图的平视正交横版构图、地平线位置与所有建筑山脉轮廓完全不变，将盛唐长安白昼转换为上元万灯夜景：天空转为深靛青与暖紫渐变的星夜，右上方悬起一轮温润满月与零星孔明灯，远景含元殿与中景唐风坊墙檐下亮起万家暖金红纱灯火，青石御道映出柔和灯辉，无人物、无文字、无角标"
+    },
+    {
+      "id": "prop-taibai-tavern",
+      "mode": "t2i",
+      "size": "1024x1024",
+      "styleLock": "isolated_prop",
+      "output": "props/prop-taibai-tavern.png",
+      "prompt": "盛唐长安太白酒楼单体建筑立面：二层朱红木构单檐歇山顶唐风酒楼，青灰筒瓦配鎏金鸱吻，二层通透直棂格栅窗透出温暖琥珀烛光，一楼朱漆大门敞开，檐角斜挑一面青布长酒旗与两盏暖红纱灯笼"
+    },
+    {
+      "id": "prop-xishi-archway",
+      "mode": "t2i",
+      "size": "1024x1024",
+      "styleLock": "isolated_prop",
+      "output": "props/prop-xishi-archway.png",
+      "prompt": "盛唐长安西市木构重檐牌坊单体立面：高大三间四柱朱漆木构彩绘牌坊，斗拱层叠严谨，青绿琉璃瓦檐顶配鎏金饰件，中央高悬素雅鎏金雕花木匾额（不写现代字），左右梁柱对称悬挂四盏暖光大红宫灯"
+    },
+    {
+      "id": "prop-hanyuan-hall",
+      "mode": "t2i",
+      "size": "1024x1024",
+      "styleLock": "isolated_prop",
+      "output": "props/prop-hanyuan-hall.png",
+      "prompt": "盛唐大明宫含元殿正殿建筑立面：雄伟庄严的唐代重檐庑殿顶宫殿，青黛瓦面与鎏金脊饰，朱红廊柱与白色斗拱层次分明，殿下为规整汉白玉龙尾道台基与对称双阙仪仗轮廓"
+    },
+    {
+      "id": "prop-shangyuan-lanterns",
+      "mode": "t2i",
+      "size": "1024x1024",
+      "styleLock": "isolated_prop",
+      "output": "props/prop-shangyuan-lanterns.png",
+      "prompt": "盛唐上元节长安街头红灯笼木架与市井小摊道具组合：朱漆雕花木灯架上垂挂三盏鎏金流苏红纱宫灯，下方整齐摆放越窑青釉酒坛、红绸胡饼篮与一卷大唐织锦，温暖喜庆且边缘干净利落"
+    },
+    {
+      "id": "npc-libai",
+      "mode": "t2i",
+      "size": "1024x1024",
+      "styleLock": "character_npc",
+      "output": "npcs/npc-libai.png",
+      "prompt": "盛唐诗仙李白全身立绘：年轻洒脱的盛唐文士，头戴唐代黑色软脚幞头，身穿青白色宽袖圆领长袍配玉带与革靴，腰佩唐横刀与玉佩，右手高举一只青玉莲瓣酒杯微仰首望向右上方，面带豪迈微笑"
+    },
+    {
+      "id": "npc-huxuan-dancer",
+      "mode": "t2i",
+      "size": "1024x1024",
+      "styleLock": "character_npc",
+      "output": "npcs/npc-huxuan-dancer.png",
+      "prompt": "盛唐西市胡旋舞姬全身立绘：充满活力的西域风唐装少女，梳双环高髻配金色发饰，身穿石榴红与孔雀蓝鎏金织锦短襦长裙，足蹬红锦软靴，双手扬起飘逸朱红长披帛旋转起舞，裙摆呈优雅弧线"
+    },
+    {
+      "id": "npc-lantern-lady",
+      "mode": "t2i",
+      "size": "1024x1024",
+      "styleLock": "character_npc",
+      "output": "npcs/npc-lantern-lady.png",
+      "prompt": "盛唐上元提灯仕女全身立绘：温婉雅致的唐代女子，高髻插金步摇与牡丹绢花，身穿淡青色短上襦配高腰石榴红齐胸长裙，肩披浅金薄纱披帛，右手轻提一盏暖光莲花宫灯，神情含笑从容"
+    },
+    {
+      "id": "npc-sogdian-merchant",
+      "mode": "t2i",
+      "size": "1024x1024",
+      "styleLock": "character_npc",
+      "output": "npcs/npc-sogdian-merchant.png",
+      "prompt": "盛唐长安西市粟特胡商全身立绘：友善爽朗的丝路商贾，头戴白色尖顶胡帽，留整齐短须，身穿藏青色金边翻领胡服长袍配革带与皮靴，左手抱一卷大红织金丝绸，右手持缰绳微笑前行"
+    },
+    {
+      "id": "hamster-tang-robe",
+      "mode": "t2i",
+      "size": "1024x1024",
+      "styleLock": "character_npc",
+      "output": "hamster/hamster-tang-robe.png",
+      "prompt": "可爱国风2D绘本小仓鼠阿仓盛唐换装立绘（2.5头身圆润萌系绘本仓鼠）：暖浅棕与奶白色圆润小仓鼠，粉嫩圆耳朵与亮晶晶黑豆眼，鼓鼓腮帮带笑意，身穿合身盛唐朱红金边小圆领袍与黑色软脚小幞头，手举一盏迷你暖黄小灯笼，全身完整无裁切"
+    }
+  ]
+}

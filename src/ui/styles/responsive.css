@@ -1,0 +1,993 @@
+/* ==========================================================================
+   仓鼠骑游中国史 · 全端响应式适配模块
+   包含：手机竖屏、手机横屏矮屏（max-height: 540px）、宽屏双栏海报与极窄矮屏兜底（严格位于层叠顺序最末端）
+   ========================================================================== */
+/* ==========================================================================
+   手机竖屏与窄竖屏自适应（宽度 <= 720px 的竖屏，或宽高比 <= 4/5 的平板/手机竖屏）
+   目标：将展签与工具条紧凑排布在画布上方暗眉区，彻底解放中下画卷、仓鼠与道路，
+        消除 Toast / 卷尾按钮 / 巡游条在底部互相叠压，并保证触控热区 >= 32px
+   ========================================================================== */
+@media (max-width: 720px) and (orientation: portrait), (max-aspect-ratio: 4/5) {
+  .chrome {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .plate {
+    position: relative;
+    z-index: 6;
+    left: auto;
+    right: auto;
+    top: auto;
+    width: auto;
+    margin: calc(8px + var(--safe-top)) calc(10px + var(--safe-right)) 0 calc(10px + var(--safe-left));
+    padding: 7px 11px 7px 12px;
+  }
+
+  .plate.is-collapsed {
+    right: auto;
+    width: fit-content;
+    max-width: calc(100vw - 20px);
+    padding: 4px 8px 4px 10px;
+  }
+
+  .plate h1 {
+    font-size: 16px;
+    margin-top: 2px;
+  }
+
+  .plate-sub,
+  .tags {
+    display: none;
+  }
+
+  .plate-meta {
+    font-size: 10.5px;
+    margin-top: 2px;
+  }
+
+  .plate-dwell {
+    margin-top: 4px;
+    padding-top: 4px;
+    font-size: 11.5px;
+    line-height: 1.42;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .plate-toggle,
+  .plate-brief-btn {
+    padding: 3px 7.5px;
+    min-height: 28px;
+    font-size: 10.5px;
+  }
+
+  .plate-num i {
+    display: none;
+  }
+
+  .right-rail {
+    position: relative;
+    z-index: 6;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    width: auto;
+    max-width: none;
+    margin: 6px calc(10px + var(--safe-right)) 0 calc(10px + var(--safe-left));
+    gap: 5px;
+  }
+
+  .toolbar {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3px;
+  }
+
+  .tbtn {
+    min-width: 0;
+    min-height: 32px;
+    padding: 0 3px;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+    text-align: center;
+  }
+
+  /* 手机竖屏全屏吉卜力封面：顶部居中书卷标题 + 中央完整展示小仓鼠与蜿蜒长城 + 底部柔和暖暗遮罩承接大按钮 */
+  .intro-art {
+    object-position: 8% 88%;
+  }
+
+  .intro-scrim {
+    background:
+      linear-gradient(180deg, rgba(255, 248, 232, 0.84) 0%, rgba(255, 248, 232, 0.42) 22%, transparent 40%, transparent 62%, rgba(24, 15, 9, 0.84) 100%);
+  }
+
+  .intro-header {
+    top: calc(24px + var(--safe-top));
+    left: 18px;
+    right: 18px;
+    max-width: none;
+    text-align: center;
+  }
+
+  .intro-kicker {
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+
+  .intro-eyebrow {
+    display: none;
+  }
+
+  .intro-header h2 {
+    font-size: 32px;
+    letter-spacing: 0.08em;
+  }
+
+  .intro-subtitle {
+    margin-top: 8px;
+    font-size: 13px;
+  }
+
+  .intro-dock {
+    left: 16px;
+    right: 16px;
+    bottom: calc(20px + var(--safe-bottom));
+    max-width: none;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .intro-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  .btn-primary {
+    grid-column: 1 / -1;
+    padding: 13px 18px;
+  }
+
+  .btn-secondary,
+  .btn-ghost {
+    padding: 10px 10px;
+    font-size: 13px;
+  }
+
+  .intro-foot {
+    text-align: center;
+    font-size: 10.5px;
+  }
+
+  .now-playing {
+    order: 3;
+    align-self: flex-end;
+    padding: 2.5px 9px;
+    font-size: 10.5px;
+  }
+
+  .tour-panel {
+    order: 4;
+    width: 100%;
+    padding: 7px 10px 8px;
+  }
+
+  .tour-head {
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+
+  .tour-progress-track {
+    margin-bottom: 6px;
+  }
+
+  .tour-actions .mini-btn {
+    min-height: 32px;
+    font-size: 12px;
+  }
+
+  .control-card {
+    order: 2;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    padding: 4px 10px;
+  }
+
+  .control-card:not(.is-collapsed) {
+    width: 100%;
+    padding: 9px 12px;
+  }
+
+  .ctrl-toggle-pill {
+    min-height: 28px;
+    padding: 2px 0;
+    font-size: 11.5px;
+  }
+
+  .ctrl-hint {
+    display: none;
+  }
+
+  .bottom-dock {
+    left: calc(10px + var(--safe-left));
+    right: calc(10px + var(--safe-right));
+    bottom: calc(8px + var(--safe-bottom));
+    gap: 8px;
+  }
+
+  .timeline-wrap {
+    padding: 17px 8px 6px;
+  }
+
+  .stage-progress {
+    height: 16px;
+  }
+
+  .stage-progress-track {
+    margin: 6px 8px 0;
+  }
+
+  .stage-progress-tip {
+    right: 8px;
+    top: 9px;
+    font-size: 9.5px;
+    padding: 0.5px 5.5px;
+  }
+
+  .timeline-head,
+  .timeline-head .tl-tip {
+    display: none;
+  }
+
+  .dynasty-bar {
+    gap: 5px;
+    padding: 0 8px 5px;
+    margin-bottom: 5px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8px, #000 calc(100% - 8px), transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 8px, #000 calc(100% - 8px), transparent 100%);
+  }
+
+  .dynasty-chip {
+    min-height: 32px;
+    height: 32px;
+    padding: 0 9px;
+    font-size: 11.5px;
+  }
+
+  .event-strip,
+  .timeline {
+    padding: 1px 10px 1px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10px, #000 calc(100% - 10px), transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 10px, #000 calc(100% - 10px), transparent 100%);
+  }
+
+  .st-chip,
+  .event-chip {
+    min-height: 32px;
+    padding: 4px 9px;
+    font-size: 11.5px;
+  }
+
+  .pedal-btn {
+    width: 74px;
+    height: 74px;
+  }
+
+  .pedal-main {
+    font-size: 16px;
+  }
+
+  .next-station-btn {
+    right: calc(10px + var(--safe-right));
+    bottom: calc(122px + var(--safe-bottom));
+    padding: 8px 15px;
+    font-size: 13px;
+    min-height: 36px;
+  }
+
+  .toast {
+    bottom: calc(176px + var(--safe-bottom));
+    padding: 7px 14px;
+    font-size: 12px;
+  }
+
+  .modal-box {
+    padding: 16px 15px calc(20px + var(--safe-bottom));
+  }
+
+  .event-brief-box .eb-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .eb-header h3 {
+    font-size: 18px;
+  }
+
+  .eb-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .eb-footer-actions {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .eb-footer-actions button {
+    flex: 1;
+  }
+
+  .drawer-panel {
+    width: min(420px, 94vw);
+    padding: calc(16px + var(--safe-top)) 14px calc(16px + var(--safe-bottom)) 14px;
+  }
+
+  .drawer-tabs {
+    gap: 4px;
+  }
+
+  .tab-btn {
+    min-height: 34px;
+    padding: 4px 2px;
+    font-size: 11px;
+    letter-spacing: 0.01em;
+  }
+
+  .obs-sec {
+    padding: 9.5px 11.5px;
+  }
+
+  .obs-links a.obs-museum-card {
+    flex-wrap: wrap;
+    padding: 8px 10px;
+  }
+}
+
+/* ==========================================================================
+   手机横屏与超宽矮屏自适应（height <= 540px，如 844x390 / 932x430 / 740x360）
+   目标：把 80%+ 视野留给画卷与仓鼠，左上展签默认轻收、底部时间轴瘦身为单行细卷
+   ========================================================================== */
+@media (max-height: 540px) {
+  /* 全屏吉卜力封面：手机横屏紧凑排布，左上主标题、右下按钮行，完整露出万里长城与左下小仓鼠 */
+  .intro-art {
+    object-position: 42% 66%;
+  }
+
+  .intro-header {
+    top: calc(12px + var(--safe-top));
+    left: calc(18px + var(--safe-left));
+    max-width: 58vw;
+  }
+
+  .intro-kicker {
+    margin-bottom: 4px;
+  }
+
+  .intro-seal {
+    font-size: 10px;
+    padding: 1.5px 7px;
+  }
+
+  .intro-eyebrow {
+    font-size: 9px;
+    letter-spacing: 0.14em;
+  }
+
+  .intro-header h2 {
+    font-size: 26px;
+    letter-spacing: 0.08em;
+  }
+
+  .intro-subtitle {
+    margin-top: 4px;
+    font-size: 11.5px;
+  }
+
+  .intro-dock {
+    right: calc(16px + var(--safe-right));
+    bottom: calc(10px + var(--safe-bottom));
+    gap: 5px;
+    max-width: 92vw;
+  }
+
+  .intro-btns {
+    flex-wrap: nowrap;
+    gap: 7px;
+  }
+
+  .btn-primary {
+    padding: 7px 14px;
+  }
+
+  .btn-primary .btn-main {
+    font-size: 13.5px;
+  }
+
+  .btn-primary .btn-sub {
+    font-size: 9.5px;
+  }
+
+  .btn-secondary,
+  .btn-ghost {
+    padding: 7px 11px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .intro-foot {
+    font-size: 9.5px;
+  }
+
+  /* 左上展签：默认轻收成古卷印章单行签；手动展开亦限高不压仓鼠、不裁切「事件导览」按钮 */
+  .plate {
+    top: calc(8px + var(--safe-top));
+    left: calc(12px + var(--safe-left));
+    width: min(368px, 50vw);
+    max-height: calc(100dvh - 72px);
+    overflow-y: auto;
+    padding: 7px 10px 7px 11px;
+  }
+
+  .plate-top {
+    flex-wrap: wrap;
+    row-gap: 4px;
+  }
+
+  .plate.is-collapsed {
+    max-width: min(320px, 48vw);
+    padding: 4px 8px 4px 9px;
+  }
+
+  .plate h1 {
+    font-size: 15px;
+    margin-top: 2px;
+  }
+
+  .plate-sub,
+  .tags {
+    display: none;
+  }
+
+  .plate-meta {
+    font-size: 10px;
+    margin-top: 2px;
+  }
+
+  .plate-dwell {
+    margin-top: 4px;
+    padding-top: 4px;
+    font-size: 10.5px;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .beat-bar {
+    margin-top: 4px;
+    padding: 3px 7px;
+    font-size: 10px;
+  }
+
+  /* 右上工具栏、巡游条与时代机关：紧凑低高度，全展开亦与底部时间轴保持充裕安全间距 */
+  .right-rail {
+    top: calc(8px + var(--safe-top));
+    right: calc(12px + var(--safe-right));
+    gap: 4px;
+    max-height: calc(100dvh - 72px);
+    overflow-y: auto;
+  }
+
+  .toolbar {
+    gap: 4px;
+  }
+
+  .tbtn {
+    min-width: 34px;
+    min-height: 28px;
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+
+  .tbtn::after {
+    content: "";
+    position: absolute;
+    inset: -3px -1px;
+  }
+
+  .now-playing {
+    padding: 2px 8px;
+    font-size: 10px;
+  }
+
+  .tour-panel {
+    width: 226px;
+    padding: 6px 9px 6px;
+  }
+
+  .tour-head {
+    font-size: 10.5px;
+    margin-bottom: 4px;
+  }
+
+  .tour-progress-track {
+    margin-bottom: 5px;
+  }
+
+  .tour-actions {
+    gap: 4px;
+  }
+
+  .mini-btn {
+    min-height: 26px;
+    padding: 3px 5px;
+    font-size: 11px;
+  }
+
+  .mini-btn::after {
+    inset: -4px 0;
+  }
+
+  .control-card {
+    width: min(226px, 34vw);
+  }
+
+  .control-card:not(.is-collapsed) {
+    width: 246px;
+    padding: 8px 11px;
+  }
+
+  .ctrl-toggle-pill {
+    padding: 3.5px 8px;
+    gap: 5px;
+    font-size: 10.5px;
+  }
+
+  .ctrl-expand {
+    margin-top: 5px;
+  }
+
+  .ctrl-body {
+    margin-top: 5px;
+  }
+
+  .ctrl-range {
+    margin: 6px 0 4px;
+  }
+
+  .ctrl-beats {
+    margin-top: 5px;
+    gap: 4px;
+  }
+
+  .ctrl-beat-btn {
+    padding: 3px 7px;
+    font-size: 10.5px;
+  }
+
+  .ctrl-beat-btn::after {
+    content: "";
+    position: absolute;
+    inset: -5px -2px;
+  }
+
+  .ctrl-hint {
+    display: none;
+  }
+
+  /* 热点题签：紧凑比例防矮屏拥挤 */
+  .hotspot-pin {
+    padding: 2.5px 6.5px 2.5px 5px;
+    font-size: 10.5px;
+    gap: 4px;
+  }
+
+  .hotspot-badge {
+    width: 15px;
+    height: 15px;
+    font-size: 9.5px;
+  }
+
+  /* 底部超薄单行古卷目录：总高 <= 62px，严守矮屏不压仓鼠红线！ */
+  .bottom-dock {
+    left: calc(10px + var(--safe-left));
+    right: calc(10px + var(--safe-right));
+    bottom: calc(6px + var(--safe-bottom));
+    gap: 8px;
+    align-items: center;
+  }
+
+  .timeline-wrap {
+    padding: 9px 7px 4px;
+    border-radius: 5px;
+    overflow: visible;
+  }
+
+  .stage-progress {
+    height: 11px;
+  }
+
+  .stage-progress-track {
+    margin: 3px 6px 0;
+  }
+
+  .stage-progress-tip {
+    top: 6px;
+    right: 8px;
+    font-size: 9px;
+  }
+
+  .timeline-head,
+  .dynasty-bar,
+  .act-name {
+    display: none;
+  }
+
+  .dynasty-picker-btn {
+    display: inline-flex;
+    height: 28px;
+    padding: 0 8.5px;
+    font-size: 11px;
+  }
+
+  .event-row {
+    gap: 5px;
+  }
+
+  .timeline,
+  .event-strip {
+    padding: 1px 14px 1px;
+    gap: 5px;
+    scroll-padding-inline: 14px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12px, #000 calc(100% - 12px), transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 12px, #000 calc(100% - 12px), transparent 100%);
+  }
+
+  .act-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+    padding-right: 6px;
+  }
+
+  .act-dots {
+    gap: 4px;
+  }
+
+  .st-chip,
+  .event-chip {
+    height: 26px;
+    padding: 0 7.5px;
+    font-size: 10.5px;
+    gap: 4px;
+  }
+
+  .event-chip .event-tag {
+    font-size: 8.8px;
+    padding: 0 3.5px;
+  }
+
+  .st-chip .chip-no,
+  .event-chip .chip-no {
+    font-size: 9px;
+  }
+
+  .pedal-btn {
+    width: 58px;
+    height: 58px;
+  }
+
+  .pedal-ring {
+    inset: 3px;
+  }
+
+  .pedal-main {
+    font-size: 14px;
+  }
+
+  .pedal-sub {
+    font-size: 8px;
+  }
+
+  .next-station-btn {
+    bottom: 68px;
+    padding: 6.5px 14px;
+    font-size: 12px;
+  }
+
+  /* 矮横屏轻提示：位于卷尾按钮正上方保持清晰呼吸间隙、单行紧凑不挡人物脸部 */
+  .toast {
+    bottom: calc(116px + var(--safe-bottom));
+    padding: 5px 12px;
+    font-size: 11px;
+    white-space: nowrap;
+    max-width: calc(100vw - 24px);
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* 弹窗通用矮横屏适配 */
+  .modal-box {
+    max-height: calc(100dvh - 18px);
+    overflow-y: auto;
+    padding: 12px 16px;
+  }
+
+  .modal-box .close-btn {
+    top: 10px;
+    right: 10px;
+  }
+
+  /* 事件卷首导览弹窗：横屏 2x2 四联展板 */
+  .event-brief-box {
+    width: min(820px, calc(100vw - 24px));
+    padding: 11px 14px;
+  }
+
+  .eb-header {
+    padding-bottom: 7px;
+    margin-bottom: 8px;
+  }
+
+  .eb-header h3 {
+    font-size: 17px;
+    margin-bottom: 2px;
+  }
+
+  .eb-meta {
+    font-size: 11px;
+  }
+
+  .eb-quote {
+    display: none;
+  }
+
+  .eb-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .eb-card {
+    padding: 8px 10px;
+    gap: 5px;
+  }
+
+  .eb-card-title {
+    font-size: 12px;
+  }
+
+  .eb-card-body {
+    gap: 5px;
+    font-size: 11.5px;
+    line-height: 1.48;
+  }
+
+  .eb-footer {
+    margin-top: 8px;
+    padding-top: 7px;
+  }
+
+  /* 观察考据弹窗：2x2 博物馆四联展板，一屏看全四段考据与底部权威博物馆专题卡片 */
+  .observe-box {
+    width: min(720px, calc(100vw - 24px));
+  }
+
+  .observe-box h3 {
+    margin: 3px 36px 4px 0;
+    font-size: 18px;
+    line-height: 1.22;
+  }
+
+  .obs-lead {
+    font-size: 12px;
+    line-height: 1.48;
+    margin-bottom: 8px;
+  }
+
+  .obs-sections {
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+
+  .obs-sec {
+    padding: 7.5px 10px;
+  }
+
+  .obs-sec h4 {
+    font-size: 12px;
+    margin-bottom: 3px;
+  }
+
+  .obs-sec p {
+    font-size: 11.8px;
+    line-height: 1.48;
+  }
+
+  .obs-links {
+    margin-top: 8px;
+    padding: 7px 10px;
+  }
+
+  .obs-links-head {
+    margin-bottom: 5px;
+    font-size: 10.5px;
+  }
+
+  .obs-links-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .obs-links a.obs-museum-card {
+    min-height: 32px;
+    padding: 5px 9px;
+    font-size: 11.5px;
+  }
+
+  /* 史册抽屉：紧凑 4 Tab 头部，释放更大两级图谱浏览高度 */
+  .drawer-panel {
+    width: min(540px, 94vw);
+    max-height: 100dvh;
+    padding: calc(10px + var(--safe-top)) 14px calc(10px + var(--safe-bottom)) 16px;
+  }
+
+  .drawer-header {
+    padding-bottom: 7px;
+  }
+
+  .drawer-header h3 {
+    font-size: 17.5px;
+    margin-bottom: 2px;
+  }
+
+  .drawer-sub {
+    font-size: 11px;
+  }
+
+  .drawer-tabs {
+    margin: 7px 0 7px;
+    gap: 5px;
+  }
+
+  .tab-btn {
+    min-height: 32px;
+    padding: 4px 5px;
+    font-size: 11.5px;
+  }
+
+  .drawer-body {
+    gap: 7px;
+  }
+
+  .codex-item {
+    padding: 7.5px 11px;
+  }
+
+  .codex-item-title {
+    font-size: 14px;
+    margin: 2px 0 1px;
+  }
+
+  .codex-item-quote {
+    font-size: 11.5px;
+    line-height: 1.42;
+  }
+}
+
+/* 手机横屏宽屏（如 844x390 / 932x430）：长卷纪念海报改为古卷左右双栏装裱，左侧完整 3:4 高清预览、右侧标题与操作按钮 */
+@media (max-height: 540px) and (min-width: 560px) {
+  .poster-box {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto 1fr;
+    column-gap: 16px;
+    row-gap: 4px;
+    align-items: start;
+    text-align: left;
+    width: min(640px, calc(100vw - 24px));
+    padding: 12px 16px;
+    overflow: hidden;
+  }
+
+  .poster-box h3 {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 2px 36px 2px 0;
+    font-size: 18px;
+  }
+
+  .poster-sub {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0 28px 8px 0;
+    font-size: 11.5px;
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+
+  .poster-preview-wrap {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    margin: 0;
+    width: auto;
+    height: min(calc(100dvh - 46px), calc((100vw - 280px) * 4 / 3));
+  }
+
+  .poster-box canvas#posterCanvas {
+    width: auto;
+    height: 100%;
+    max-height: 100%;
+    max-width: 100%;
+  }
+
+  .poster-actions {
+    grid-column: 2;
+    grid-row: 3;
+    align-self: end;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .poster-actions button {
+    flex: none;
+    min-height: 36px;
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
+
+/* 极窄矮屏兜底（如 568x320）：观察/导览弹窗回退单列可滚、朝代浮层 4 列、海报保持单栏等比预览 */
+@media (max-height: 540px) and (max-width: 620px) {
+  .observe-box,
+  .event-brief-box {
+    width: min(520px, calc(100vw - 20px));
+  }
+
+  .obs-sections,
+  .eb-grid,
+  .obs-links-list {
+    grid-template-columns: 1fr;
+  }
+
+  .dynasty-popover {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .poster-box canvas#posterCanvas {
+    height: min(calc(100dvh - 128px), calc((100vw - 48px) * 4 / 3));
+  }
+}
+
+/* 移动端个人中心徽章馆 & 幕末考官弹窗紧凑适配 */
+@media (max-width: 720px) {
+  .profile-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-stats {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .profile-badge-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .end-station-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
