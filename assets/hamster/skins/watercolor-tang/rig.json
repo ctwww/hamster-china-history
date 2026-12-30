@@ -25,7 +25,8 @@
       "scared": "hamster-head-scared.png",
       "brave": "hamster-head-brave.png",
       "weeping": "hamster-head-sad.png"
-    }
+    },
+    "handlebarFront": "part-handlebar-front.png"
   },
   "rearWheel": {
     "x": -34.0,

@@ -23,7 +23,8 @@
       "scared": "../_ghibli_eras/kaiguo/hamster-head-scared.png",
       "brave": "../_ghibli_eras/kaiguo/hamster-head-brave.png",
       "weeping": "../_ghibli_eras/kaiguo/hamster-head-sad.png"
-    }
+    },
+    "handlebarFront": "part-handlebar-front.png"
   },
   "rearWheel": {
     "x": -34,

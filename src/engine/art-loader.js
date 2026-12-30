@@ -628,6 +628,7 @@ function assembleHamsterArtBundle({
   hat = null,
   scarf = null,
   collarFront = null,
+  handlebarFront = null,
   paw = null,
   rig,
   singleBody,
@@ -665,6 +666,7 @@ function assembleHamsterArtBundle({
     hat,
     scarf,
     collarFront,
+    handlebarFront,
     paw,
     rig: effectiveRig,
     chassisIncludesBody: useChassisMode,
@@ -820,10 +822,11 @@ async function loadSkinSpecificHamsterArt(safeSkinId, loadOpts) {
     const hatUrls = resolveRigImageCandidates(skinBase, skinRig, ['hat', 'hatSrc'], null);
     const scarfUrls = resolveRigImageCandidates(skinBase, skinRig, ['scarf', 'scarfSrc'], null);
     const collarFrontUrls = resolveRigImageCandidates(skinBase, skinRig, ['collarFront', 'collarFrontSrc'], null);
+    const handlebarFrontUrls = resolveRigImageCandidates(skinBase, skinRig, ['handlebarFront', 'handlebarFrontSrc'], null);
     const pawUrls = resolveRigImageCandidates(skinBase, skinRig, ['paw', 'pawSrc'], null);
     const hasExplicitParts = Boolean(skinRig?.parts && typeof skinRig.parts === 'object');
 
-    const [body, rawFrame, chassis, rawWheel, skinFoot, singleBody, head, ear, hat, scarf, collarFront, paw] = await Promise.all([
+    const [body, rawFrame, chassis, rawWheel, skinFoot, singleBody, head, ear, hat, scarf, collarFront, handlebarFront, paw] = await Promise.all([
       tryLoadImageCandidates(resolveRigImageCandidates(skinBase, skinRig, ['body', 'bodySrc'], skinUrls.body), loadOpts),
       tryLoadImageCandidates(resolveRigImageCandidates(skinBase, skinRig, ['frame', 'frameSrc'], skinUrls.frame), loadOpts),
       hasExplicitParts && skinRig.chassisIncludesBody === false
@@ -839,6 +842,7 @@ async function loadSkinSpecificHamsterArt(safeSkinId, loadOpts) {
       hatUrls.length ? tryLoadImageCandidates(hatUrls, loadOpts) : Promise.resolve(null),
       scarfUrls.length ? tryLoadImageCandidates(scarfUrls, loadOpts) : Promise.resolve(null),
       collarFrontUrls.length ? tryLoadImageCandidates(collarFrontUrls, loadOpts) : Promise.resolve(null),
+      handlebarFrontUrls.length ? tryLoadImageCandidates(handlebarFrontUrls, loadOpts) : Promise.resolve(null),
       pawUrls.length ? tryLoadImageCandidates(pawUrls, loadOpts) : Promise.resolve(null),
     ]);
 
@@ -877,6 +881,7 @@ async function loadSkinSpecificHamsterArt(safeSkinId, loadOpts) {
       hat,
       scarf,
       collarFront,
+      handlebarFront,
       paw,
       rig: skinRig,
       singleBody,

@@ -3736,7 +3736,12 @@ export class StageRenderer {
       this._drawTiled(ctx, this.depthFgCanvas, scroll * 1.85, STAGE_H - 220);
     }
 
-    // L4.8: 幕末考官「太史老爷爷」（骑近本站长卷尽头时在路尾提灯迎候，点击开启史实答题赢徽章；绘于仓鼠之下绝不挡主角）
+    // L4.8: 装饰性超前景电影画框掠影层（1.48x 极速掠过左右边缘，营造电影摄影台景深，置于仓鼠与幕末考官之下绝不遮脸）
+    if (this._sceneUltraFgItems.length > 0) {
+      this._drawSceneUltraForeground(ctx, scroll, time, param, mood);
+    }
+
+    // L4.9: 幕末考官「太史老爷爷」（动态避让场景最右端全部人物与建筑，独立站在开阔路尾迎候，绘于所有景物/人物之上、仓鼠之下！）
     const effectiveLane = this._resolveEffectiveHamsterLane(state, st);
     this._drawQuizElder(ctx, state, st, scroll, this.getPanoramaWidth(st), effectiveLane, time);
 
@@ -3746,11 +3751,6 @@ export class StageRenderer {
       : state;
     this.hamster.draw(ctx, hamsterState, time);
     this._drawAmbientRimLight(ctx, state.bikeX || 340, effectiveLane.laneY - 90, 92, mood, time);
-
-    // L6: 超前景电影画框掠影层（1.48x 极速掠过左右边缘，营造电影摄影台景深，避开中央仓鼠主体）
-    if (this._sceneUltraFgItems.length > 0) {
-      this._drawSceneUltraForeground(ctx, scroll, time, param, mood);
-    }
 
     // L7: 高空庆典与火花粒子（仅 fireworks / sparks 保留在仓鼠之后正常绽放，如开国大典礼花、赤壁火星）
     if (isForegroundParticle) {
@@ -3767,19 +3767,57 @@ export class StageRenderer {
     this._drawInkTransition(ctx, dt);
   }
 
-  // 计算幕末考官「太史老爷爷」当前帧的舞台坐标与命中热区（仅在抵达最后 28% 卷尾区间出现）
+  // 动态为幕末「太史老爷爷」挑选本站卷尾最右侧无人物/建筑重叠的干净站位，彻底避免被末尾角色或楼阁遮挡
+  _resolveQuizElderWorldX(panW) {
+    const defaultX = Math.max(STAGE_W * 0.72, panW - 190);
+    const fronts = this._sceneFrontItems || [];
+    const backs = this._sceneBackItems || [];
+    if (!fronts.length && !backs.length) return defaultX;
+
+    const lo = Math.max(STAGE_W * 0.56, panW - 680);
+    const hi = Math.max(lo, panW - 92);
+    const defaultHalfW = 68;
+    const padFront = 30;
+    const padBack = 28;
+
+    const hitsList = (x, list, pad) => {
+      const l = x - defaultHalfW;
+      const r = x + defaultHalfW;
+      for (let i = 0; i < list.length; i++) {
+        const e = list[i];
+        if (e.maxX + pad > l && e.minX - pad < r) return true;
+      }
+      return false;
+    };
+
+    // 第 1 轮：优先找最右侧既不压任何人物（_sceneFrontItems）也不压建筑（_sceneBackItems）的开阔空位
+    for (let x = hi; x >= lo; x -= 8) {
+      if (!hitsList(x, fronts, padFront) && !hitsList(x, backs, padBack)) {
+        return x;
+      }
+    }
+    // 第 2 轮：若右端布景较满，至少保证 100% 避开全部历史人物（绝不与末尾 NPC 叠站）
+    for (let x = hi; x >= lo; x -= 8) {
+      if (!hitsList(x, fronts, padFront)) {
+        return x;
+      }
+    }
+    return defaultX;
+  }
+
+  // 计算幕末考官「太史老爷爷」当前帧的舞台坐标与命中热区（仅在抵达卷尾区间、且老爷爷进入右半屏时出现）
   _getQuizElderLayout(state, st) {
     if (!st) return null;
     const panW = this.getPanoramaWidth(st);
     const scroll = Math.max(0, state?.distance || 0);
     const travel = Math.max(0, panW - STAGE_W);
-    // 卷尾前 440px 内开始现身在路尾迎候，避免刚开局就提前站在起点
-    if (travel > 0 && scroll < travel - 440) return null;
-    const worldX = Math.max(STAGE_W * 0.72, panW - 190);
+    const worldX = this._resolveQuizElderWorldX(panW);
+    // 仅在骑近该站位前 520px 内现身，避免长卷刚开局或中段提前露面
+    if (travel > 0 && scroll < Math.max(0, worldX - STAGE_W - 140)) return null;
     const sx = worldX - scroll;
-    if (sx < STAGE_W * 0.45 || sx > STAGE_W + 140) return null;
+    if (sx < STAGE_W * 0.42 || sx > STAGE_W + 120) return null;
     const effectiveLane = this._resolveEffectiveHamsterLane(state, st);
-    const footY = effectiveLane.laneY;
+    const footY = effectiveLane.laneY + 4;
     const drawH = 216;
     const drawW = this.elderImg ? drawH * (this.elderImg.width / Math.max(1, this.elderImg.height)) : 120;
     return {

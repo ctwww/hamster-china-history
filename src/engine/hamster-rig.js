@@ -1101,6 +1101,39 @@ export class HamsterBikeRig {
     }
 
     // =====================================================================
+    // 7f. 车把前景与立管（绘于仓鼠躯干之上、与头管 0.00px 严密咬合，杜绝被大肚子或衣袖遮住车把与下方立管！）
+    // =====================================================================
+    if (!chassisIncludesBody && isDrawableImage(art.handlebarFront)) {
+      this._drawRigImage(
+        ctx,
+        art.handlebarFront,
+        fr,
+        fr.x - fr.w * 0.5,
+        fr.y - fr.h * 0.5,
+        fr.w,
+        fr.h,
+      );
+      // 非欢呼态：在近侧棕色皮把手上叠绘一只圆润前爪，自然握稳车把（且位于立管与车把上方）
+      if (cheerEnv <= 0.08) {
+        const gripX = handlebar.x + 4.8;
+        const gripY = handlebar.y - 2.2;
+        ctx.save();
+        ctx.fillStyle = '#ebb982';
+        ctx.strokeStyle = '#7b5234';
+        ctx.lineWidth = 1.25;
+        ctx.beginPath();
+        ctx.ellipse(gripX, gripY, 5.2, 4.1, -0.18, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = 'rgba(255, 240, 214, 0.45)';
+        ctx.beginPath();
+        ctx.ellipse(gripX - 1.1, gripY - 1.2, 2.2, 1.3, -0.2, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    // =====================================================================
     // 8. 近侧小短腿 + 小布鞋（非袍下模式绘制）
     // =====================================================================
     if (!legUnderRobe) {

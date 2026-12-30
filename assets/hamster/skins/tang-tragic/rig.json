@@ -25,7 +25,8 @@
       "scared": "../watercolor-tang/hamster-head-scared.png",
       "brave": "../watercolor-tang/hamster-head-brave.png",
       "weeping": "../watercolor-tang/hamster-head-sad.png"
-    }
+    },
+    "handlebarFront": "part-handlebar-front.png"
   },
   "rearWheel": {
     "x": -34,
