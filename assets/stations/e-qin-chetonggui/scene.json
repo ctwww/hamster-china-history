@@ -1,0 +1,220 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "07-qin",
+  "title": "车同轨书同文",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(228, 214, 188, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.40,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ctg-far-qinling": "props/prop-ctg-far-qinling.png",
+    "prop-ctg-midfar-city": "props/prop-ctg-midfar-city.png",
+    "prop-ctg-xianyang-palace": "props/prop-ctg-xianyang-palace.png",
+    "prop-ctg-chariot-gauge": "props/prop-ctg-chariot-gauge.png",
+    "prop-ctg-stele-desk": "props/prop-ctg-stele-desk.png",
+    "prop-ctg-post-pillar": "props/prop-ctg-post-pillar.png"
+  },
+  "npcs": {
+    "npc-ctg-lisi": "npcs/npc-ctg-lisi.png",
+    "npc-ctg-scribes": "npcs/npc-ctg-scribes.png",
+    "npc-ctg-messengers": "npcs/npc-ctg-messengers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(212, 200, 180, 0)",
+      "midColor": "rgba(138, 128, 112, 0.20)",
+      "bottomColor": "rgba(74, 68, 58, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(192, 208, 214, 0.22)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-ctg-far-qinling",
+        "x": 640,
+        "y": 420,
+        "scale": 0.84,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-xianyang-city",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-ctg-midfar-city",
+          "x": 0,
+          "y": 560,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 48, 34, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ctg-xianyang-palace",
+          "x": 370,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 220, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-ctg-chariot-gauge",
+          "x": 825,
+          "y": 556,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-ctg-stele-desk",
+          "x": 1600,
+          "y": 556,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 168, "ry": 10, "alpha": 0.35 },
+          "glow": {
+            "x": 78,
+            "y": -72,
+            "r": 105,
+            "color": "rgba(255, 214, 128, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-ctg-post-pillar",
+          "x": 3545,
+          "y": 556,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 116, "ry": 10, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ctg-lisi",
+          "patrolId": "ctg-lisi",
+          "asset": "npc-ctg-lisi",
+          "x": 1140,
+          "y": 560,
+          "scale": 0.228,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 58, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 26,
+            "y": -116,
+            "r": 88,
+            "color": "rgba(255, 218, 126, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "ctg-scribes",
+          "patrolId": "ctg-scribes",
+          "asset": "npc-ctg-scribes",
+          "x": 2055,
+          "y": 560,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ctg-messengers",
+          "patrolId": "ctg-messengers",
+          "asset": "npc-ctg-messengers",
+          "x": 3055,
+          "y": 560,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.1,
+          "driftSpeed": 4,
+          "driftRange": 12,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 176, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 176, 0.04)",
+    "tintNight": "rgba(38, 34, 32, 0.12)",
+    "vignette": 0.16
+  }
+}

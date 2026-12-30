@@ -1,0 +1,255 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "台湾光复",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(250, 232, 198, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "petals",
+      "alpha": 0.34,
+      "density": 0.44,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-tw-far-datun": "props/prop-tw-far-datun.png",
+    "prop-tw-midfar-taipei": "props/prop-tw-midfar-taipei.png",
+    "prop-tw-arcade-sign": "props/prop-tw-arcade-sign.png",
+    "prop-tw-zhongshan-hall": "props/prop-tw-zhongshan-hall.png",
+    "prop-tw-lantern-lion": "props/prop-tw-lantern-lion.png",
+    "fg-tw-confetti": "props/fg-tw-confetti.png"
+  },
+  "npcs": {
+    "npc-tw-carpenter-neighbors": "npcs/npc-tw-carpenter-neighbors.png",
+    "npc-tw-chenyi": "npcs/npc-tw-chenyi.png",
+    "npc-tw-lin-xiantang": "npcs/npc-tw-lin-xiantang.png",
+    "npc-tw-family-lion": "npcs/npc-tw-family-lion.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(240, 224, 194, 0)",
+      "midColor": "rgba(176, 146, 118, 0.18)",
+      "bottomColor": "rgba(108, 86, 68, 0.26)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(232, 238, 236, 0.26)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-tw-far-datun",
+        "x": 640,
+        "y": 482,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.50,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-taipei-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.93,
+      "items": [
+        {
+          "asset": "prop-tw-midfar-taipei",
+          "x": 0,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 62, 48, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-tw-arcade-sign",
+          "x": 460,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-tw-zhongshan-hall",
+          "x": 1620,
+          "y": 558,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 256, "ry": 12, "alpha": 0.34 },
+          "glow": {
+            "x": -145,
+            "y": -62,
+            "r": 116,
+            "color": "rgba(255, 226, 152, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-tw-lantern-lion",
+          "x": 2940,
+          "y": 558,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 138, "ry": 10, "alpha": 0.32 },
+          "glow": {
+            "x": -72,
+            "y": -192,
+            "r": 96,
+            "color": "rgba(255, 174, 96, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "tw-carpenter-neighbors",
+          "patrolId": "tw-carpenter-neighbors",
+          "asset": "npc-tw-carpenter-neighbors",
+          "x": 850,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "tw-chenyi",
+          "patrolId": "tw-chenyi",
+          "asset": "npc-tw-chenyi",
+          "x": 1715,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -22,
+            "y": -134,
+            "r": 92,
+            "color": "rgba(255, 224, 146, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "tw-lin-xiantang",
+          "patrolId": "tw-lin-xiantang",
+          "asset": "npc-tw-lin-xiantang",
+          "x": 2440,
+          "y": 562,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "tw-family-lion",
+          "patrolId": "tw-family-lion",
+          "asset": "npc-tw-family-lion",
+          "x": 3340,
+          "y": 562,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.0,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-confetti-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-tw-confetti",
+          "x": 68,
+          "y": 636,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 178, 0.05)",
+    "tintNight": "rgba(38, 42, 54, 0.12)",
+    "vignette": 0.14
+  }
+}

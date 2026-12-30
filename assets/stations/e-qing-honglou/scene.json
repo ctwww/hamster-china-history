@@ -1,0 +1,274 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "曹雪芹西山修书",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(218, 224, 228, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.44,
+      "density": 0.44,
+      "speed": 0.34
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.42,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hl-far-xishan": "props/prop-hl-far-xishan.png",
+    "prop-hl-midfar-village": "props/prop-hl-midfar-village.png",
+    "prop-hl-gate-fence": "props/prop-hl-gate-fence.png",
+    "prop-hl-thatched-study": "props/prop-hl-thatched-study.png",
+    "prop-hl-kiti-plum": "props/prop-hl-kiti-plum.png",
+    "prop-hl-fg-plum-snow": "props/prop-hl-fg-plum-snow.png"
+  },
+  "npcs": {
+    "npc-hl-duncheng": "npcs/npc-hl-duncheng.png",
+    "npc-hl-caoxueqin": "npcs/npc-hl-caoxueqin.png",
+    "npc-hl-zhiyan-neighbors": "npcs/npc-hl-zhiyan-neighbors.png",
+    "npc-hl-visitor": "npcs/npc-hl-visitor.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 62,
+      "topColor": "rgba(218, 224, 230, 0)",
+      "midColor": "rgba(176, 184, 194, 0.22)",
+      "bottomColor": "rgba(104, 108, 114, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(218, 226, 232, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-hl-far-xishan",
+        "x": 640,
+        "y": 524,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.66,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-huangye-village",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "tileWidth": 1100,
+      "depthAlpha": 0.92,
+      "depthTint": "rgba(206, 216, 226, 0.06)",
+      "items": [
+        {
+          "asset": "prop-hl-midfar-village",
+          "x": -60,
+          "y": 556,
+          "scale": 0.39,
+          "anchorX": 0,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 60,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(44, 52, 64, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hl-gate-fence",
+          "x": 430,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 180, "ry": 11, "alpha": 0.26 }
+        },
+        {
+          "asset": "prop-hl-thatched-study",
+          "x": 1740,
+          "y": 556,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 240, "ry": 12, "alpha": 0.32 },
+          "glow": [
+            {
+              "x": 52,
+              "y": -152,
+              "r": 102,
+              "color": "rgba(255, 196, 108, 0.34)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 1.6
+            },
+            {
+              "x": -52,
+              "y": -18,
+              "r": 54,
+              "color": "rgba(255, 132, 64, 0.28)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.2
+            }
+          ]
+        },
+        {
+          "asset": "prop-hl-kiti-plum",
+          "x": 3060,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.26 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hl-duncheng",
+          "patrolId": "hl-duncheng",
+          "asset": "npc-hl-duncheng",
+          "x": 920,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.30 }
+        },
+        {
+          "id": "hl-caoxueqin",
+          "patrolId": "hl-caoxueqin",
+          "asset": "npc-hl-caoxueqin",
+          "x": 1850,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.5,
+          "driftSpeed": 2,
+          "driftRange": 6,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 9, "alpha": 0.32 },
+          "glow": {
+            "x": -82,
+            "y": -108,
+            "r": 64,
+            "color": "rgba(255, 198, 104, 0.34)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "hl-zhiyan-neighbors",
+          "patrolId": "hl-zhiyan-neighbors",
+          "asset": "npc-hl-zhiyan-neighbors",
+          "x": 2540,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 132, "ry": 8, "alpha": 0.30 }
+        },
+        {
+          "id": "hl-visitor",
+          "patrolId": "hl-visitor",
+          "asset": "npc-hl-visitor",
+          "x": 3500,
+          "y": 562,
+          "scale": 0.23,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 60, "ry": 8, "alpha": 0.30 }
+        }
+      ]
+    }
+  ],
+  "ultraForeground": {
+    "parallax": 1.48,
+    "tileWidth": 1680,
+    "alpha": 0.46,
+    "items": [
+      {
+        "asset": "prop-hl-fg-plum-snow",
+        "x": 180,
+        "y": 718,
+        "scale": 0.54,
+        "anchorX": 0.3,
+        "anchorY": 0.98
+      },
+      {
+        "asset": "prop-hl-fg-plum-snow",
+        "x": 1020,
+        "y": 718,
+        "scale": 0.52,
+        "anchorX": 0.7,
+        "anchorY": 0.98,
+        "flipX": true
+      }
+    ]
+  },
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(196, 212, 226, 0.05)",
+    "tintNight": "rgba(26, 36, 48, 0.16)",
+    "vignette": 0.16
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "扬州十日",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 344,
+    "height": 170,
+    "color": "rgba(224, 232, 228, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.16,
+      "density": 0.32,
+      "speed": 0.24
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yzsr-far-shugang": "props/prop-yzsr-far-shugang.png",
+    "prop-yzsr-midfar-canal": "props/prop-yzsr-midfar-canal.png",
+    "prop-yzsr-tea-alley": "props/prop-yzsr-tea-alley.png",
+    "prop-yzsr-plum-shrine": "props/prop-yzsr-plum-shrine.png",
+    "prop-yzsr-wharf-box": "props/prop-yzsr-wharf-box.png",
+    "fg-yzsr-plum-mist": "props/fg-yzsr-plum-mist.png"
+  },
+  "npcs": {
+    "npc-yzsr-vendors": "npcs/npc-yzsr-vendors.png",
+    "npc-yzsr-wangxiuchu": "npcs/npc-yzsr-wangxiuchu.png",
+    "npc-yzsr-scholars-envoy": "npcs/npc-yzsr-scholars-envoy.png",
+    "npc-yzsr-painter-child": "npcs/npc-yzsr-painter-child.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 228, 224, 0)",
+      "midColor": "rgba(154, 174, 172, 0.20)",
+      "bottomColor": "rgba(86, 102, 106, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(206, 220, 222, 0.24)",
+    "mistTop": 332,
+    "items": [
+      {
+        "asset": "prop-yzsr-far-shugang",
+        "x": 640,
+        "y": 458,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.34,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-canal-city",
+      "zOrder": "behind-road",
+      "parallax": 0.38,
+      "depthAlpha": 0.78,
+      "items": [
+        {
+          "asset": "prop-yzsr-midfar-canal",
+          "x": 0,
+          "y": 558,
+          "scale": 0.62,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 180,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 72, 82, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-yzsr-tea-alley",
+          "x": 500,
+          "y": 558,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 152,
+            "ry": 10,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": -46,
+            "y": -58,
+            "r": 76,
+            "color": "rgba(232, 162, 92, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-yzsr-plum-shrine",
+          "x": 1920,
+          "y": 558,
+          "scale": 0.345,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 162,
+            "ry": 11,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 38,
+            "y": -126,
+            "r": 118,
+            "color": "rgba(255, 244, 214, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-yzsr-wharf-box",
+          "x": 3060,
+          "y": 558,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 192,
+            "ry": 10,
+            "alpha": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yzsr-vendors",
+          "patrolId": "yzsr-vendors",
+          "asset": "npc-yzsr-vendors",
+          "x": 840,
+          "y": 562,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 78,
+            "ry": 8,
+            "alpha": 0.34
+          }
+        },
+        {
+          "id": "yzsr-wangxiuchu",
+          "patrolId": "yzsr-wangxiuchu",
+          "asset": "npc-yzsr-wangxiuchu",
+          "x": 1610,
+          "y": 562,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.4,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 66,
+            "ry": 8,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 18,
+            "y": -124,
+            "r": 84,
+            "color": "rgba(255, 238, 198, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "yzsr-scholars-envoy",
+          "patrolId": "yzsr-scholars-envoy",
+          "asset": "npc-yzsr-scholars-envoy",
+          "x": 2270,
+          "y": 562,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 78,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "yzsr-painter-child",
+          "patrolId": "yzsr-painter-child",
+          "asset": "npc-yzsr-painter-child",
+          "x": 3330,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.2,
+          "driftRange": 7,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 80,
+            "ry": 8,
+            "alpha": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-plum-mist-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-yzsr-plum-mist",
+          "x": 240,
+          "y": 195,
+          "scale": 0.48,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(232, 238, 232, 0.04)",
+    "tintNight": "rgba(32, 42, 54, 0.16)",
+    "vignette": 0.16
+  }
+}

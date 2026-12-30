@@ -1,0 +1,239 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "07-qin",
+  "title": "沙丘之变",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 370,
+    "height": 164,
+    "color": "rgba(186, 152, 114, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.30,
+      "density": 0.48,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-sq-far-plains": "props/prop-sq-far-plains.png",
+    "prop-sq-midfar-shaqiu": "props/prop-sq-midfar-shaqiu.png",
+    "prop-sq-supply-cart": "props/prop-sq-supply-cart.png",
+    "prop-sq-wenliang-chariot": "props/prop-sq-wenliang-chariot.png",
+    "prop-sq-shangjun-camp": "props/prop-sq-shangjun-camp.png",
+    "fg-sq-heat-dust": "props/fg-sq-heat-dust.png"
+  },
+  "npcs": {
+    "npc-sq-drivers": "npcs/npc-sq-drivers.png",
+    "npc-sq-zhaogao-lisi": "npcs/npc-sq-zhaogao-lisi.png",
+    "npc-sq-courier": "npcs/npc-sq-courier.png",
+    "npc-sq-fusu-mengtian": "npcs/npc-sq-fusu-mengtian.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(196, 162, 122, 0)",
+      "midColor": "rgba(136, 108, 76, 0.24)",
+      "bottomColor": "rgba(66, 52, 38, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(182, 154, 122, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-sq-far-plains",
+        "x": 540,
+        "y": 455,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-shaqiu-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-sq-midfar-shaqiu",
+          "x": 0,
+          "y": 562,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 36, 26, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-sq-supply-cart",
+          "x": 520,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 168, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-sq-wenliang-chariot",
+          "x": 1580,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 142,
+            "y": -64,
+            "r": 118,
+            "color": "rgba(235, 198, 132, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-sq-shangjun-camp",
+          "x": 3075,
+          "y": 556,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 156, "ry": 10, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "sq-drivers",
+          "patrolId": "sq-drivers",
+          "asset": "npc-sq-drivers",
+          "x": 840,
+          "y": 562,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "sq-zhaogao-lisi",
+          "patrolId": "sq-zhaogao-lisi",
+          "asset": "npc-sq-zhaogao-lisi",
+          "x": 1915,
+          "y": 562,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "sq-courier",
+          "patrolId": "sq-courier",
+          "asset": "npc-sq-courier",
+          "x": 2690,
+          "y": 562,
+          "scale": 0.276,
+          "anchorY": 1.0,
+          "bobAmp": 1.8,
+          "bobFreq": 3.1,
+          "driftSpeed": 6,
+          "driftRange": 10,
+          "pauseSec": 2.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 126, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "sq-fusu-mengtian",
+          "patrolId": "sq-fusu-mengtian",
+          "asset": "npc-sq-fusu-mengtian",
+          "x": 3445,
+          "y": 562,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2,
+          "driftRange": 6,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-heat-dust-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-sq-heat-dust",
+          "x": 155,
+          "y": 736,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dusk",
+    "tint": "rgba(48, 38, 42, 0.07)",
+    "tintNight": "rgba(24, 22, 28, 0.18)",
+    "vignette": 0.22
+  }
+}

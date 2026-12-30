@@ -1,0 +1,264 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "王安石变法",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 164,
+    "color": "rgba(222, 208, 184, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-was-far-bianjing": "props/prop-was-far-bianjing.png",
+    "prop-was-midfar-bianjing": "props/prop-was-midfar-bianjing.png",
+    "prop-was-canal-office": "props/prop-was-canal-office.png",
+    "prop-was-tiaolisi-hall": "props/prop-was-tiaolisi-hall.png",
+    "prop-was-shiyiwu-market": "props/prop-was-shiyiwu-market.png",
+    "fg-was-willow-light": "props/fg-was-willow-light.png"
+  },
+  "npcs": {
+    "npc-was-farmers": "npcs/npc-was-farmers.png",
+    "npc-was-wang-shenzong": "npcs/npc-was-wang-shenzong.png",
+    "npc-was-sima-su": "npcs/npc-was-sima-su.png",
+    "npc-was-citizens": "npcs/npc-was-citizens.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 202, 174, 0)",
+      "midColor": "rgba(156, 134, 108, 0.20)",
+      "bottomColor": "rgba(88, 74, 62, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(182, 198, 206, 0.26)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-was-far-bianjing",
+        "x": 640,
+        "y": 468,
+        "scale": 0.70,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-bianjing-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-was-midfar-bianjing",
+          "x": 160,
+          "y": 552,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 54, 46, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-was-canal-office",
+          "x": 500,
+          "y": 560,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 224, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-was-tiaolisi-hall",
+          "x": 1620,
+          "y": 560,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 216, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -96,
+            "r": 140,
+            "color": "rgba(246, 224, 174, 0.24)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-was-shiyiwu-market",
+          "x": 3060,
+          "y": 560,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 178, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "was-farmers",
+          "patrolId": "was-farmers",
+          "asset": "npc-was-farmers",
+          "x": 890,
+          "y": 562,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.0,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "was-wang-shenzong",
+          "patrolId": "was-wang-shenzong",
+          "asset": "npc-was-wang-shenzong",
+          "x": 1940,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -134,
+            "r": 96,
+            "color": "rgba(248, 224, 162, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "was-sima-su",
+          "patrolId": "was-sima-su",
+          "asset": "npc-was-sima-su",
+          "x": 2540,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -18,
+            "y": -140,
+            "r": 86,
+            "color": "rgba(245, 228, 184, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "was-citizens",
+          "patrolId": "was-citizens",
+          "asset": "npc-was-citizens",
+          "x": 3440,
+          "y": 562,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 4.0,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-was-willow-light",
+          "x": -240,
+          "y": 556,
+          "scale": 0.56,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-was-willow-light",
+          "x": 3532,
+          "y": 528,
+          "scale": 0.56,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 226, 186, 0.05)",
+    "tintNight": "rgba(38, 42, 52, 0.14)",
+    "vignette": 0.16
+  }
+}

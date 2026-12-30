@@ -1,0 +1,257 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "却月阵破魏",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 356,
+    "height": 162,
+    "color": "rgba(226, 198, 152, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-qyzw-far-huanghe": "props/prop-qyzw-far-huanghe.png",
+    "prop-qyzw-midfar-riverbank": "props/prop-qyzw-midfar-riverbank.png",
+    "prop-qyzw-south-command": "props/prop-qyzw-south-command.png",
+    "prop-qyzw-crescent-wagons": "props/prop-qyzw-crescent-wagons.png",
+    "prop-qyzw-wei-cavalry": "props/prop-qyzw-wei-cavalry.png",
+    "prop-qyzw-west-ferry": "props/prop-qyzw-west-ferry.png",
+    "fg-qyzw-willow": "props/fg-qyzw-willow.png"
+  },
+  "npcs": {
+    "npc-qyzw-liuyu": "npcs/npc-qyzw-liuyu.png",
+    "npc-qyzw-dingwu-craft": "npcs/npc-qyzw-dingwu-craft.png",
+    "npc-qyzw-wei-riders": "npcs/npc-qyzw-wei-riders.png",
+    "npc-qyzw-boatmen": "npcs/npc-qyzw-boatmen.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 190, 144, 0)",
+      "midColor": "rgba(176, 142, 98, 0.22)",
+      "bottomColor": "rgba(108, 84, 56, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(222, 198, 160, 0.24)",
+    "mistTop": 324,
+    "items": [
+      {
+        "asset": "prop-qyzw-far-huanghe",
+        "x": 640,
+        "y": 496,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-huanghe-riverbank",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.80,
+      "items": [
+        {
+          "asset": "prop-qyzw-midfar-riverbank",
+          "x": 0,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(76, 56, 36, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-qyzw-south-command",
+          "x": 420,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 208, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-qyzw-crescent-wagons",
+          "x": 1455,
+          "y": 558,
+          "scale": 0.405,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 200, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -82,
+            "r": 156,
+            "color": "rgba(255, 214, 140, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-qyzw-wei-cavalry",
+          "x": 2745,
+          "y": 558,
+          "scale": 0.385,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-qyzw-west-ferry",
+          "x": 3545,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 224, "ry": 11, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "qyzw-liuyu",
+          "patrolId": "qyzw-liuyu",
+          "asset": "npc-qyzw-liuyu",
+          "x": 785,
+          "y": 562,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "qyzw-dingwu-craft",
+          "patrolId": "qyzw-dingwu-craft",
+          "asset": "npc-qyzw-dingwu-craft",
+          "x": 1790,
+          "y": 562,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 18,
+            "y": -128,
+            "r": 96,
+            "color": "rgba(255, 216, 136, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "qyzw-wei-riders",
+          "patrolId": "qyzw-wei-riders",
+          "asset": "npc-qyzw-wei-riders",
+          "x": 2355,
+          "y": 562,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.0,
+          "driftRange": 6,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "qyzw-boatmen",
+          "patrolId": "qyzw-boatmen",
+          "asset": "npc-qyzw-boatmen",
+          "x": 3115,
+          "y": 562,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.5,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 120, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-qyzw-willow",
+          "x": 76,
+          "y": 664,
+          "scale": 0.44,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 206, 148, 0.06)",
+    "tintNight": "rgba(38, 36, 48, 0.15)",
+    "vignette": 0.18
+  }
+}

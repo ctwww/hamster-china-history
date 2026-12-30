@@ -1,0 +1,221 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "毕昇刻活字",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 366,
+    "height": 158,
+    "color": "rgba(218, 228, 224, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.48,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.32,
+      "speed": 0.44
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bs-far-westlake": "props/prop-bs-far-westlake.png",
+    "prop-bs-midfar-hangzhou": "props/prop-bs-midfar-hangzhou.png",
+    "prop-bs-kiln-rack": "props/prop-bs-kiln-rack.png",
+    "prop-bs-printing-table": "props/prop-bs-printing-table.png",
+    "prop-bs-bookshop": "props/prop-bs-bookshop.png"
+  },
+  "npcs": {
+    "npc-bs-bisheng": "npcs/npc-bs-bisheng.png",
+    "npc-bs-printers": "npcs/npc-bs-printers.png",
+    "npc-bs-shenkuo": "npcs/npc-bs-shenkuo.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(214, 222, 216, 0)",
+      "midColor": "rgba(148, 146, 136, 0.20)",
+      "bottomColor": "rgba(94, 88, 78, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(208, 224, 218, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-bs-far-westlake",
+        "x": 640,
+        "y": 524,
+        "scale": 0.72,
+        "anchorY": 1.0,
+        "alpha": 0.64,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-hangzhou-lane",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-bs-midfar-hangzhou",
+          "x": 0,
+          "y": 562,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 42, 36, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bs-kiln-rack",
+          "x": 430,
+          "y": 556,
+          "scale": 0.325,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 185, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": 126,
+            "y": -42,
+            "r": 58,
+            "color": "rgba(255, 146, 68, 0.34)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 3.4
+          }
+        },
+        {
+          "asset": "prop-bs-printing-table",
+          "x": 1720,
+          "y": 558,
+          "scale": 0.177,
+          "anchorY": 1.0,
+          "edgeFeather": 16,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-bs-bookshop",
+          "x": 3490,
+          "y": 556,
+          "scale": 0.396,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "shadow": { "rx": 226, "ry": 12, "alpha": 0.34 },
+          "glow": [
+            { "x": -102, "y": -182, "r": 68, "color": "rgba(255, 214, 134, 0.22)", "pulseAmp": 0.10, "pulseFreq": 2.2 },
+            { "x": 102, "y": -182, "r": 68, "color": "rgba(255, 214, 134, 0.22)", "pulseAmp": 0.10, "pulseFreq": 2.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bs-bisheng",
+          "patrolId": "bs-bisheng",
+          "asset": "npc-bs-bisheng",
+          "x": 940,
+          "y": 560,
+          "scale": 0.239,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "bs-printers",
+          "patrolId": "bs-printers",
+          "asset": "npc-bs-printers",
+          "x": 2080,
+          "y": 560,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 4.0,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "bs-shenkuo",
+          "patrolId": "bs-shenkuo",
+          "asset": "npc-bs-shenkuo",
+          "x": 2960,
+          "y": 560,
+          "scale": 0.233,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.5,
+          "driftRange": 10,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "warm-dawn",
+      "strength": 0.48,
+      "multiply": "rgba(222, 226, 214, 0.05)",
+      "softLight": "rgba(255, 232, 184, 0.08)",
+      "screen": "rgba(246, 244, 232, 0.025)",
+      "vignette": "rgba(26, 28, 24, 0.16)",
+      "halationColor": "rgba(255, 234, 186, 1)",
+      "halationAlpha": 0.03
+    },
+    "tint": "rgba(255, 236, 196, 0.025)",
+    "tintNight": "rgba(24, 34, 48, 0.16)",
+    "vignette": 0.16
+  }
+}

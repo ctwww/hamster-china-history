@@ -1,0 +1,256 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "僧一行测子午线",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 324,
+    "height": 148,
+    "color": "rgba(249, 237, 200, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yxzw-far-plain": "props/prop-yxzw-far-plain.png",
+    "prop-yxzw-midfar-henan": "props/prop-yxzw-midfar-henan.png",
+    "prop-yxzw-gnomon": "props/prop-yxzw-gnomon.png",
+    "prop-yxzw-markers": "props/prop-yxzw-markers.png",
+    "prop-yxzw-pavilion": "props/prop-yxzw-pavilion.png",
+    "fg-yxzw-summer": "props/fg-yxzw-summer.png"
+  },
+  "npcs": {
+    "npc-yxzw-carpenters": "npcs/npc-yxzw-carpenters.png",
+    "npc-yxzw-nangong": "npcs/npc-yxzw-nangong.png",
+    "npc-yxzw-yixing": "npcs/npc-yxzw-yixing.png",
+    "npc-yxzw-couriers": "npcs/npc-yxzw-couriers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(246, 232, 192, 0)",
+      "midColor": "rgba(196, 168, 118, 0.20)",
+      "bottomColor": "rgba(128, 102, 68, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(236, 240, 242, 0.26)",
+    "mistTop": 312,
+    "items": [
+      {
+        "asset": "prop-yxzw-far-plain",
+        "x": 420,
+        "y": 544,
+        "scale": 0.36,
+        "anchorY": 1.0,
+        "alpha": 0.34,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-henan-plain",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-yxzw-midfar-henan",
+          "x": 0,
+          "y": 562,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(88, 72, 46, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-yxzw-gnomon",
+          "x": 460,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 200, "ry": 10, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-yxzw-markers",
+          "x": 1420,
+          "y": 558,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 176, "ry": 10, "alpha": 0.28 }
+        },
+        {
+          "asset": "prop-yxzw-pavilion",
+          "x": 3090,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 218, "ry": 11, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yxzw-carpenters",
+          "patrolId": "yxzw-carpenters",
+          "asset": "npc-yxzw-carpenters",
+          "x": 880,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "yxzw-nangong",
+          "patrolId": "yxzw-nangong",
+          "asset": "npc-yxzw-nangong",
+          "x": 1800,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.34 },
+          "glow": {
+            "x": 42,
+            "y": -42,
+            "r": 78,
+            "color": "rgba(255, 236, 174, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "yxzw-yixing",
+          "patrolId": "yxzw-yixing",
+          "asset": "npc-yxzw-yixing",
+          "x": 2700,
+          "y": 562,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -78,
+            "y": -182,
+            "r": 88,
+            "color": "rgba(255, 230, 152, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "yxzw-couriers",
+          "patrolId": "yxzw-couriers",
+          "asset": "npc-yxzw-couriers",
+          "x": 3520,
+          "y": 562,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.8,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-summer-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-yxzw-summer",
+          "x": -170,
+          "y": 638,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-yxzw-summer",
+          "x": 3420,
+          "y": 642,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-noon",
+    "tint": "rgba(255, 238, 198, 0.04)",
+    "tintNight": "rgba(38, 42, 54, 0.14)",
+    "vignette": 0.14
+  }
+}

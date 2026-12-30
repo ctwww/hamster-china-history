@@ -1,0 +1,283 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "平型关大捷",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 372,
+    "height": 156,
+    "color": "rgba(244, 220, 182, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.42,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.48,
+      "speed": 0.40
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-pxg-far-hengshan": "props/prop-pxg-far-hengshan.png",
+    "prop-pxg-midfar-qiaogou": "props/prop-pxg-midfar-qiaogou.png",
+    "prop-pxg-lingqiu-village": "props/prop-pxg-lingqiu-village.png",
+    "prop-pxg-command-cliff": "props/prop-pxg-command-cliff.png",
+    "prop-pxg-pass-temple": "props/prop-pxg-pass-temple.png",
+    "fg-pxg-autumn-sun": "props/fg-pxg-autumn-sun.png",
+    "fg-pxg-autumn-left": "props/fg-pxg-autumn-left.png",
+    "fg-pxg-autumn-right": "props/fg-pxg-autumn-right.png"
+  },
+  "npcs": {
+    "npc-pxg-villagers": "npcs/npc-pxg-villagers.png",
+    "npc-pxg-commanders": "npcs/npc-pxg-commanders.png",
+    "npc-pxg-soldiers": "npcs/npc-pxg-soldiers.png",
+    "npc-pxg-couriers": "npcs/npc-pxg-couriers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(200, 169, 126, 0)",
+      "midColor": "rgba(156, 122, 84, 0.22)",
+      "bottomColor": "rgba(108, 82, 54, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(238, 226, 202, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-pxg-far-hengshan",
+        "x": 520,
+        "y": 448,
+        "scale": 0.40,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-qiaogou-valley",
+      "zOrder": "behind-road",
+      "parallax": 0.36,
+      "depthAlpha": 0.74,
+      "depthTint": "rgba(238, 224, 198, 0.16)",
+      "items": [
+        {
+          "asset": "prop-pxg-midfar-qiaogou",
+          "x": 0,
+          "y": 550,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 46, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "pxg-lingqiu-village",
+          "asset": "prop-pxg-lingqiu-village",
+          "x": 420,
+          "y": 558,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 206, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "pxg-command-cliff",
+          "asset": "prop-pxg-command-cliff",
+          "x": 1495,
+          "y": 558,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 54,
+            "y": -72,
+            "r": 125,
+            "color": "rgba(255, 218, 146, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "pxg-pass-temple",
+          "asset": "prop-pxg-pass-temple",
+          "x": 2945,
+          "y": 562,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 220, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -80,
+            "y": -180,
+            "r": 140,
+            "color": "rgba(255, 214, 138, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "pxg-villagers",
+          "patrolId": "pxg-villagers",
+          "asset": "npc-pxg-villagers",
+          "x": 850,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 4.2,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "pxg-commanders",
+          "patrolId": "pxg-commanders",
+          "asset": "npc-pxg-commanders",
+          "x": 1840,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -18,
+            "y": -148,
+            "r": 100,
+            "color": "rgba(255, 224, 148, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "pxg-soldiers",
+          "patrolId": "pxg-soldiers",
+          "asset": "npc-pxg-soldiers",
+          "x": 2365,
+          "y": 564,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -36,
+            "y": -210,
+            "r": 124,
+            "color": "rgba(255, 198, 126, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "pxg-couriers",
+          "patrolId": "pxg-couriers",
+          "asset": "npc-pxg-couriers",
+          "x": 3430,
+          "y": 564,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 5.2,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumn-frame",
+      "zOrder": "foreground",
+      "parallax": 1.06,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-pxg-autumn-left",
+          "x": 55,
+          "y": 635,
+          "scale": 0.72,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-pxg-autumn-right",
+          "x": 3565,
+          "y": 635,
+          "scale": 0.72,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 168, 0.06)",
+    "tintNight": "rgba(38, 44, 58, 0.14)",
+    "vignette": 0.16
+  }
+}

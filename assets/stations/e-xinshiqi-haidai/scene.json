@@ -1,0 +1,248 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "01-xinshiqi",
+  "title": "海岱烧蛋壳陶",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 372,
+    "height": 152,
+    "color": "rgba(240, 222, 192, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "warm-dust",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hd-far-taishan": "props/prop-hd-far-taishan.png",
+    "prop-hd-midfar-chengziya": "props/prop-hd-midfar-chengziya.png",
+    "prop-hd-wheel-shed": "props/prop-hd-wheel-shed.png",
+    "prop-hd-kiln": "props/prop-hd-kiln.png",
+    "prop-hd-wall-li": "props/prop-hd-wall-li.png",
+    "fg-hd-left": "props/fg-hd-left.png",
+    "fg-hd-right": "props/fg-hd-right.png"
+  },
+  "npcs": {
+    "npc-hd-potter": "npcs/npc-hd-potter.png",
+    "npc-hd-kiln-master": "npcs/npc-hd-kiln-master.png",
+    "npc-hd-elder": "npcs/npc-hd-elder.png",
+    "npc-hd-farmwoman": "npcs/npc-hd-farmwoman.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(240, 222, 192, 0)",
+      "midColor": "rgba(201, 184, 152, 0.22)",
+      "bottomColor": "rgba(126, 109, 83, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(238, 226, 202, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-hd-far-taishan",
+        "x": 640,
+        "y": 518,
+        "scale": 0.82,
+        "anchorY": 1.0,
+        "alpha": 0.40,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-chengziya-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-hd-midfar-chengziya",
+          "x": 0,
+          "y": 560,
+          "scale": 0.62,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(86, 62, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hd-wheel-shed",
+          "x": 460,
+          "y": 558,
+          "scale": 0.325,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 210, "ry": 12, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-hd-kiln",
+          "x": 1560,
+          "y": 558,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 190, "ry": 11, "alpha": 0.32 },
+          "glow": {
+            "x": -12,
+            "y": -56,
+            "r": 58,
+            "color": "rgba(255, 138, 66, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "asset": "prop-hd-wall-li",
+          "x": 2680,
+          "y": 558,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 250, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hd-potter",
+          "patrolId": "hd-potter",
+          "asset": "npc-hd-potter",
+          "x": 910,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 146, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "hd-kiln-master",
+          "patrolId": "hd-kiln-master",
+          "asset": "npc-hd-kiln-master",
+          "x": 1980,
+          "y": 562,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "hd-elder",
+          "patrolId": "hd-elder",
+          "asset": "npc-hd-elder",
+          "x": 3060,
+          "y": 562,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.7,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "hd-farmwoman",
+          "patrolId": "hd-farmwoman",
+          "asset": "npc-hd-farmwoman",
+          "x": 3560,
+          "y": 564,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-clay-wheat",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-hd-left",
+          "x": 135,
+          "y": 602,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-hd-right",
+          "x": 3710,
+          "y": 695,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 178, 0.04)",
+    "tintNight": "rgba(44, 36, 28, 0.14)",
+    "vignette": 0.15
+  }
+}

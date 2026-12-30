@@ -1,0 +1,277 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "崖山海战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "waterStrip": {
+    "y": 500,
+    "height": 60,
+    "topColor": "rgba(62, 77, 94, 0.14)",
+    "midColor": "rgba(54, 68, 86, 0.34)",
+    "bottomColor": "rgba(34, 38, 48, 0.52)",
+    "shimmerColor": "rgba(218, 138, 86, 0.36)",
+    "rippleColor": "rgba(182, 198, 212, 0.24)",
+    "reflectionColor": "rgba(200, 107, 69, 0.24)",
+    "alpha": 0.72,
+    "density": 1.1,
+    "parallax": 0.92
+  },
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(116, 128, 144, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.36,
+      "density": 0.56,
+      "speed": 0.48
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.14,
+      "density": 0.38,
+      "speed": 0.62
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ys-far-sea": "props/prop-ys-far-sea.png",
+    "prop-ys-midfar-fleet": "props/prop-ys-midfar-fleet.png",
+    "prop-ys-chained-ships": "props/prop-ys-chained-ships.png",
+    "prop-ys-imperial-ship": "props/prop-ys-imperial-ship.png",
+    "prop-ys-coast-rock": "props/prop-ys-coast-rock.png"
+  },
+  "npcs": {
+    "npc-ys-zhangshijie": "npcs/npc-ys-zhangshijie.png",
+    "npc-ys-luxiufu": "npcs/npc-ys-luxiufu.png",
+    "npc-ys-wentianxiang": "npcs/npc-ys-wentianxiang.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 66,
+      "topColor": "rgba(92, 104, 120, 0)",
+      "midColor": "rgba(66, 74, 88, 0.24)",
+      "bottomColor": "rgba(38, 40, 48, 0.40)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.30,
+    "mistColor": "rgba(120, 132, 148, 0.28)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-ys-far-sea",
+        "x": 640,
+        "y": 506,
+        "scale": 0.66,
+        "anchorY": 1.0,
+        "alpha": 0.72,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yashan-fleet",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-ys-midfar-fleet",
+          "x": 0,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(32, 38, 48, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "ys-chained-ships",
+          "asset": "prop-ys-chained-ships",
+          "x": 480,
+          "y": 556,
+          "scale": 0.395,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 240, "ry": 13, "alpha": 0.38 },
+          "glow": [
+            {
+              "x": -185,
+              "y": -105,
+              "r": 68,
+              "color": "rgba(248, 178, 92, 0.30)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.4
+            },
+            {
+              "x": 82,
+              "y": -110,
+              "r": 68,
+              "color": "rgba(248, 178, 92, 0.30)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.1
+            }
+          ]
+        },
+        {
+          "id": "ys-imperial-ship",
+          "asset": "prop-ys-imperial-ship",
+          "x": 1850,
+          "y": 556,
+          "scale": 0.395,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 226, "ry": 13, "alpha": 0.38 },
+          "glow": [
+            {
+              "x": 0,
+              "y": -145,
+              "r": 120,
+              "color": "rgba(255, 198, 114, 0.26)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.0
+            },
+            {
+              "x": -90,
+              "y": -120,
+              "r": 78,
+              "color": "rgba(255, 184, 102, 0.22)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 2.3
+            },
+            {
+              "x": 90,
+              "y": -120,
+              "r": 78,
+              "color": "rgba(255, 184, 102, 0.22)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 2.5
+            }
+          ]
+        },
+        {
+          "id": "ys-coast-rock",
+          "asset": "prop-ys-coast-rock",
+          "x": 3060,
+          "y": 556,
+          "scale": 0.385,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 224, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -214,
+            "y": -246,
+            "r": 78,
+            "color": "rgba(255, 194, 108, 0.44)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ys-zhangshijie",
+          "patrolId": "ys-zhangshijie",
+          "asset": "npc-ys-zhangshijie",
+          "x": 960,
+          "y": 562,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "ys-luxiufu",
+          "patrolId": "ys-luxiufu",
+          "asset": "npc-ys-luxiufu",
+          "x": 2210,
+          "y": 562,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3.0,
+          "driftRange": 7,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ys-wentianxiang",
+          "patrolId": "ys-wentianxiang",
+          "asset": "npc-ys-wentianxiang",
+          "x": 3360,
+          "y": 562,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 66, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "ash-tragic",
+      "strength": 0.48,
+      "multiply": "rgba(154, 162, 178, 0.08)",
+      "softLight": "rgba(196, 128, 96, 0.12)",
+      "screen": "rgba(218, 174, 146, 0.035)",
+      "vignette": "rgba(18, 22, 30, 0.22)",
+      "halationColor": "rgba(216, 152, 118, 1)",
+      "halationAlpha": 0.035
+    },
+    "tint": "rgba(112, 128, 148, 0.04)",
+    "tintNight": "rgba(26, 32, 44, 0.16)",
+    "vignette": 0.22
+  }
+}

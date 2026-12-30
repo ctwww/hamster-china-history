@@ -1,0 +1,262 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "08-xihan",
+  "title": "董仲舒贤良对策",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(246, 224, 186, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.34
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.28,
+      "density": 0.34,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-dz-far-zhongnan": "props/prop-dz-far-zhongnan.png",
+    "prop-dz-midfar-weiyang": "props/prop-dz-midfar-weiyang.png",
+    "prop-dz-village-school": "props/prop-dz-village-school.png",
+    "prop-dz-weiyang-hall": "props/prop-dz-weiyang-hall.png",
+    "prop-dz-taixue-hall": "props/prop-dz-taixue-hall.png",
+    "fg-dz-scroll-light": "props/fg-dz-scroll-light.png"
+  },
+  "npcs": {
+    "npc-dz-pupils": "npcs/npc-dz-pupils.png",
+    "npc-dz-dongzhongshu": "npcs/npc-dz-dongzhongshu.png",
+    "npc-dz-emperor-wu": "npcs/npc-dz-emperor-wu.png",
+    "npc-dz-boshi-scholars": "npcs/npc-dz-boshi-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 222, 204, 0)",
+      "midColor": "rgba(176, 166, 152, 0.22)",
+      "bottomColor": "rgba(108, 100, 90, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(236, 226, 206, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-dz-far-zhongnan",
+        "x": 640,
+        "y": 546,
+        "scale": 0.72,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-weiyang-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.80,
+      "depthTint": "rgba(232, 224, 212, 0.18)",
+      "items": [
+        {
+          "asset": "prop-dz-midfar-weiyang",
+          "x": 0,
+          "y": 562,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(68, 54, 38, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-dz-village-school",
+          "x": 380,
+          "y": 558,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 150, "ry": 11, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-dz-weiyang-hall",
+          "x": 1860,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 228, "ry": 13, "alpha": 0.36 },
+          "glow": {
+            "x": 36,
+            "y": -110,
+            "r": 155,
+            "color": "rgba(255, 224, 152, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-dz-taixue-hall",
+          "x": 2990,
+          "y": 562,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "dz-pupils",
+          "patrolId": "dz-pupils",
+          "asset": "npc-dz-pupils",
+          "x": 820,
+          "y": 560,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "dz-dongzhongshu",
+          "patrolId": "dz-dongzhongshu",
+          "asset": "npc-dz-dongzhongshu",
+          "x": 1495,
+          "y": 560,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 42,
+            "y": -135,
+            "r": 105,
+            "color": "rgba(255, 224, 148, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "dz-emperor-wu",
+          "patrolId": "dz-emperor-wu",
+          "asset": "npc-dz-emperor-wu",
+          "x": 2305,
+          "y": 560,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -40,
+            "y": -138,
+            "r": 108,
+            "color": "rgba(255, 212, 128, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "dz-boshi-scholars",
+          "patrolId": "dz-boshi-scholars",
+          "asset": "npc-dz-boshi-scholars",
+          "x": 3395,
+          "y": 560,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-scroll-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-dz-scroll-light",
+          "x": 155,
+          "y": 716,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 168, 0.05)",
+    "tintNight": "rgba(38, 42, 56, 0.14)",
+    "vignette": 0.16
+  }
+}

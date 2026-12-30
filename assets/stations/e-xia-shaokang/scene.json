@@ -1,0 +1,252 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "02-xia",
+  "title": "少康复国",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 372,
+    "height": 164,
+    "color": "rgba(232, 186, 138, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.52,
+      "speed": 0.42
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.36,
+      "density": 0.42,
+      "speed": 0.68
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 96,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-sk-far-yudong": "props/prop-sk-far-yudong.png",
+    "prop-sk-midfar-lunyi": "props/prop-sk-midfar-lunyi.png",
+    "prop-sk-kitchen-steam": "props/prop-sk-kitchen-steam.png",
+    "prop-sk-camp-wall": "props/prop-sk-camp-wall.png",
+    "prop-sk-dawn-banner": "props/prop-sk-dawn-banner.png"
+  },
+  "npcs": {
+    "npc-sk-shaokang": "npcs/npc-sk-shaokang.png",
+    "npc-sk-mi-warriors": "npcs/npc-sk-mi-warriors.png",
+    "npc-sk-villagers": "npcs/npc-sk-villagers.png",
+    "npc-sk-dawn-envoys": "npcs/npc-sk-dawn-envoys.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 494,
+      "height": 66,
+      "topColor": "rgba(222, 192, 152, 0)",
+      "midColor": "rgba(142, 120, 96, 0.22)",
+      "bottomColor": "rgba(68, 56, 44, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(148, 156, 178, 0.22)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-sk-far-yudong",
+        "x": 640,
+        "y": 518,
+        "scale": 0.42,
+        "anchorY": 1.0,
+        "alpha": 0.72,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-lunyi-base",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.95,
+      "items": [
+        {
+          "asset": "prop-sk-midfar-lunyi",
+          "x": 0,
+          "y": 562,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(36, 30, 26, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-sk-kitchen-steam",
+          "x": 440,
+          "y": 556,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 235, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -166,
+            "y": -48,
+            "r": 118,
+            "color": "rgba(255, 154, 62, 0.38)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.0
+          }
+        },
+        {
+          "asset": "prop-sk-camp-wall",
+          "x": 1520,
+          "y": 556,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 265, "ry": 11, "alpha": 0.35 }
+        },
+        {
+          "asset": "prop-sk-dawn-banner",
+          "x": 3150,
+          "y": 556,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 215, "ry": 12, "alpha": 0.34 },
+          "glow": {
+            "x": 118,
+            "y": -196,
+            "r": 125,
+            "color": "rgba(255, 178, 86, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "sk-shaokang",
+          "patrolId": "sk-shaokang",
+          "asset": "npc-sk-shaokang",
+          "x": 920,
+          "y": 562,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 74, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -36,
+            "y": -116,
+            "r": 88,
+            "color": "rgba(255, 176, 94, 0.20)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "sk-mi-warriors",
+          "patrolId": "sk-mi-warriors",
+          "asset": "npc-sk-mi-warriors",
+          "x": 2070,
+          "y": 562,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "sk-villagers",
+          "patrolId": "sk-villagers",
+          "asset": "npc-sk-villagers",
+          "x": 2710,
+          "y": 562,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "sk-dawn-envoys",
+          "patrolId": "sk-dawn-envoys",
+          "asset": "npc-sk-dawn-envoys",
+          "x": 3565,
+          "y": 562,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 120, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 18,
+            "y": -158,
+            "r": 115,
+            "color": "rgba(255, 190, 96, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 184, 114, 0.06)",
+    "tintNight": "rgba(32, 42, 68, 0.16)",
+    "vignette": 0.20
+  }
+}

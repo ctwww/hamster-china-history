@@ -1,0 +1,261 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "陈桥兵变",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 366,
+    "height": 160,
+    "color": "rgba(245, 218, 166, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.44,
+      "speed": 0.28
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.34,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 160,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-cqb-far-yellowriver": "props/prop-cqb-far-yellowriver.png",
+    "prop-cqb-midfar-chenqiao": "props/prop-cqb-midfar-chenqiao.png",
+    "prop-cqb-tie-horse-tree": "props/prop-cqb-tie-horse-tree.png",
+    "prop-cqb-command-tent": "props/prop-cqb-command-tent.png",
+    "prop-cqb-bianjing-market": "props/prop-cqb-bianjing-market.png",
+    "fg-cqb-dawn-glow": "props/fg-cqb-dawn-glow.png"
+  },
+  "npcs": {
+    "npc-cqb-veterans": "npcs/npc-cqb-veterans.png",
+    "npc-cqb-taizu-zhaopu": "npcs/npc-cqb-taizu-zhaopu.png",
+    "npc-cqb-generals": "npcs/npc-cqb-generals.png",
+    "npc-cqb-bianjing-folk": "npcs/npc-cqb-bianjing-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(242, 218, 174, 0)",
+      "midColor": "rgba(182, 162, 132, 0.18)",
+      "bottomColor": "rgba(96, 84, 68, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(232, 224, 204, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-cqb-far-yellowriver",
+        "x": 640,
+        "y": 554,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-chenqiao-bianjing",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-cqb-midfar-chenqiao",
+          "x": 0,
+          "y": 558,
+          "scale": 0.72,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 54, 42, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-cqb-tie-horse-tree",
+          "x": 440,
+          "y": 558,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 195, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-cqb-command-tent",
+          "x": 1480,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 192, "ry": 11, "alpha": 0.35 },
+          "glow": {
+            "x": 0,
+            "y": -140,
+            "r": 120,
+            "color": "rgba(255, 224, 146, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-cqb-bianjing-market",
+          "x": 3000,
+          "y": 558,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 218, "ry": 12, "alpha": 0.34 },
+          "glow": {
+            "x": 115,
+            "y": -75,
+            "r": 86,
+            "color": "rgba(255, 214, 148, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "cqb-veterans",
+          "patrolId": "cqb-veterans",
+          "asset": "npc-cqb-veterans",
+          "x": 860,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.4,
+          "driftRange": 7,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "cqb-taizu-zhaopu",
+          "patrolId": "cqb-taizu-zhaopu",
+          "asset": "npc-cqb-taizu-zhaopu",
+          "x": 1820,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -132,
+            "r": 106,
+            "color": "rgba(255, 222, 132, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "cqb-generals",
+          "patrolId": "cqb-generals",
+          "asset": "npc-cqb-generals",
+          "x": 2420,
+          "y": 564,
+          "scale": 0.250,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "cqb-bianjing-folk",
+          "patrolId": "cqb-bianjing-folk",
+          "asset": "npc-cqb-bianjing-folk",
+          "x": 3420,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.4,
+          "driftRange": 7,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-dawn-glow",
+      "zOrder": "foreground",
+      "parallax": 1.12,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-cqb-dawn-glow",
+          "x": 240,
+          "y": 185,
+          "scale": 0.68,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 170, 0.06)",
+    "tintNight": "rgba(30, 38, 56, 0.14)",
+    "vignette": 0.14
+  }
+}

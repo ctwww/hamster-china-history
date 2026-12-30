@@ -1,0 +1,239 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "08-xihan",
+  "title": "漠北之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "desert-silk",
+  "horizonMist": {
+    "y": 356,
+    "height": 176,
+    "color": "rgba(236, 200, 146, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.34,
+      "density": 0.48,
+      "speed": 0.48
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-mb-far-gobi": "props/prop-mb-far-gobi.png",
+    "prop-mb-midfar-steppe": "props/prop-mb-midfar-steppe.png",
+    "prop-mb-supply-pot": "props/prop-mb-supply-pot.png",
+    "prop-mb-wugang-chariots": "props/prop-mb-wugang-chariots.png",
+    "prop-mb-langjuxu-altar": "props/prop-mb-langjuxu-altar.png",
+    "fg-mb-desert-wind": "props/fg-mb-desert-wind.png"
+  },
+  "npcs": {
+    "npc-mb-civilians": "npcs/npc-mb-civilians.png",
+    "npc-mb-weiqing": "npcs/npc-mb-weiqing.png",
+    "npc-mb-huoqubing": "npcs/npc-mb-huoqubing.png",
+    "npc-mb-herders": "npcs/npc-mb-herders.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 490,
+      "height": 70,
+      "topColor": "rgba(226, 192, 140, 0)",
+      "midColor": "rgba(182, 144, 96, 0.22)",
+      "bottomColor": "rgba(116, 86, 54, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(232, 206, 168, 0.26)",
+    "mistTop": 342,
+    "items": [
+      {
+        "asset": "prop-mb-far-gobi",
+        "x": 0,
+        "y": 526,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-steppe-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-mb-midfar-steppe",
+          "x": 0,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(92, 64, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-mb-supply-pot",
+          "x": 420,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 200, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-mb-wugang-chariots",
+          "x": 1560,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-mb-langjuxu-altar",
+          "x": 3115,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 192, "ry": 12, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "mb-civilians",
+          "patrolId": "mb-civilians",
+          "asset": "npc-mb-civilians",
+          "x": 920,
+          "y": 560,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "mb-weiqing",
+          "patrolId": "mb-weiqing",
+          "asset": "npc-mb-weiqing",
+          "x": 2040,
+          "y": 560,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "mb-huoqubing",
+          "patrolId": "mb-huoqubing",
+          "asset": "npc-mb-huoqubing",
+          "x": 2735,
+          "y": 560,
+          "scale": 0.335,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 9, "alpha": 0.36 },
+          "glow": {
+            "x": 16,
+            "y": -242,
+            "r": 122,
+            "color": "rgba(255, 208, 126, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "mb-herders",
+          "patrolId": "mb-herders",
+          "asset": "npc-mb-herders",
+          "x": 3555,
+          "y": 560,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-desert-wind-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-mb-desert-wind",
+          "x": 155,
+          "y": 734,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 204, 138, 0.05)",
+    "tintNight": "rgba(40, 44, 58, 0.14)",
+    "vignette": 0.16
+  }
+}

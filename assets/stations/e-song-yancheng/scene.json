@@ -1,0 +1,208 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "郾城大捷",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 330,
+    "height": 162,
+    "color": "rgba(236, 232, 222, 0.32)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.42,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.28,
+      "density": 0.46,
+      "speed": 0.52
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yc-far-plains": "props/prop-yc-far-plains.png",
+    "prop-yc-midfar-camp": "props/prop-yc-midfar-camp.png",
+    "prop-yc-camp-gate": "props/prop-yc-camp-gate.png",
+    "prop-yc-weapon-rack": "props/prop-yc-weapon-rack.png",
+    "prop-yc-wild-plains": "props/prop-yc-wild-plains.png"
+  },
+  "npcs": {
+    "npc-yc-villagers": "npcs/npc-yc-villagers.png",
+    "npc-yc-yuefei-yueyun": "npcs/npc-yc-yuefei-yueyun.png",
+    "npc-yc-scouts": "npcs/npc-yc-scouts.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 68,
+      "topColor": "rgba(218, 200, 168, 0)",
+      "midColor": "rgba(166, 142, 108, 0.22)",
+      "bottomColor": "rgba(96, 80, 58, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(222, 232, 240, 0.24)",
+    "mistTop": 310,
+    "items": [
+      {
+        "asset": "prop-yc-far-plains",
+        "x": 640,
+        "y": 506,
+        "scale": 0.41,
+        "anchorY": 1.0,
+        "alpha": 0.64,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yancheng-camp",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-yc-midfar-camp",
+          "x": 0,
+          "y": 562,
+          "scale": 0.355,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(52, 42, 30, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-yc-camp-gate",
+          "x": 440,
+          "y": 556,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "shadow": { "rx": 340, "ry": 14, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-yc-weapon-rack",
+          "x": 1680,
+          "y": 556,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 216, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-yc-wild-plains",
+          "x": 3500,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 220, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yc-villagers",
+          "patrolId": "yc-villagers",
+          "asset": "npc-yc-villagers",
+          "x": 1020,
+          "y": 564,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.9,
+          "driftSpeed": 4.5,
+          "driftRange": 12,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 162, "ry": 10, "alpha": 0.36 }
+        },
+        {
+          "id": "yc-yuefei-yueyun",
+          "patrolId": "yc-yuefei-yueyun",
+          "asset": "npc-yc-yuefei-yueyun",
+          "x": 2180,
+          "y": 566,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 1.8,
+          "driftSpeed": 4.0,
+          "driftRange": 12,
+          "pauseSec": 3.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 212, "ry": 11, "alpha": 0.38 }
+        },
+        {
+          "id": "yc-scouts",
+          "patrolId": "yc-scouts",
+          "asset": "npc-yc-scouts",
+          "x": 2920,
+          "y": 564,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.0,
+          "driftSpeed": 4.5,
+          "driftRange": 12,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 170, "ry": 10, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "warm-dawn",
+      "strength": 0.78,
+      "multiply": "rgba(210, 200, 184, 0.06)",
+      "softLight": "rgba(255, 224, 158, 0.14)",
+      "screen": "rgba(255, 236, 186, 0.04)",
+      "vignette": "rgba(32, 28, 22, 0.14)",
+      "halationColor": "rgba(255, 226, 152, 1)",
+      "halationAlpha": 0.055
+    },
+    "tint": "rgba(255, 224, 166, 0.04)",
+    "vignette": 0.14
+  }
+}

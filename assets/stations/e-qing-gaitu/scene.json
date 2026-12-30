@@ -1,0 +1,297 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "改土归流",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 332,
+    "height": 188,
+    "color": "rgba(247, 234, 204, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.38
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.38,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-gtgl-far-karst": "props/prop-gtgl-far-karst.png",
+    "prop-gtgl-midfar-valley": "props/prop-gtgl-midfar-valley.png",
+    "prop-gtgl-caravan-road": "props/prop-gtgl-caravan-road.png",
+    "prop-gtgl-prefecture": "props/prop-gtgl-prefecture.png",
+    "prop-gtgl-bridge-drum": "props/prop-gtgl-bridge-drum.png",
+    "fg-gtgl-bamboo": "props/fg-gtgl-bamboo.png"
+  },
+  "npcs": {
+    "npc-gtgl-caravan": "npcs/npc-gtgl-caravan.png",
+    "npc-gtgl-ertai": "npcs/npc-gtgl-ertai.png",
+    "npc-gtgl-school": "npcs/npc-gtgl-school.png",
+    "npc-gtgl-drummers": "npcs/npc-gtgl-drummers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(242, 226, 188, 0)",
+      "midColor": "rgba(182, 162, 122, 0.20)",
+      "bottomColor": "rgba(108, 92, 68, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(244, 236, 214, 0.26)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-gtgl-far-karst",
+        "x": 640,
+        "y": 488,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-guizhou-valley",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-gtgl-midfar-valley",
+          "x": 0,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 52, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-gtgl-caravan-road",
+          "x": 450,
+          "y": 556,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 188,
+            "ry": 12,
+            "alpha": 0.34
+          }
+        },
+        {
+          "asset": "prop-gtgl-prefecture",
+          "x": 1560,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 196,
+            "ry": 12,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": -54,
+            "y": -44,
+            "r": 96,
+            "color": "rgba(255, 224, 146, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-gtgl-bridge-drum",
+          "x": 2940,
+          "y": 556,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 205,
+            "ry": 12,
+            "alpha": 0.35
+          },
+          "glow": {
+            "x": 96,
+            "y": -48,
+            "r": 88,
+            "color": "rgba(255, 226, 152, 0.20)",
+            "pulseAmp": 0.09,
+            "pulseFreq": 1.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "gtgl-caravan",
+          "patrolId": "gtgl-caravan",
+          "asset": "npc-gtgl-caravan",
+          "x": 895,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.5,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 106,
+            "ry": 9,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "gtgl-ertai",
+          "patrolId": "gtgl-ertai",
+          "asset": "npc-gtgl-ertai",
+          "x": 1855,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 110,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 28,
+            "y": -116,
+            "r": 92,
+            "color": "rgba(255, 224, 148, 0.25)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "gtgl-school",
+          "patrolId": "gtgl-school",
+          "asset": "npc-gtgl-school",
+          "x": 2435,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 104,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "gtgl-drummers",
+          "patrolId": "gtgl-drummers",
+          "asset": "npc-gtgl-drummers",
+          "x": 3355,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.0,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 106,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": -46,
+            "y": -96,
+            "r": 90,
+            "color": "rgba(255, 218, 138, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-bamboo-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-gtgl-bamboo",
+          "x": 68,
+          "y": 155,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 176, 0.05)",
+    "tintNight": "rgba(38, 52, 68, 0.14)",
+    "vignette": 0.15
+  }
+}

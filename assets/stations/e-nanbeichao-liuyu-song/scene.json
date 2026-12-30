@@ -1,0 +1,255 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "刘裕受禅建康",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(244, 224, 184, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.35,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-lysc-far-zhongshan": "props/prop-lysc-far-zhongshan.png",
+    "prop-lysc-midfar-jiankang": "props/prop-lysc-midfar-jiankang.png",
+    "prop-lysc-market": "props/prop-lysc-market.png",
+    "prop-lysc-ritual-altar": "props/prop-lysc-ritual-altar.png",
+    "prop-lysc-bixie-stone": "props/prop-lysc-bixie-stone.png",
+    "fg-lysc-smoke-pine": "props/fg-lysc-smoke-pine.png"
+  },
+  "npcs": {
+    "npc-lysc-citizens": "npcs/npc-lysc-citizens.png",
+    "npc-lysc-xiehui-fuliang": "npcs/npc-lysc-xiehui-fuliang.png",
+    "npc-lysc-liuyu-tandaoji": "npcs/npc-lysc-liuyu-tandaoji.png",
+    "npc-lysc-masons": "npcs/npc-lysc-masons.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 62,
+      "topColor": "rgba(232, 214, 178, 0)",
+      "midColor": "rgba(176, 162, 128, 0.18)",
+      "bottomColor": "rgba(96, 86, 70, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(196, 216, 224, 0.22)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-lysc-far-zhongshan",
+        "x": 640,
+        "y": 422,
+        "scale": 0.66,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-jiankang-altar",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-lysc-midfar-jiankang",
+          "x": 0,
+          "y": 566,
+          "scale": 0.80,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 52, 44, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-lysc-market",
+          "x": 460,
+          "y": 560,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-lysc-ritual-altar",
+          "x": 2030,
+          "y": 560,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 212, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -152,
+            "y": -86,
+            "r": 116,
+            "color": "rgba(255, 194, 110, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-lysc-bixie-stone",
+          "x": 3070,
+          "y": 560,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "lysc-citizens",
+          "patrolId": "lysc-citizens",
+          "asset": "npc-lysc-citizens",
+          "x": 885,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "lysc-xiehui-fuliang",
+          "patrolId": "lysc-xiehui-fuliang",
+          "asset": "npc-lysc-xiehui-fuliang",
+          "x": 1645,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 78,
+            "y": -146,
+            "r": 86,
+            "color": "rgba(255, 198, 112, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "id": "lysc-liuyu-tandaoji",
+          "patrolId": "lysc-liuyu-tandaoji",
+          "asset": "npc-lysc-liuyu-tandaoji",
+          "x": 2430,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -28,
+            "y": -150,
+            "r": 104,
+            "color": "rgba(255, 222, 146, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "lysc-masons",
+          "patrolId": "lysc-masons",
+          "asset": "npc-lysc-masons",
+          "x": 3465,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-smoke-pine-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-lysc-smoke-pine",
+          "x": 3480,
+          "y": 624,
+          "scale": 0.42,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 226, 178, 0.05)",
+    "tintNight": "rgba(34, 38, 48, 0.14)",
+    "vignette": 0.15
+  }
+}

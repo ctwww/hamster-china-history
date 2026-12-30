@@ -1,0 +1,306 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "04-xizhou",
+  "title": "烽火戏诸侯",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(182, 114, 86, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.36,
+      "density": 0.50,
+      "speed": 0.44
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.56,
+      "density": 0.66,
+      "speed": 0.90
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 180,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-fh-far-lishan": "props/prop-fh-far-lishan.png",
+    "prop-fh-midfar-mountain": "props/prop-fh-midfar-mountain.png",
+    "prop-fh-mountain-road": "props/prop-fh-mountain-road.png",
+    "prop-fh-pavilion-drum": "props/prop-fh-pavilion-drum.png",
+    "prop-fh-beacon-tower": "props/prop-fh-beacon-tower.png",
+    "fg-fh-sparks": "props/fg-fh-sparks.png"
+  },
+  "npcs": {
+    "npc-fh-lords-arriving": "npcs/npc-fh-lords-arriving.png",
+    "npc-fh-youwang-baosi": "npcs/npc-fh-youwang-baosi.png",
+    "npc-fh-guards": "npcs/npc-fh-guards.png",
+    "npc-fh-retreating": "npcs/npc-fh-retreating.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 62,
+      "topColor": "rgba(148, 102, 82, 0)",
+      "midColor": "rgba(92, 76, 72, 0.24)",
+      "bottomColor": "rgba(42, 38, 42, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(164, 118, 98, 0.24)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-fh-far-lishan",
+        "x": 520,
+        "y": 528,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-lishan-night",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-fh-midfar-mountain",
+          "x": 380,
+          "y": 562,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 30, 36, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "fh-mountain-road",
+          "asset": "prop-fh-mountain-road",
+          "x": 460,
+          "y": 558,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 165, "ry": 10, "alpha": 0.36 },
+          "glow": {
+            "x": 114,
+            "y": -62,
+            "r": 96,
+            "color": "rgba(255, 162, 68, 0.34)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.2
+          }
+        },
+        {
+          "id": "fh-pavilion-drum",
+          "asset": "prop-fh-pavilion-drum",
+          "x": 1660,
+          "y": 556,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 230, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": -126,
+            "y": -128,
+            "r": 122,
+            "color": "rgba(255, 184, 84, 0.28)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "fh-beacon-tower",
+          "asset": "prop-fh-beacon-tower",
+          "x": 3060,
+          "y": 556,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 225, "ry": 12, "alpha": 0.40 },
+          "glow": [
+            {
+              "x": -72,
+              "y": -232,
+              "r": 215,
+              "color": "rgba(255, 134, 48, 0.44)",
+              "pulseAmp": 0.20,
+              "pulseFreq": 3.6
+            },
+            {
+              "x": 158,
+              "y": -88,
+              "r": 72,
+              "color": "rgba(255, 198, 102, 0.32)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 2.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "fh-lords-arriving",
+          "patrolId": "fh-lords-arriving",
+          "asset": "npc-fh-lords-arriving",
+          "x": 910,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 164, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": 64,
+            "y": -206,
+            "r": 92,
+            "color": "rgba(255, 166, 72, 0.36)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.8
+          }
+        },
+        {
+          "id": "fh-youwang-baosi",
+          "patrolId": "fh-youwang-baosi",
+          "asset": "npc-fh-youwang-baosi",
+          "x": 2180,
+          "y": 560,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 176, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -128,
+            "r": 135,
+            "color": "rgba(255, 164, 78, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "id": "fh-guards",
+          "patrolId": "fh-guards",
+          "asset": "npc-fh-guards",
+          "x": 2650,
+          "y": 560,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -48,
+            "y": -140,
+            "r": 64,
+            "color": "rgba(248, 134, 58, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 3.2
+          }
+        },
+        {
+          "id": "fh-retreating",
+          "patrolId": "fh-retreating",
+          "asset": "npc-fh-retreating",
+          "x": 3520,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 168, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-sparks-frame",
+      "zOrder": "foreground",
+      "parallax": 1.16,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-fh-sparks",
+          "x": 240,
+          "y": 724,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-fh-sparks",
+          "x": 3600,
+          "y": 724,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "crimson-epic",
+    "tint": "rgba(244, 148, 86, 0.05)",
+    "tintNight": "rgba(20, 28, 46, 0.16)",
+    "vignette": 0.22
+  }
+}

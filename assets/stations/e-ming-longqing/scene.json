@@ -1,0 +1,261 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "隆庆开关",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 172,
+    "color": "rgba(236, 224, 198, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.44,
+      "speed": 0.38
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.28,
+      "density": 0.42,
+      "speed": 0.52
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-lq-far-strait": "props/prop-lq-far-strait.png",
+    "prop-lq-midfar-yuegang": "props/prop-lq-midfar-yuegang.png",
+    "prop-lq-jiangnan-silver": "props/prop-lq-jiangnan-silver.png",
+    "prop-lq-tax-office": "props/prop-lq-tax-office.png",
+    "prop-lq-fuchuan-ship": "props/prop-lq-fuchuan-ship.png",
+    "fg-lq-seaspray": "props/fg-lq-seaspray.png"
+  },
+  "npcs": {
+    "npc-lq-jiangnan-traders": "npcs/npc-lq-jiangnan-traders.png",
+    "npc-lq-tuzemin": "npcs/npc-lq-tuzemin.png",
+    "npc-lq-merchant-crew": "npcs/npc-lq-merchant-crew.png",
+    "npc-lq-sailors": "npcs/npc-lq-sailors.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(226, 214, 192, 0)",
+      "midColor": "rgba(164, 152, 134, 0.20)",
+      "bottomColor": "rgba(96, 86, 72, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(176, 206, 222, 0.22)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-lq-far-strait",
+        "x": 640,
+        "y": 472,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yuegang-strait",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-lq-midfar-yuegang",
+          "x": 0,
+          "y": 564,
+          "scale": 0.70,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 38, 28, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-lq-jiangnan-silver",
+          "x": 460,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-lq-tax-office",
+          "x": 1560,
+          "y": 556,
+          "scale": 0.47,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 190, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -96,
+            "y": -62,
+            "r": 96,
+            "color": "rgba(236, 244, 255, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-lq-fuchuan-ship",
+          "x": 3120,
+          "y": 556,
+          "scale": 0.66,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 270, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 78,
+            "y": -266,
+            "r": 116,
+            "color": "rgba(255, 232, 176, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "lq-jiangnan-traders",
+          "patrolId": "lq-jiangnan-traders",
+          "asset": "npc-lq-jiangnan-traders",
+          "x": 860,
+          "y": 562,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "lq-tuzemin",
+          "patrolId": "lq-tuzemin",
+          "asset": "npc-lq-tuzemin",
+          "x": 1815,
+          "y": 562,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 54,
+            "y": -116,
+            "r": 92,
+            "color": "rgba(255, 228, 166, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "lq-merchant-crew",
+          "patrolId": "lq-merchant-crew",
+          "asset": "npc-lq-merchant-crew",
+          "x": 2540,
+          "y": 562,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.2,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "lq-sailors",
+          "patrolId": "lq-sailors",
+          "asset": "npc-lq-sailors",
+          "x": 3270,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.4,
+          "driftRange": 7,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-seaspray-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-lq-seaspray",
+          "x": 360,
+          "y": 650,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 232, 188, 0.05)",
+    "tintNight": "rgba(32, 38, 52, 0.14)",
+    "vignette": 0.15
+  }
+}

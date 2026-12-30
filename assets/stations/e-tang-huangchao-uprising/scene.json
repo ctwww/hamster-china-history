@@ -1,0 +1,262 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "黄巢起义",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 352,
+    "height": 172,
+    "color": "rgba(202, 178, 140, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.46,
+      "speed": 0.46
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.42,
+      "density": 0.44,
+      "speed": 0.52
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hcq-far-tongguan-river": "props/prop-hcq-far-tongguan-river.png",
+    "prop-hcq-midfar-tongguan-pass": "props/prop-hcq-midfar-tongguan-pass.png",
+    "prop-hcq-salt-peasants": "props/prop-hcq-salt-peasants.png",
+    "prop-hcq-tongguan-gate": "props/prop-hcq-tongguan-gate.png",
+    "prop-hcq-noble-wagon": "props/prop-hcq-noble-wagon.png",
+    "fg-hcq-autumn-leaves": "props/fg-hcq-autumn-leaves.png"
+  },
+  "npcs": {
+    "npc-hcq-salt-farmers": "npcs/npc-hcq-salt-farmers.png",
+    "npc-hcq-huangchao": "npcs/npc-hcq-huangchao.png",
+    "npc-hcq-tang-nobles": "npcs/npc-hcq-tang-nobles.png",
+    "npc-hcq-likeyong-zhuwen": "npcs/npc-hcq-likeyong-zhuwen.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 494,
+      "height": 66,
+      "topColor": "rgba(186, 158, 122, 0)",
+      "midColor": "rgba(148, 120, 88, 0.22)",
+      "bottomColor": "rgba(88, 70, 52, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(196, 180, 154, 0.24)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-hcq-far-tongguan-river",
+        "x": 640,
+        "y": 490,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-tongguan-pass",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-hcq-midfar-tongguan-pass",
+          "x": 0,
+          "y": 556,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 58, 42, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hcq-salt-peasants",
+          "x": 450,
+          "y": 558,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 170, "ry": 11, "alpha": 0.35 }
+        },
+        {
+          "asset": "prop-hcq-tongguan-gate",
+          "x": 1510,
+          "y": 558,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 192, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 150,
+            "y": -215,
+            "r": 105,
+            "color": "rgba(240, 198, 92, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-hcq-noble-wagon",
+          "x": 3085,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hcq-salt-farmers",
+          "patrolId": "hcq-salt-farmers",
+          "asset": "npc-hcq-salt-farmers",
+          "x": 880,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.4,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "hcq-huangchao",
+          "patrolId": "hcq-huangchao",
+          "asset": "npc-hcq-huangchao",
+          "x": 1855,
+          "y": 564,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -148,
+            "r": 106,
+            "color": "rgba(242, 196, 98, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "hcq-tang-nobles",
+          "patrolId": "hcq-tang-nobles",
+          "asset": "npc-hcq-tang-nobles",
+          "x": 2688,
+          "y": 564,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.1,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "hcq-likeyong-zhuwen",
+          "patrolId": "hcq-likeyong-zhuwen",
+          "asset": "npc-hcq-likeyong-zhuwen",
+          "x": 3520,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.5,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumn-leaves-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-hcq-autumn-leaves",
+          "x": 145,
+          "y": 650,
+          "scale": 0.38,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-hcq-autumn-leaves",
+          "x": 3695,
+          "y": 652,
+          "scale": 0.32,
+          "flipX": true,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-golden",
+    "tint": "rgba(216, 174, 108, 0.06)",
+    "tintNight": "rgba(38, 42, 52, 0.16)",
+    "vignette": 0.18
+  }
+}

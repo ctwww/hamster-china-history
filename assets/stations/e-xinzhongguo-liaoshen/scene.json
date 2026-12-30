@@ -1,0 +1,257 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "辽沈战役",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 388,
+    "height": 140,
+    "color": "rgba(218, 198, 170, 0.16)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.18,
+      "density": 0.40,
+      "speed": 0.42
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.36,
+      "density": 0.40,
+      "speed": 0.52
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 140,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ls-far-liaoxi": "props/prop-ls-far-liaoxi.png",
+    "prop-ls-midfar-jinzhou": "props/prop-ls-midfar-jinzhou.png",
+    "prop-ls-grain-carts": "props/prop-ls-grain-carts.png",
+    "prop-ls-command-table": "props/prop-ls-command-table.png",
+    "prop-ls-jinzhou-street": "props/prop-ls-jinzhou-street.png",
+    "fg-ls-sorghum-leaves": "props/fg-ls-sorghum-leaves.png"
+  },
+  "npcs": {
+    "npc-ls-farmers": "npcs/npc-ls-farmers.png",
+    "npc-ls-lin-luo": "npcs/npc-ls-lin-luo.png",
+    "npc-ls-vanguard": "npcs/npc-ls-vanguard.png",
+    "npc-ls-blacksmith": "npcs/npc-ls-blacksmith.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(186, 174, 156, 0)",
+      "midColor": "rgba(138, 126, 112, 0.22)",
+      "bottomColor": "rgba(92, 84, 76, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": false,
+    "mistAlpha": 0.12,
+    "mistColor": "rgba(180, 196, 208, 0.14)",
+    "mistTop": 370,
+    "items": [
+      {
+        "asset": "prop-ls-far-liaoxi",
+        "x": 320,
+        "y": 546,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.24,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-jinzhou-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "depthTint": "rgba(218, 202, 182, 0.06)",
+      "items": [
+        {
+          "asset": "prop-ls-midfar-jinzhou",
+          "x": 3420,
+          "y": 558,
+          "scale": 1.06,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(56, 52, 48, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "liaoshen-grain-carts",
+          "asset": "prop-ls-grain-carts",
+          "x": 450,
+          "y": 556,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 230, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "id": "liaoshen-command-table",
+          "asset": "prop-ls-command-table",
+          "x": 1480,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 106,
+            "y": -116,
+            "r": 112,
+            "color": "rgba(255, 206, 126, 0.30)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "liaoshen-jinzhou-street",
+          "asset": "prop-ls-jinzhou-street",
+          "x": 2940,
+          "y": 556,
+          "scale": 0.47,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 236, "ry": 12, "alpha": 0.35 },
+          "glow": {
+            "x": 158,
+            "y": -68,
+            "r": 106,
+            "color": "rgba(255, 178, 96, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ls-farmers",
+          "patrolId": "ls-farmers",
+          "asset": "npc-ls-farmers",
+          "x": 890,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ls-lin-luo",
+          "patrolId": "ls-lin-luo",
+          "asset": "npc-ls-lin-luo",
+          "x": 1780,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ls-vanguard",
+          "patrolId": "ls-vanguard",
+          "asset": "npc-ls-vanguard",
+          "x": 2460,
+          "y": 564,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ls-blacksmith",
+          "patrolId": "ls-blacksmith",
+          "asset": "npc-ls-blacksmith",
+          "x": 3360,
+          "y": 564,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.8,
+          "driftRange": 7,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-sorghum-leaves",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-ls-sorghum-leaves",
+          "x": 70,
+          "y": 674,
+          "scale": 0.28,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 210, 158, 0.05)",
+    "tintNight": "rgba(32, 42, 58, 0.16)",
+    "vignette": 0.17
+  }
+}

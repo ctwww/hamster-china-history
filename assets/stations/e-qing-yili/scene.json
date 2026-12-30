@@ -1,0 +1,272 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "乾隆设伊犁将军",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 176,
+    "color": "rgba(232, 224, 204, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.34
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.36,
+      "speed": 0.26
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yil-far-tianshan": "props/prop-yil-far-tianshan.png",
+    "prop-yil-midfar-huiyuan": "props/prop-yil-midfar-huiyuan.png",
+    "prop-yil-karez-oasis": "props/prop-yil-karez-oasis.png",
+    "prop-yil-huiyuan-hall": "props/prop-yil-huiyuan-hall.png",
+    "prop-yil-silk-caravan": "props/prop-yil-silk-caravan.png",
+    "fg-yil-poplar": "props/fg-yil-poplar.png"
+  },
+  "npcs": {
+    "npc-yil-tuntian-uighur": "npcs/npc-yil-tuntian-uighur.png",
+    "npc-yil-mingrui": "npcs/npc-yil-mingrui.png",
+    "npc-yil-baig-envoys": "npcs/npc-yil-baig-envoys.png",
+    "npc-yil-caravan": "npcs/npc-yil-caravan.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(224, 212, 186, 0)",
+      "midColor": "rgba(166, 148, 118, 0.22)",
+      "bottomColor": "rgba(96, 82, 64, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(202, 218, 228, 0.24)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-yil-far-tianshan",
+        "x": 640,
+        "y": 518,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.62,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-huiyuan-valley",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-yil-midfar-huiyuan",
+          "x": 0,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(56, 46, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-yil-karez-oasis",
+          "x": 460,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 215, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-yil-huiyuan-hall",
+          "x": 1610,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 210, "ry": 12, "alpha": 0.36 },
+          "glow": [
+            {
+              "x": 18,
+              "y": -72,
+              "r": 130,
+              "color": "rgba(255, 226, 152, 0.22)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 2.0
+            }
+          ]
+        },
+        {
+          "asset": "prop-yil-silk-caravan",
+          "x": 3020,
+          "y": 558,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 200, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yil-tuntian-uighur",
+          "patrolId": "yil-tuntian-uighur",
+          "asset": "npc-yil-tuntian-uighur",
+          "x": 900,
+          "y": 564,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.6,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "yil-mingrui",
+          "patrolId": "yil-mingrui",
+          "asset": "npc-yil-mingrui",
+          "x": 1920,
+          "y": 564,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": -14,
+            "y": -162,
+            "r": 96,
+            "color": "rgba(255, 232, 164, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "yil-baig-envoys",
+          "patrolId": "yil-baig-envoys",
+          "asset": "npc-yil-baig-envoys",
+          "x": 2405,
+          "y": 564,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": -88,
+            "y": -108,
+            "r": 78,
+            "color": "rgba(235, 162, 118, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "yil-caravan",
+          "patrolId": "yil-caravan",
+          "asset": "npc-yil-caravan",
+          "x": 3480,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.2,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-poplar-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-yil-poplar",
+          "x": 115,
+          "y": 638,
+          "scale": 0.33,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-yil-poplar",
+          "x": 3810,
+          "y": 640,
+          "scale": 0.30,
+          "flipX": true,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 174, 0.05)",
+    "tintNight": "rgba(32, 38, 52, 0.14)",
+    "vignette": 0.16
+  }
+}

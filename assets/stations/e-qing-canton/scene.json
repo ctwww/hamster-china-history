@@ -1,0 +1,272 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "广州一口通商",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 158,
+    "color": "rgba(244, 228, 198, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.40,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ykc-far-pearlriver": "props/prop-ykc-far-pearlriver.png",
+    "prop-ykc-midfar-canton": "props/prop-ykc-midfar-canton.png",
+    "prop-ykc-dock-tea": "props/prop-ykc-dock-tea.png",
+    "prop-ykc-canton-porcelain": "props/prop-ykc-canton-porcelain.png",
+    "prop-ykc-factory-arch": "props/prop-ykc-factory-arch.png",
+    "fg-ykc-banyan": "props/fg-ykc-banyan.png"
+  },
+  "npcs": {
+    "npc-ykc-coolies": "npcs/npc-ykc-coolies.png",
+    "npc-ykc-artisans": "npcs/npc-ykc-artisans.png",
+    "npc-ykc-hong-merchant": "npcs/npc-ykc-hong-merchant.png",
+    "npc-ykc-western-supercargo": "npcs/npc-ykc-western-supercargo.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 62,
+      "topColor": "rgba(244, 228, 198, 0)",
+      "midColor": "rgba(170, 168, 156, 0.20)",
+      "bottomColor": "rgba(96, 98, 92, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(186, 212, 218, 0.22)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-ykc-far-pearlriver",
+        "x": 640,
+        "y": 516,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-canton-port",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-ykc-midfar-canton",
+          "x": 0,
+          "y": 566,
+          "scale": 0.58,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 88,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(68, 58, 42, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ykc-dock-tea",
+          "x": 460,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-ykc-canton-porcelain",
+          "x": 1420,
+          "y": 556,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 186, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": -16,
+            "y": -56,
+            "r": 96,
+            "color": "rgba(255, 214, 134, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "asset": "prop-ykc-factory-arch",
+          "x": 2940,
+          "y": 556,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": -28,
+            "y": -46,
+            "r": 92,
+            "color": "rgba(255, 220, 148, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ykc-coolies",
+          "patrolId": "ykc-coolies",
+          "asset": "npc-ykc-coolies",
+          "x": 920,
+          "y": 562,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.6,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "ykc-artisans",
+          "patrolId": "ykc-artisans",
+          "asset": "npc-ykc-artisans",
+          "x": 1760,
+          "y": 562,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -18,
+            "y": -124,
+            "r": 84,
+            "color": "rgba(255, 214, 132, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "ykc-hong-merchant",
+          "patrolId": "ykc-hong-merchant",
+          "asset": "npc-ykc-hong-merchant",
+          "x": 2620,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -18,
+            "y": -128,
+            "r": 86,
+            "color": "rgba(255, 222, 146, 0.24)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "ykc-western-supercargo",
+          "patrolId": "ykc-western-supercargo",
+          "asset": "npc-ykc-western-supercargo",
+          "x": 3460,
+          "y": 562,
+          "scale": 0.257,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-banyan-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-ykc-banyan",
+          "x": 65,
+          "y": 716,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-ykc-banyan",
+          "x": 3775,
+          "y": 716,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 178, 0.05)",
+    "tintNight": "rgba(30, 38, 48, 0.14)",
+    "vignette": 0.16
+  }
+}

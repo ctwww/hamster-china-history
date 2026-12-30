@@ -1,0 +1,288 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "石壕村夜宿",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 370,
+    "height": 160,
+    "color": "rgba(70, 92, 114, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.36,
+      "density": 0.52,
+      "speed": 0.38
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-shys-far-gully": "props/prop-shys-far-gully.png",
+    "prop-shys-midfar-village": "props/prop-shys-midfar-village.png",
+    "prop-shys-road-wall": "props/prop-shys-road-wall.png",
+    "prop-shys-hut-lamp": "props/prop-shys-hut-lamp.png",
+    "prop-shys-cave-wood": "props/prop-shys-cave-wood.png",
+    "fg-shys-mist": "props/fg-shys-mist.png"
+  },
+  "npcs": {
+    "npc-shys-courier": "npcs/npc-shys-courier.png",
+    "npc-shys-old-couple": "npcs/npc-shys-old-couple.png",
+    "npc-shys-dufu": "npcs/npc-shys-dufu.png",
+    "npc-shys-neighbors": "npcs/npc-shys-neighbors.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(40, 54, 72, 0)",
+      "midColor": "rgba(62, 54, 48, 0.22)",
+      "bottomColor": "rgba(38, 32, 28, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(78, 102, 126, 0.24)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-shys-far-gully",
+        "x": 640,
+        "y": 452,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-shihao-village",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-shys-midfar-village",
+          "x": 0,
+          "y": 548,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(30, 42, 60, 0.08)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-shys-road-wall",
+          "x": 460,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 116,
+            "y": -146,
+            "r": 96,
+            "color": "rgba(244, 190, 96, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-shys-hut-lamp",
+          "x": 1960,
+          "y": 556,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 248, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": -54,
+            "y": -78,
+            "r": 168,
+            "color": "rgba(245, 186, 86, 0.30)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-shys-cave-wood",
+          "x": 3040,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 88,
+            "y": -102,
+            "r": 92,
+            "color": "rgba(244, 190, 96, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "shys-courier",
+          "patrolId": "shys-courier",
+          "asset": "npc-shys-courier",
+          "x": 850,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "shys-old-couple",
+          "patrolId": "shys-old-couple",
+          "asset": "npc-shys-old-couple",
+          "x": 1805,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.5,
+          "driftSpeed": 2.0,
+          "driftRange": 4,
+          "pauseSec": 4.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 56,
+            "y": -90,
+            "r": 118,
+            "color": "rgba(245, 190, 96, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "shys-dufu",
+          "patrolId": "shys-dufu",
+          "asset": "npc-shys-dufu",
+          "x": 2305,
+          "y": 562,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 0.7,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.2,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 58, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -48,
+            "y": -128,
+            "r": 96,
+            "color": "rgba(246, 200, 114, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "shys-neighbors",
+          "patrolId": "shys-neighbors",
+          "asset": "npc-shys-neighbors",
+          "x": 3420,
+          "y": 562,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-mist-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-shys-mist",
+          "x": 380,
+          "y": 632,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-shys-mist",
+          "x": 3560,
+          "y": 636,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "golden-tang",
+      "strength": 0.85,
+      "multiply": "rgba(130, 148, 178, 0.14)",
+      "softLight": "rgba(246, 190, 102, 0.14)",
+      "screen": "rgba(244, 194, 110, 0.04)",
+      "vignette": "rgba(16, 22, 36, 0.22)",
+      "halationColor": "rgba(246, 192, 104, 1)",
+      "halationAlpha": 0.06
+    },
+    "tint": "rgba(240, 188, 98, 0.04)",
+    "tintNight": "rgba(22, 32, 48, 0.18)",
+    "vignette": 0.20
+  }
+}

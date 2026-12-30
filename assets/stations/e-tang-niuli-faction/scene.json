@@ -1,0 +1,263 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "牛李党争",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(230, 168, 122, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.34,
+      "density": 0.48,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-nld-far-dayanta": "props/prop-nld-far-dayanta.png",
+    "prop-nld-midfar-qujiang": "props/prop-nld-midfar-qujiang.png",
+    "prop-nld-exam-pavilion": "props/prop-nld-exam-pavilion.png",
+    "prop-nld-qujiang-corridors": "props/prop-nld-qujiang-corridors.png",
+    "prop-nld-leyou-slope": "props/prop-nld-leyou-slope.png",
+    "fg-nld-sunset-willow": "props/fg-nld-sunset-willow.png"
+  },
+  "npcs": {
+    "npc-nld-scholars": "npcs/npc-nld-scholars.png",
+    "npc-nld-niu-faction": "npcs/npc-nld-niu-faction.png",
+    "npc-nld-li-faction": "npcs/npc-nld-li-faction.png",
+    "npc-nld-lishangyin-dumu": "npcs/npc-nld-lishangyin-dumu.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 166, 128, 0)",
+      "midColor": "rgba(128, 104, 118, 0.22)",
+      "bottomColor": "rgba(64, 58, 76, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(218, 174, 148, 0.24)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-nld-far-dayanta",
+        "x": 640,
+        "y": 435,
+        "scale": 0.58,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-qujiang-shore",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-nld-midfar-qujiang",
+          "x": 0,
+          "y": 720,
+          "scale": 1.08,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(56, 44, 58, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-nld-exam-pavilion",
+          "x": 420,
+          "y": 556,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 172, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-nld-qujiang-corridors",
+          "x": 2100,
+          "y": 556,
+          "scale": 0.78,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 280, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-nld-leyou-slope",
+          "x": 3120,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 42,
+            "y": -76,
+            "r": 92,
+            "color": "rgba(255, 198, 120, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "nld-scholars",
+          "patrolId": "nld-scholars",
+          "asset": "npc-nld-scholars",
+          "x": 840,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "nld-niu-faction",
+          "patrolId": "nld-niu-faction",
+          "asset": "npc-nld-niu-faction",
+          "x": 1580,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 10,
+            "y": -126,
+            "r": 88,
+            "color": "rgba(255, 206, 138, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "nld-li-faction",
+          "patrolId": "nld-li-faction",
+          "asset": "npc-nld-li-faction",
+          "x": 2640,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.8,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -10,
+            "y": -126,
+            "r": 92,
+            "color": "rgba(255, 186, 118, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "nld-lishangyin-dumu",
+          "patrolId": "nld-lishangyin-dumu",
+          "asset": "npc-nld-lishangyin-dumu",
+          "x": 3440,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 72, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -14,
+            "y": -124,
+            "r": 96,
+            "color": "rgba(246, 174, 108, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-sunset-willow",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-nld-sunset-willow",
+          "x": 240,
+          "y": 290,
+          "scale": 0.48,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(230, 155, 92, 0.06)",
+    "tintNight": "rgba(40, 36, 54, 0.16)",
+    "vignette": 0.20
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "16-yuan",
+  "title": "红巾军起义",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 330,
+    "height": 172,
+    "color": "rgba(216, 168, 122, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.34,
+      "density": 0.50,
+      "speed": 0.48
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hjj-far-huaiplain": "props/prop-hjj-far-huaiplain.png",
+    "prop-hjj-midfar-plain": "props/prop-hjj-midfar-plain.png",
+    "prop-hjj-rice-market": "props/prop-hjj-rice-market.png",
+    "prop-hjj-altar-flag": "props/prop-hjj-altar-flag.png",
+    "prop-hjj-beacon-camp": "props/prop-hjj-beacon-camp.png",
+    "fg-hjj-dust": "props/fg-hjj-dust.png"
+  },
+  "npcs": {
+    "npc-hjj-villagers": "npcs/npc-hjj-villagers.png",
+    "npc-hjj-liufutong": "npcs/npc-hjj-liufutong.png",
+    "npc-hjj-zhuyuanzhang": "npcs/npc-hjj-zhuyuanzhang.png",
+    "npc-hjj-yuangarrison": "npcs/npc-hjj-yuangarrison.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 68,
+      "topColor": "rgba(214, 174, 126, 0)",
+      "midColor": "rgba(182, 132, 84, 0.22)",
+      "bottomColor": "rgba(116, 82, 52, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(214, 166, 122, 0.22)",
+    "mistTop": 310,
+    "items": [
+      {
+        "asset": "prop-hjj-far-huaiplain",
+        "x": 640,
+        "y": 420,
+        "scale": 0.58,
+        "anchorY": 1.0,
+        "alpha": 0.48,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-huai-plain",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-hjj-midfar-plain",
+          "x": 20,
+          "y": 624,
+          "scale": 0.78,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(68, 46, 32, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hjj-rice-market",
+          "x": 450,
+          "y": 560,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 165, "ry": 10, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-hjj-altar-flag",
+          "x": 1440,
+          "y": 560,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -75,
+            "y": -210,
+            "r": 135,
+            "color": "rgba(220, 88, 64, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-hjj-beacon-camp",
+          "x": 3040,
+          "y": 560,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hjj-villagers",
+          "patrolId": "hjj-villagers",
+          "asset": "npc-hjj-villagers",
+          "x": 860,
+          "y": 566,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "hjj-liufutong",
+          "patrolId": "hjj-liufutong",
+          "asset": "npc-hjj-liufutong",
+          "x": 1815,
+          "y": 566,
+          "scale": 0.335,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.0,
+          "driftRange": 6,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 130, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": -72,
+            "y": -230,
+            "r": 110,
+            "color": "rgba(232, 92, 66, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        },
+        {
+          "id": "hjj-zhuyuanzhang",
+          "patrolId": "hjj-zhuyuanzhang",
+          "asset": "npc-hjj-zhuyuanzhang",
+          "x": 2560,
+          "y": 566,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "hjj-yuangarrison",
+          "patrolId": "hjj-yuangarrison",
+          "asset": "npc-hjj-yuangarrison",
+          "x": 3470,
+          "y": 566,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.2,
+          "driftRange": 6,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-dust-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.80,
+      "items": [
+        {
+          "asset": "fg-hjj-dust",
+          "x": 180,
+          "y": 690,
+          "scale": 0.42,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(232, 152, 92, 0.06)",
+    "tintNight": "rgba(42, 34, 42, 0.14)",
+    "vignette": 0.18
+  }
+}

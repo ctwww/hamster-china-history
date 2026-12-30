@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "04-xizhou",
+  "title": "穆王西巡",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "desert-silk",
+  "horizonMist": {
+    "y": 356,
+    "height": 172,
+    "color": "rgba(242, 194, 128, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.42,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-mw-far-kunlun": "props/prop-mw-far-kunlun.png",
+    "prop-mw-midfar-silkroad": "props/prop-mw-midfar-silkroad.png",
+    "prop-mw-eight-horses": "props/prop-mw-eight-horses.png",
+    "prop-mw-escort-cart": "props/prop-mw-escort-cart.png",
+    "prop-mw-yaochi-altar": "props/prop-mw-yaochi-altar.png",
+    "prop-mw-fg-poplar": "props/prop-mw-fg-poplar.png"
+  },
+  "npcs": {
+    "npc-mw-muwang-zaofu": "npcs/npc-mw-muwang-zaofu.png",
+    "npc-mw-escort-scribe": "npcs/npc-mw-escort-scribe.png",
+    "npc-mw-xiwangmu": "npcs/npc-mw-xiwangmu.png",
+    "npc-mw-caravan": "npcs/npc-mw-caravan.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 206, 162, 0)",
+      "midColor": "rgba(196, 166, 122, 0.24)",
+      "bottomColor": "rgba(138, 108, 70, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(244, 212, 166, 0.26)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-mw-far-kunlun",
+        "x": 420,
+        "y": 524,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.56,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-silkroad-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-mw-midfar-silkroad",
+          "x": 0,
+          "y": 562,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 116,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(68, 48, 26, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-mw-eight-horses",
+          "x": 520,
+          "y": 556,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 210, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-mw-escort-cart",
+          "x": 1540,
+          "y": 556,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 156, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-mw-yaochi-altar",
+          "x": 3140,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "mw-muwang-zaofu",
+          "patrolId": "mw-muwang-zaofu",
+          "asset": "npc-mw-muwang-zaofu",
+          "x": 980,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "mw-escort-scribe",
+          "patrolId": "mw-escort-scribe",
+          "asset": "npc-mw-escort-scribe",
+          "x": 1940,
+          "y": 560,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "mw-xiwangmu",
+          "patrolId": "mw-xiwangmu",
+          "asset": "npc-mw-xiwangmu",
+          "x": 2740,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "mw-caravan",
+          "patrolId": "mw-caravan",
+          "asset": "npc-mw-caravan",
+          "x": 3580,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 144, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-poplar-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-mw-fg-poplar",
+          "x": 3720,
+          "y": 736,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-sunset",
+    "tint": "rgba(255, 206, 138, 0.06)",
+    "tintNight": "rgba(38, 44, 62, 0.14)",
+    "vignette": 0.18
+  }
+}

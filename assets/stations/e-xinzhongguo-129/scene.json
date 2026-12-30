@@ -1,0 +1,265 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "一二九运动",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(226, 232, 238, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.34
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yje-far-xishan": "props/prop-yje-far-xishan.png",
+    "prop-yje-midfar-beiping": "props/prop-yje-midfar-beiping.png",
+    "prop-yje-campus-press": "props/prop-yje-campus-press.png",
+    "prop-yje-xidan-arch": "props/prop-yje-xidan-arch.png",
+    "prop-yje-xinhua-telegraph": "props/prop-yje-xinhua-telegraph.png",
+    "fg-yje-snow-leaflets": "props/fg-yje-snow-leaflets.png"
+  },
+  "npcs": {
+    "npc-yje-cyclists": "npcs/npc-yje-cyclists.png",
+    "npc-yje-students": "npcs/npc-yje-students.png",
+    "npc-yje-citizens": "npcs/npc-yje-citizens.png",
+    "npc-yje-newsboys": "npcs/npc-yje-newsboys.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 224, 230, 0)",
+      "midColor": "rgba(136, 146, 158, 0.22)",
+      "bottomColor": "rgba(88, 96, 108, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(220, 228, 236, 0.26)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-yje-far-xishan",
+        "x": 640,
+        "y": 544,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-beiping-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "depthTint": "rgba(218, 226, 234, 0.10)",
+      "items": [
+        {
+          "asset": "prop-yje-midfar-beiping",
+          "x": 0,
+          "y": 558,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 70, 80, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "yje-campus-press",
+          "asset": "prop-yje-campus-press",
+          "x": 440,
+          "y": 558,
+          "scale": 0.375,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 162, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "id": "yje-xidan-arch",
+          "asset": "prop-yje-xidan-arch",
+          "x": 1610,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": 0,
+            "y": -125,
+            "r": 145,
+            "color": "rgba(248, 214, 152, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "yje-xinhua-telegraph",
+          "asset": "prop-yje-xinhua-telegraph",
+          "x": 3090,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 198, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": -115,
+            "y": -80,
+            "r": 110,
+            "color": "rgba(255, 206, 134, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yje-cyclists",
+          "patrolId": "yje-cyclists",
+          "asset": "npc-yje-cyclists",
+          "x": 910,
+          "y": 564,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.5,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "yje-students",
+          "patrolId": "yje-students",
+          "asset": "npc-yje-students",
+          "x": 2060,
+          "y": 564,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.2,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 14,
+            "y": -148,
+            "r": 105,
+            "color": "rgba(250, 218, 156, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "yje-citizens",
+          "patrolId": "yje-citizens",
+          "asset": "npc-yje-citizens",
+          "x": 2580,
+          "y": 564,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "yje-newsboys",
+          "patrolId": "yje-newsboys",
+          "asset": "npc-yje-newsboys",
+          "x": 3480,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.0,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-snow-leaflets-frame",
+      "zOrder": "foreground",
+      "parallax": 1.0,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-yje-snow-leaflets",
+          "x": 80,
+          "y": 755,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 224, 184, 0.05)",
+    "tintNight": "rgba(32, 40, 56, 0.14)",
+    "vignette": 0.15
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "戚继光台州大捷",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 318,
+    "height": 196,
+    "color": "rgba(218, 228, 232, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.50,
+      "speed": 0.38
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.20,
+      "density": 0.30,
+      "speed": 0.48
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-qj-far-taizhou": "props/prop-qj-far-taizhou.png",
+    "prop-qj-midfar-town": "props/prop-qj-midfar-town.png",
+    "prop-qj-city-wall": "props/prop-qj-city-wall.png",
+    "prop-qj-huajie-street": "props/prop-qj-huajie-street.png",
+    "prop-qj-tea-eaves": "props/prop-qj-tea-eaves.png",
+    "fg-qj-bamboo": "props/fg-qj-bamboo.png"
+  },
+  "npcs": {
+    "npc-qj-scouts": "npcs/npc-qj-scouts.png",
+    "npc-qj-qijiguang": "npcs/npc-qj-qijiguang.png",
+    "npc-qj-mandarin-duck": "npcs/npc-qj-mandarin-duck.png",
+    "npc-qj-villagers": "npcs/npc-qj-villagers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(202, 212, 214, 0)",
+      "midColor": "rgba(148, 150, 142, 0.20)",
+      "bottomColor": "rgba(92, 88, 78, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(214, 226, 232, 0.26)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-qj-far-taizhou",
+        "x": 640,
+        "y": 518,
+        "scale": 0.72,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-taizhou-town",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-qj-midfar-town",
+          "x": 0,
+          "y": 558,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 46, 54, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-qj-city-wall",
+          "x": 450,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": {
+            "rx": 246,
+            "ry": 13,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": -75,
+            "y": -245,
+            "r": 105,
+            "color": "rgba(255, 224, 158, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-qj-huajie-street",
+          "x": 1805,
+          "y": 556,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": {
+            "rx": 220,
+            "ry": 10,
+            "alpha": 0.30
+          }
+        },
+        {
+          "asset": "prop-qj-tea-eaves",
+          "x": 3190,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": {
+            "rx": 274,
+            "ry": 13,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": 170,
+            "y": -165,
+            "r": 92,
+            "color": "rgba(255, 222, 148, 0.28)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "qj-scouts",
+          "patrolId": "qj-scouts",
+          "asset": "npc-qj-scouts",
+          "x": 860,
+          "y": 560,
+          "scale": 0.228,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 108,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "qj-qijiguang",
+          "patrolId": "qj-qijiguang",
+          "asset": "npc-qj-qijiguang",
+          "x": 1420,
+          "y": 560,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 160,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 18,
+            "y": -125,
+            "r": 92,
+            "color": "rgba(255, 224, 154, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "qj-mandarin-duck",
+          "patrolId": "qj-mandarin-duck",
+          "asset": "npc-qj-mandarin-duck",
+          "x": 2290,
+          "y": 562,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.2,
+          "driftRange": 10,
+          "pauseSec": 2.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 194,
+            "ry": 10,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 0,
+            "y": -130,
+            "r": 126,
+            "color": "rgba(255, 226, 162, 0.20)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "qj-villagers",
+          "patrolId": "qj-villagers",
+          "asset": "npc-qj-villagers",
+          "x": 3200,
+          "y": 560,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 146,
+            "ry": 9,
+            "alpha": 0.36
+          }
+        }
+      ]
+    }
+  ],
+  "foreground": {
+    "parallax": 1.15,
+    "items": [
+      {
+        "asset": "fg-qj-bamboo",
+        "x": 3660,
+        "y": 728,
+        "scale": 0.78,
+        "anchorY": 1.0,
+        "alpha": 0.88
+      }
+    ]
+  },
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "celadon-mist",
+      "strength": 0.76,
+      "multiply": "rgba(188, 208, 214, 0.06)",
+      "softLight": "rgba(255, 222, 166, 0.14)",
+      "screen": "rgba(232, 240, 236, 0.04)",
+      "vignette": "rgba(22, 32, 42, 0.15)",
+      "halationColor": "rgba(255, 224, 164, 1)",
+      "halationAlpha": 0.05
+    },
+    "tint": "rgba(246, 224, 178, 0.04)",
+    "tintNight": "rgba(32, 44, 62, 0.14)",
+    "vignette": 0.16
+  }
+}

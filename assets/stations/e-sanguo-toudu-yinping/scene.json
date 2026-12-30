@@ -1,0 +1,245 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "10-sanguo",
+  "title": "偷渡阴平",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(202, 214, 224, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.34,
+      "density": 0.44,
+      "speed": 0.44
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.42,
+      "density": 0.52,
+      "speed": 0.38
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-tdy-far-minshan": "props/prop-tdy-far-minshan.png",
+    "prop-tdy-midfar-cliff": "props/prop-tdy-midfar-cliff.png",
+    "prop-tdy-yinping-trestle": "props/prop-tdy-yinping-trestle.png",
+    "prop-tdy-motian-cliff": "props/prop-tdy-motian-cliff.png",
+    "prop-tdy-jianmen-gate": "props/prop-tdy-jianmen-gate.png",
+    "fg-tdy-snowmist": "props/fg-tdy-snowmist.png"
+  },
+  "npcs": {
+    "npc-tdy-sappers": "npcs/npc-tdy-sappers.png",
+    "npc-tdy-dengai": "npcs/npc-tdy-dengai.png",
+    "npc-tdy-mamiao": "npcs/npc-tdy-mamiao.png",
+    "npc-tdy-jiangwei": "npcs/npc-tdy-jiangwei.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(210, 222, 232, 0)",
+      "midColor": "rgba(130, 146, 160, 0.20)",
+      "bottomColor": "rgba(64, 74, 86, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(196, 212, 224, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-tdy-far-minshan",
+        "x": 640,
+        "y": 538,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-motian-cliffs",
+      "zOrder": "behind-road",
+      "parallax": 0.34,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-tdy-midfar-cliff",
+          "x": 0,
+          "y": 556,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(42, 52, 64, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-tdy-yinping-trestle",
+          "x": 450,
+          "y": 558,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-tdy-motian-cliff",
+          "x": 1500,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-tdy-jianmen-gate",
+          "x": 3360,
+          "y": 558,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 245, "ry": 12, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "tdy-sappers",
+          "patrolId": "tdy-sappers",
+          "asset": "npc-tdy-sappers",
+          "x": 900,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "tdy-dengai",
+          "patrolId": "tdy-dengai",
+          "asset": "npc-tdy-dengai",
+          "x": 1815,
+          "y": 562,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -10,
+            "y": -140,
+            "r": 96,
+            "color": "rgba(226, 214, 184, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "tdy-mamiao",
+          "patrolId": "tdy-mamiao",
+          "asset": "npc-tdy-mamiao",
+          "x": 2490,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "tdy-jiangwei",
+          "patrolId": "tdy-jiangwei",
+          "asset": "npc-tdy-jiangwei",
+          "x": 3280,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-snowmist-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-tdy-snowmist",
+          "x": 155,
+          "y": 650,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(196, 212, 226, 0.05)",
+    "tintNight": "rgba(26, 36, 48, 0.16)",
+    "vignette": 0.20
+  }
+}

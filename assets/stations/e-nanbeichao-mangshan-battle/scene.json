@@ -1,0 +1,265 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "邙山之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 332,
+    "height": 176,
+    "color": "rgba(218, 186, 142, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.34,
+      "density": 0.52,
+      "speed": 0.68
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.48
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ms-far-mangshan": "props/prop-ms-far-mangshan.png",
+    "prop-ms-midfar-heluo": "props/prop-ms-midfar-heluo.png",
+    "prop-ms-farm-village": "props/prop-ms-farm-village.png",
+    "prop-ms-western-camp": "props/prop-ms-western-camp.png",
+    "prop-ms-eastern-kiln": "props/prop-ms-eastern-kiln.png",
+    "fg-ms-dust": "props/fg-ms-dust.png"
+  },
+  "npcs": {
+    "npc-ms-fubing": "npcs/npc-ms-fubing.png",
+    "npc-ms-yuwentai": "npcs/npc-ms-yuwentai.png",
+    "npc-ms-gaohuan": "npcs/npc-ms-gaohuan.png",
+    "npc-ms-artisans": "npcs/npc-ms-artisans.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(196, 166, 126, 0)",
+      "midColor": "rgba(164, 130, 92, 0.22)",
+      "bottomColor": "rgba(102, 76, 52, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(214, 188, 150, 0.24)",
+    "mistTop": 312,
+    "items": [
+      {
+        "asset": "prop-ms-far-mangshan",
+        "x": 640,
+        "y": 468,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-mangshan-heluo",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-ms-midfar-heluo",
+          "x": 0,
+          "y": 550,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 128,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 58, 42, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "ms-farm-village",
+          "asset": "prop-ms-farm-village",
+          "x": 430,
+          "y": 560,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "ms-western-camp",
+          "asset": "prop-ms-western-camp",
+          "x": 1410,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 148, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "ms-eastern-kiln",
+          "asset": "prop-ms-eastern-kiln",
+          "x": 3110,
+          "y": 560,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ms-fubing",
+          "patrolId": "ms-fubing",
+          "asset": "npc-ms-fubing",
+          "x": 860,
+          "y": 566,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ms-yuwentai",
+          "patrolId": "ms-yuwentai",
+          "asset": "npc-ms-yuwentai",
+          "x": 1800,
+          "y": 566,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 136, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": -16,
+            "y": -140,
+            "r": 102,
+            "color": "rgba(244, 198, 134, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "ms-gaohuan",
+          "patrolId": "ms-gaohuan",
+          "asset": "npc-ms-gaohuan",
+          "x": 2360,
+          "y": 566,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 136, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": 16,
+            "y": -138,
+            "r": 106,
+            "color": "rgba(232, 168, 92, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "ms-artisans",
+          "patrolId": "ms-artisans",
+          "asset": "npc-ms-artisans",
+          "x": 3440,
+          "y": 566,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-reeds-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-ms-dust",
+          "x": 118,
+          "y": 636,
+          "scale": 0.30,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-ms-dust",
+          "x": 3460,
+          "y": 636,
+          "scale": 0.30,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(222, 178, 122, 0.06)",
+    "tintNight": "rgba(38, 44, 56, 0.16)",
+    "vignette": 0.18
+  }
+}

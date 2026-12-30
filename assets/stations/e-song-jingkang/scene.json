@@ -1,0 +1,261 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "靖康之变",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 372,
+    "height": 162,
+    "color": "rgba(214, 224, 234, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.42,
+      "density": 0.52,
+      "speed": 0.44
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.48,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jk-far-snowplain": "props/prop-jk-far-snowplain.png",
+    "prop-jk-midfar-bianjing": "props/prop-jk-midfar-bianjing.png",
+    "prop-jk-xuande-carts": "props/prop-jk-xuande-carts.png",
+    "prop-jk-wall-lion": "props/prop-jk-wall-lion.png",
+    "prop-jk-ferry-boxes": "props/prop-jk-ferry-boxes.png",
+    "fg-jk-snowfall": "props/fg-jk-snowfall.png"
+  },
+  "npcs": {
+    "npc-jk-north-carts": "npcs/npc-jk-north-carts.png",
+    "npc-jk-ligang": "npcs/npc-jk-ligang.png",
+    "npc-jk-chendong": "npcs/npc-jk-chendong.png",
+    "npc-jk-south-migration": "npcs/npc-jk-south-migration.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(208, 218, 228, 0)",
+      "midColor": "rgba(148, 164, 180, 0.22)",
+      "bottomColor": "rgba(74, 88, 104, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(192, 208, 222, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-jk-far-snowplain",
+        "x": 640,
+        "y": 458,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.34,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-bianjing",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-jk-midfar-bianjing",
+          "x": 0,
+          "y": 548,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(42, 54, 68, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-jk-xuande-carts",
+          "x": 410,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 200, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-jk-wall-lion",
+          "x": 1410,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 218, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-jk-ferry-boxes",
+          "x": 2660,
+          "y": 558,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": 148,
+            "y": -36,
+            "r": 95,
+            "color": "rgba(232, 132, 72, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jk-north-carts",
+          "patrolId": "jk-north-carts",
+          "asset": "npc-jk-north-carts",
+          "x": 860,
+          "y": 564,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jk-ligang",
+          "patrolId": "jk-ligang",
+          "asset": "npc-jk-ligang",
+          "x": 1795,
+          "y": 564,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.5,
+          "driftRange": 5,
+          "pauseSec": 4.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 44,
+            "y": -76,
+            "r": 84,
+            "color": "rgba(255, 206, 128, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "jk-chendong",
+          "patrolId": "jk-chendong",
+          "asset": "npc-jk-chendong",
+          "x": 2180,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jk-south-migration",
+          "patrolId": "jk-south-migration",
+          "asset": "npc-jk-south-migration",
+          "x": 3160,
+          "y": 564,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.4,
+          "driftRange": 7,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 146, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 32,
+            "y": -72,
+            "r": 92,
+            "color": "rgba(240, 148, 76, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-snowfall-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-jk-snowfall",
+          "x": 120,
+          "y": 586,
+          "scale": 0.28,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "celadon-mist",
+    "tint": "rgba(186, 206, 224, 0.06)",
+    "tintNight": "rgba(28, 38, 52, 0.16)",
+    "vignette": 0.19
+  }
+}

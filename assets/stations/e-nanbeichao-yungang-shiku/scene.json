@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "开凿云冈石窟",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 340,
+    "height": 176,
+    "color": "rgba(242, 212, 162, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.28,
+      "density": 0.45,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ygsk-far-wuzhou": "props/prop-ygsk-far-wuzhou.png",
+    "prop-ygsk-midfar-cliff": "props/prop-ygsk-midfar-cliff.png",
+    "prop-ygsk-craft-shed": "props/prop-ygsk-craft-shed.png",
+    "prop-ygsk-scaffold": "props/prop-ygsk-scaffold.png",
+    "prop-ygsk-buddha-cliff": "props/prop-ygsk-buddha-cliff.png",
+    "fg-ygsk-stonedust": "props/fg-ygsk-stonedust.png"
+  },
+  "npcs": {
+    "npc-ygsk-shed-masons": "npcs/npc-ygsk-shed-masons.png",
+    "npc-ygsk-carvers": "npcs/npc-ygsk-carvers.png",
+    "npc-ygsk-tanyao": "npcs/npc-ygsk-tanyao.png",
+    "npc-ygsk-silk-artists": "npcs/npc-ygsk-silk-artists.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 202, 158, 0)",
+      "midColor": "rgba(182, 140, 102, 0.22)",
+      "bottomColor": "rgba(108, 80, 58, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(236, 212, 174, 0.24)",
+    "mistTop": 318,
+    "items": [
+      {
+        "asset": "prop-ygsk-far-wuzhou",
+        "x": 640,
+        "y": 500,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-wuzhou-cliff",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-ygsk-midfar-cliff",
+          "x": 0,
+          "y": 576,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(96, 62, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ygsk-craft-shed",
+          "x": 450,
+          "y": 564,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-ygsk-scaffold",
+          "x": 1695,
+          "y": 564,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 152, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-ygsk-buddha-cliff",
+          "x": 2790,
+          "y": 562,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 186, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -190,
+            "r": 160,
+            "color": "rgba(255, 224, 152, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ygsk-shed-masons",
+          "patrolId": "ygsk-shed-masons",
+          "asset": "npc-ygsk-shed-masons",
+          "x": 860,
+          "y": 566,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ygsk-carvers",
+          "patrolId": "ygsk-carvers",
+          "asset": "npc-ygsk-carvers",
+          "x": 1465,
+          "y": 566,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.6,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ygsk-tanyao",
+          "patrolId": "ygsk-tanyao",
+          "asset": "npc-ygsk-tanyao",
+          "x": 3125,
+          "y": 566,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -18,
+            "y": -126,
+            "r": 92,
+            "color": "rgba(255, 224, 152, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "ygsk-silk-artists",
+          "patrolId": "ygsk-silk-artists",
+          "asset": "npc-ygsk-silk-artists",
+          "x": 3535,
+          "y": 566,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-stonedust-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-ygsk-stonedust",
+          "x": 3720,
+          "y": 490,
+          "scale": 0.42,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 218, 160, 0.06)",
+    "tintNight": "rgba(38, 34, 46, 0.14)",
+    "vignette": 0.16
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "徙木立信",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-earth",
+  "horizonMist": {
+    "y": 370,
+    "height": 158,
+    "color": "rgba(246, 224, 182, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-xm-far-yueyang": "props/prop-xm-far-yueyang.png",
+    "prop-xm-midfar-street": "props/prop-xm-midfar-street.png",
+    "prop-xm-south-market": "props/prop-xm-south-market.png",
+    "prop-xm-avenue-frame": "props/prop-xm-avenue-frame.png",
+    "prop-xm-north-pole-altar": "props/prop-xm-north-pole-altar.png",
+    "prop-xm-north-gate": "props/prop-xm-north-gate.png",
+    "fg-xm-dust": "props/fg-xm-dust.png"
+  },
+  "npcs": {
+    "npc-xm-vendors": "npcs/npc-xm-vendors.png",
+    "npc-xm-crowd": "npcs/npc-xm-crowd.png",
+    "npc-xm-mover": "npcs/npc-xm-mover.png",
+    "npc-xm-shangyang": "npcs/npc-xm-shangyang.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 206, 166, 0)",
+      "midColor": "rgba(182, 152, 114, 0.20)",
+      "bottomColor": "rgba(116, 94, 68, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(240, 222, 190, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-xm-far-yueyang",
+        "x": 560,
+        "y": 522,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yueyang-street",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-xm-midfar-street",
+          "x": 0,
+          "y": 558,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 88,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(86, 62, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-xm-south-market",
+          "x": 460,
+          "y": 556,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 152, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-xm-avenue-frame",
+          "x": 1480,
+          "y": 556,
+          "scale": 0.29,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 148, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-xm-north-pole-altar",
+          "x": 2680,
+          "y": 556,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 124, "ry": 10, "alpha": 0.35 },
+          "glow": {
+            "x": 42,
+            "y": -62,
+            "r": 128,
+            "color": "rgba(255, 214, 118, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-xm-north-gate",
+          "x": 3480,
+          "y": 556,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 124, "ry": 10, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "xm-vendors",
+          "patrolId": "xm-vendors",
+          "asset": "npc-xm-vendors",
+          "x": 820,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "xm-crowd",
+          "patrolId": "xm-crowd",
+          "asset": "npc-xm-crowd",
+          "x": 1760,
+          "y": 560,
+          "scale": 0.278,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.4,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "xm-mover",
+          "patrolId": "xm-mover",
+          "asset": "npc-xm-mover",
+          "x": 2480,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 66, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "xm-shangyang",
+          "patrolId": "xm-shangyang",
+          "asset": "npc-xm-shangyang",
+          "x": 2980,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -54,
+            "y": -126,
+            "r": 96,
+            "color": "rgba(255, 216, 114, 0.30)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-xm-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-xm-dust",
+          "x": 185,
+          "y": 716,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "dawn",
+    "tint": "rgba(255, 224, 168, 0.05)",
+    "tintNight": "rgba(32, 42, 58, 0.14)",
+    "vignette": 0.14
+  }
+}

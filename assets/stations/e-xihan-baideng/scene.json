@@ -1,0 +1,273 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "08-xihan",
+  "title": "白登之围",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "snow-cobble",
+  "horizonMist": {
+    "y": 366,
+    "height": 164,
+    "color": "rgba(196, 212, 226, 0.34)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.62,
+      "density": 0.72,
+      "speed": 0.76
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.48,
+      "speed": 0.38
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bd-far-snowhills": "props/prop-bd-far-snowhills.png",
+    "prop-bd-midfar-baideng": "props/prop-bd-midfar-baideng.png",
+    "prop-bd-yurt-gifts": "props/prop-bd-yurt-gifts.png",
+    "prop-bd-han-fort": "props/prop-bd-han-fort.png",
+    "prop-bd-brazier": "props/prop-bd-brazier.png",
+    "fg-bd-snowfall": "props/fg-bd-snowfall.png"
+  },
+  "npcs": {
+    "npc-bd-chanyu-camp": "npcs/npc-bd-chanyu-camp.png",
+    "npc-bd-liubang-chenping": "npcs/npc-bd-liubang-chenping.png",
+    "npc-bd-han-soldiers": "npcs/npc-bd-han-soldiers.png",
+    "npc-bd-loujing-escort": "npcs/npc-bd-loujing-escort.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(202, 216, 228, 0)",
+      "midColor": "rgba(156, 172, 188, 0.24)",
+      "bottomColor": "rgba(96, 110, 126, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(192, 208, 222, 0.30)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-bd-far-snowhills",
+        "x": 520,
+        "y": 496,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-baideng-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-bd-midfar-baideng",
+          "x": 0,
+          "y": 562,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 52, 68, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bd-yurt-gifts",
+          "x": 470,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -54,
+            "y": -82,
+            "r": 95,
+            "color": "rgba(246, 184, 96, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-bd-han-fort",
+          "x": 1510,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-bd-brazier",
+          "x": 2640,
+          "y": 558,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 16,
+          "shadow": { "rx": 150, "ry": 10, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -48,
+            "r": 118,
+            "color": "rgba(244, 134, 52, 0.34)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bd-chanyu-camp",
+          "patrolId": "bd-chanyu-camp",
+          "asset": "npc-bd-chanyu-camp",
+          "x": 940,
+          "y": 562,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "bd-liubang-chenping",
+          "patrolId": "bd-liubang-chenping",
+          "asset": "npc-bd-liubang-chenping",
+          "x": 1930,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 28,
+            "y": -126,
+            "r": 96,
+            "color": "rgba(232, 238, 244, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "bd-han-soldiers",
+          "patrolId": "bd-han-soldiers",
+          "asset": "npc-bd-han-soldiers",
+          "x": 2940,
+          "y": 570,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "bd-loujing-escort",
+          "patrolId": "bd-loujing-escort",
+          "asset": "npc-bd-loujing-escort",
+          "x": 3480,
+          "y": 562,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-snowfall-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-bd-snowfall",
+          "x": 92,
+          "y": 786,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-bd-snowfall",
+          "x": 3774,
+          "y": 782,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "ash-tragic",
+      "strength": 0.22
+    },
+    "tint": "rgba(164, 186, 206, 0.06)",
+    "tintNight": "rgba(22, 30, 44, 0.18)",
+    "vignette": 0.22
+  }
+}

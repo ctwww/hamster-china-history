@@ -1,0 +1,289 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "遵义会议",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 352,
+    "height": 172,
+    "color": "rgba(232, 207, 168, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.45,
+      "speed": 0.38
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.36,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-zyhy-far-loushan": "props/prop-zyhy-far-loushan.png",
+    "prop-zyhy-midfar-zunyi": "props/prop-zyhy-midfar-zunyi.png",
+    "prop-zyhy-cobbler-shop": "props/prop-zyhy-cobbler-shop.png",
+    "prop-zyhy-huiyi-building": "props/prop-zyhy-huiyi-building.png",
+    "prop-zyhy-city-wall": "props/prop-zyhy-city-wall.png",
+    "fg-zyhy-dawn-mist": "props/fg-zyhy-dawn-mist.png"
+  },
+  "npcs": {
+    "npc-zyhy-cobbler": "npcs/npc-zyhy-cobbler.png",
+    "npc-zyhy-leaders": "npcs/npc-zyhy-leaders.png",
+    "npc-zyhy-aides": "npcs/npc-zyhy-aides.png",
+    "npc-zyhy-sentries": "npcs/npc-zyhy-sentries.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(34, 48, 68, 0)",
+      "midColor": "rgba(96, 108, 122, 0.20)",
+      "bottomColor": "rgba(72, 68, 66, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(220, 206, 186, 0.22)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-zyhy-far-loushan",
+        "x": 1498,
+        "y": 532,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.58,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-zunyi-town",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "depthTint": "rgba(30, 44, 64, 0.12)",
+      "items": [
+        {
+          "asset": "prop-zyhy-midfar-zunyi",
+          "x": 1114,
+          "y": 556,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(32, 38, 48, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "zunyi-cobbler-shop",
+          "asset": "prop-zyhy-cobbler-shop",
+          "x": 475,
+          "y": 558,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 6,
+            "y": -108,
+            "r": 96,
+            "color": "rgba(246, 194, 96, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "zunyi-huiyi-building",
+          "asset": "prop-zyhy-huiyi-building",
+          "x": 1660,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 224, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -196,
+            "r": 170,
+            "color": "rgba(248, 198, 102, 0.34)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "zunyi-city-wall",
+          "asset": "prop-zyhy-city-wall",
+          "x": 3180,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 216, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -72,
+            "y": -118,
+            "r": 96,
+            "color": "rgba(246, 194, 96, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "zyhy-cobbler",
+          "patrolId": "zyhy-cobbler",
+          "asset": "npc-zyhy-cobbler",
+          "x": 860,
+          "y": 564,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -14,
+            "y": -44,
+            "r": 68,
+            "color": "rgba(248, 196, 98, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "zyhy-leaders",
+          "patrolId": "zyhy-leaders",
+          "asset": "npc-zyhy-leaders",
+          "x": 1800,
+          "y": 564,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 0.7,
+          "bobFreq": 1.5,
+          "driftSpeed": 1.8,
+          "driftRange": 3,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 136, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": -14,
+            "y": -142,
+            "r": 112,
+            "color": "rgba(248, 200, 108, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "zyhy-aides",
+          "patrolId": "zyhy-aides",
+          "asset": "npc-zyhy-aides",
+          "x": 2440,
+          "y": 564,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "zyhy-sentries",
+          "patrolId": "zyhy-sentries",
+          "asset": "npc-zyhy-sentries",
+          "x": 3350,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -6,
+            "y": -92,
+            "r": 76,
+            "color": "rgba(248, 196, 98, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-bamboo-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-zyhy-dawn-mist",
+          "x": 180,
+          "y": 646,
+          "scale": 0.48,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 210, 158, 0.06)",
+    "tintNight": "rgba(26, 38, 56, 0.16)",
+    "vignette": 0.18
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "北京保卫战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 332,
+    "height": 168,
+    "color": "rgba(196, 208, 218, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.42
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.36,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bjbw-far-beiyuan": "props/prop-bjbw-far-beiyuan.png",
+    "prop-bjbw-midfar-city": "props/prop-bjbw-midfar-city.png",
+    "prop-bjbw-supply-street": "props/prop-bjbw-supply-street.png",
+    "prop-bjbw-deshengmen": "props/prop-bjbw-deshengmen.png",
+    "prop-bjbw-shenji-alley": "props/prop-bjbw-shenji-alley.png",
+    "prop-bjbw-wumen-steps": "props/prop-bjbw-wumen-steps.png",
+    "fg-bjbw-banner": "props/fg-bjbw-banner.png"
+  },
+  "npcs": {
+    "npc-bjbw-citizens": "npcs/npc-bjbw-citizens.png",
+    "npc-bjbw-yuqian": "npcs/npc-bjbw-yuqian.png",
+    "npc-bjbw-shiheng": "npcs/npc-bjbw-shiheng.png",
+    "npc-bjbw-court": "npcs/npc-bjbw-court.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(182, 194, 204, 0)",
+      "midColor": "rgba(116, 124, 134, 0.22)",
+      "bottomColor": "rgba(68, 72, 78, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(188, 204, 218, 0.26)",
+    "mistTop": 320,
+    "items": [
+      {
+        "asset": "prop-bjbw-far-beiyuan",
+        "x": 640,
+        "y": 492,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-beijing-city",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-bjbw-midfar-city",
+          "x": 0,
+          "y": 626,
+          "scale": 0.76,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 128,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(44, 54, 68, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bjbw-supply-street",
+          "x": 390,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 212, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-bjbw-deshengmen",
+          "x": 1445,
+          "y": 556,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 274, "ry": 14, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -285,
+            "r": 148,
+            "color": "rgba(240, 198, 132, 0.22)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-bjbw-shenji-alley",
+          "x": 2365,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 206, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 168,
+            "y": -78,
+            "r": 68,
+            "color": "rgba(232, 148, 58, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "asset": "prop-bjbw-wumen-steps",
+          "x": 3155,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 238, "ry": 13, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -230,
+            "r": 136,
+            "color": "rgba(244, 206, 138, 0.22)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bjbw-citizens",
+          "patrolId": "bjbw-citizens",
+          "asset": "npc-bjbw-citizens",
+          "x": 855,
+          "y": 562,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.4,
+          "driftRange": 8,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "bjbw-yuqian",
+          "patrolId": "bjbw-yuqian",
+          "asset": "npc-bjbw-yuqian",
+          "x": 1865,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 22,
+            "y": -148,
+            "r": 106,
+            "color": "rgba(255, 224, 152, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "bjbw-shiheng",
+          "patrolId": "bjbw-shiheng",
+          "asset": "npc-bjbw-shiheng",
+          "x": 2760,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.4,
+          "driftRange": 5,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": -48,
+            "y": -64,
+            "r": 66,
+            "color": "rgba(232, 148, 58, 0.26)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "id": "bjbw-court",
+          "patrolId": "bjbw-court",
+          "asset": "npc-bjbw-court",
+          "x": 3575,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-banner-left",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-bjbw-banner",
+          "x": -175,
+          "y": 635,
+          "scale": 0.62,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "crisp-autumn",
+    "tint": "rgba(218, 198, 168, 0.05)",
+    "tintNight": "rgba(32, 42, 58, 0.16)",
+    "vignette": 0.18
+  }
+}

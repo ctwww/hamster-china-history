@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "首创殿试",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 340,
+    "height": 168,
+    "color": "rgba(248, 220, 168, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.42,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-dsks-far-luoyang": "props/prop-dsks-far-luoyang.png",
+    "prop-dsks-midfar-mingtang": "props/prop-dsks-midfar-mingtang.png",
+    "prop-dsks-corridor": "props/prop-dsks-corridor.png",
+    "prop-dsks-exam-hall": "props/prop-dsks-exam-hall.png",
+    "prop-dsks-throne-board": "props/prop-dsks-throne-board.png",
+    "fg-dsks-dawn": "props/fg-dsks-dawn.png"
+  },
+  "npcs": {
+    "npc-dsks-scholars": "npcs/npc-dsks-scholars.png",
+    "npc-dsks-examinees": "npcs/npc-dsks-examinees.png",
+    "npc-dsks-wuzetian": "npcs/npc-dsks-wuzetian.png",
+    "npc-dsks-laureates": "npcs/npc-dsks-laureates.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(248, 224, 178, 0)",
+      "midColor": "rgba(186, 164, 134, 0.20)",
+      "bottomColor": "rgba(104, 96, 88, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(244, 224, 188, 0.24)",
+    "mistTop": 326,
+    "items": [
+      {
+        "asset": "prop-dsks-far-luoyang",
+        "x": 640,
+        "y": 468,
+        "scale": 0.52,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-mingtang-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-dsks-midfar-mingtang",
+          "x": 0,
+          "y": 556,
+          "scale": 0.62,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(248, 218, 162, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-dsks-corridor",
+          "x": 450,
+          "y": 558,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 226, "ry": 11, "alpha": 0.35 }
+        },
+        {
+          "asset": "prop-dsks-exam-hall",
+          "x": 1480,
+          "y": 558,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 256, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-dsks-throne-board",
+          "x": 2935,
+          "y": 558,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 244, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -42,
+            "y": -54,
+            "r": 128,
+            "color": "rgba(255, 216, 134, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "dsks-scholars",
+          "patrolId": "dsks-scholars",
+          "asset": "npc-dsks-scholars",
+          "x": 880,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.2,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "dsks-examinees",
+          "patrolId": "dsks-examinees",
+          "asset": "npc-dsks-examinees",
+          "x": 1920,
+          "y": 562,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "dsks-wuzetian",
+          "patrolId": "dsks-wuzetian",
+          "asset": "npc-dsks-wuzetian",
+          "x": 2705,
+          "y": 562,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -10,
+            "y": -132,
+            "r": 108,
+            "color": "rgba(255, 214, 132, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "dsks-laureates",
+          "patrolId": "dsks-laureates",
+          "asset": "npc-dsks-laureates",
+          "x": 3465,
+          "y": 562,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.0,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-dawn-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-dsks-dawn",
+          "x": 230,
+          "y": 380,
+          "scale": 0.56,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 172, 0.05)",
+    "tintNight": "rgba(38, 34, 46, 0.14)",
+    "vignette": 0.16
+  }
+}

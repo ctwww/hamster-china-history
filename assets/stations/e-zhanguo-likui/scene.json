@@ -1,0 +1,256 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "李悝变法",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 370,
+    "height": 156,
+    "color": "rgba(244, 224, 184, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-lk-far-zhongtiao": "props/prop-lk-far-zhongtiao.png",
+    "prop-lk-midfar-anyi": "props/prop-lk-midfar-anyi.png",
+    "prop-lk-harvest-field": "props/prop-lk-harvest-field.png",
+    "prop-lk-granary-fajing": "props/prop-lk-granary-fajing.png",
+    "prop-lk-currency-market": "props/prop-lk-currency-market.png",
+    "fg-lk-left": "props/fg-lk-left.png",
+    "fg-lk-right": "props/fg-lk-right.png"
+  },
+  "npcs": {
+    "npc-lk-farmers": "npcs/npc-lk-farmers.png",
+    "npc-lk-likui-ximenbao": "npcs/npc-lk-likui-ximenbao.png",
+    "npc-lk-weihou": "npcs/npc-lk-weihou.png",
+    "npc-lk-market-people": "npcs/npc-lk-market-people.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(244, 224, 184, 0)",
+      "midColor": "rgba(196, 159, 108, 0.22)",
+      "bottomColor": "rgba(129, 116, 95, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(242, 228, 198, 0.24)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-lk-far-zhongtiao",
+        "x": 640,
+        "y": 518,
+        "scale": 0.84,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-anyi-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-lk-midfar-anyi",
+          "x": 0,
+          "y": 562,
+          "scale": 0.78,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(88, 64, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-lk-harvest-field",
+          "x": 430,
+          "y": 558,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 205, "ry": 11, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-lk-granary-fajing",
+          "x": 2020,
+          "y": 558,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 280, "ry": 12, "alpha": 0.34 },
+          "glow": {
+            "x": 72,
+            "y": -148,
+            "r": 105,
+            "color": "rgba(255, 222, 132, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-lk-currency-market",
+          "x": 2960,
+          "y": 558,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 215, "ry": 11, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "lk-farmers",
+          "patrolId": "lk-farmers",
+          "asset": "npc-lk-farmers",
+          "x": 890,
+          "y": 562,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 148, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "lk-likui-ximenbao",
+          "patrolId": "lk-likui-ximenbao",
+          "asset": "npc-lk-likui-ximenbao",
+          "x": 1565,
+          "y": 562,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.35 },
+          "glow": {
+            "x": 28,
+            "y": -132,
+            "r": 90,
+            "color": "rgba(255, 220, 128, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "lk-weihou",
+          "patrolId": "lk-weihou",
+          "asset": "npc-lk-weihou",
+          "x": 2435,
+          "y": 562,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 142, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "lk-market-people",
+          "patrolId": "lk-market-people",
+          "asset": "npc-lk-market-people",
+          "x": 3420,
+          "y": 562,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 166, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-grain",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-lk-left",
+          "x": 125,
+          "y": 698,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-lk-right",
+          "x": 3720,
+          "y": 696,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 226, 168, 0.04)",
+    "tintNight": "rgba(44, 36, 28, 0.14)",
+    "vignette": 0.14
+  }
+}

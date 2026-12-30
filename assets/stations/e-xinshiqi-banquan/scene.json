@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "01-xinshiqi",
+  "title": "阪泉之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 356,
+    "height": 172,
+    "color": "rgba(224, 194, 146, 0.22)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.28,
+      "density": 0.40,
+      "speed": 0.56
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bq-far-yanshan": "props/prop-bq-far-yanshan.png",
+    "prop-bq-midfar-valley": "props/prop-bq-midfar-valley.png",
+    "prop-bq-chariot-drum": "props/prop-bq-chariot-drum.png",
+    "prop-bq-oath-mound": "props/prop-bq-oath-mound.png",
+    "prop-bq-river-pots": "props/prop-bq-river-pots.png",
+    "fg-bq-dust": "props/fg-bq-dust.png"
+  },
+  "npcs": {
+    "npc-bq-huangdi": "npcs/npc-bq-huangdi.png",
+    "npc-bq-envoy": "npcs/npc-bq-envoy.png",
+    "npc-bq-yandi": "npcs/npc-bq-yandi.png",
+    "npc-bq-tribespeople": "npcs/npc-bq-tribespeople.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 62,
+      "topColor": "rgba(218, 194, 152, 0)",
+      "midColor": "rgba(176, 146, 106, 0.22)",
+      "bottomColor": "rgba(104, 84, 58, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(196, 198, 202, 0.22)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-bq-far-yanshan",
+        "x": 640,
+        "y": 516,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.72,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-banquan-valley",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-bq-midfar-valley",
+          "x": 0,
+          "y": 560,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(52, 44, 34, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bq-chariot-drum",
+          "x": 460,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 220, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-bq-oath-mound",
+          "x": 1980,
+          "y": 556,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.32 },
+          "glow": {
+            "x": 0,
+            "y": -88,
+            "r": 145,
+            "color": "rgba(246, 204, 126, 0.26)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.4
+          }
+        },
+        {
+          "asset": "prop-bq-river-pots",
+          "x": 3120,
+          "y": 556,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 11, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bq-huangdi",
+          "patrolId": "bq-huangdi",
+          "asset": "npc-bq-huangdi",
+          "x": 880,
+          "y": 560,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 148, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "bq-envoy",
+          "patrolId": "bq-envoy",
+          "asset": "npc-bq-envoy",
+          "x": 1540,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.5,
+          "driftRange": 10,
+          "pauseSec": 3.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 152, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 116,
+            "y": -192,
+            "r": 122,
+            "color": "rgba(248, 208, 128, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.6
+          }
+        },
+        {
+          "id": "bq-yandi",
+          "patrolId": "bq-yandi",
+          "asset": "npc-bq-yandi",
+          "x": 2760,
+          "y": 560,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 10,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 138, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -36,
+            "y": -158,
+            "r": 118,
+            "color": "rgba(246, 206, 134, 0.24)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.5
+          }
+        },
+        {
+          "id": "bq-tribespeople",
+          "patrolId": "bq-tribespeople",
+          "asset": "npc-bq-tribespeople",
+          "x": 3540,
+          "y": 560,
+          "scale": 0.272,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 140, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-banquan-grass",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-bq-dust",
+          "x": 180,
+          "y": 714,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "warm-dawn",
+      "strength": 0.36,
+      "multiply": "rgba(222, 206, 184, 0.06)",
+      "softLight": "rgba(238, 198, 134, 0.12)",
+      "screen": "rgba(246, 224, 178, 0.03)",
+      "vignette": "rgba(24, 30, 38, 0.18)",
+      "halationColor": "rgba(244, 202, 128, 1)",
+      "halationAlpha": 0.035
+    },
+    "tint": "rgba(236, 198, 138, 0.04)",
+    "tintNight": "rgba(34, 38, 48, 0.14)",
+    "vignette": 0.16
+  }
+}

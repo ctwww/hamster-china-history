@@ -1,0 +1,261 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "10-sanguo",
+  "title": "赤壁之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "waterStrip": {
+    "y": 498,
+    "height": 62,
+    "topColor": "rgba(182, 86, 42, 0.12)",
+    "midColor": "rgba(204, 98, 46, 0.36)",
+    "bottomColor": "rgba(38, 34, 46, 0.56)",
+    "shimmerColor": "rgba(255, 198, 102, 0.52)",
+    "rippleColor": "rgba(246, 214, 152, 0.34)",
+    "reflectionColor": "rgba(248, 138, 62, 0.38)",
+    "alpha": 0.78,
+    "density": 1.15,
+    "parallax": 0.92
+  },
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(196, 142, 114, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.40,
+      "density": 0.54,
+      "speed": 0.52
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.52,
+      "density": 0.62,
+      "speed": 0.88
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-cb-far-cliffs": "props/prop-cb-far-cliffs.png",
+    "prop-cb-midfar-river": "props/prop-cb-midfar-river.png",
+    "prop-cb-jiangji-tower": "props/prop-cb-jiangji-tower.png",
+    "prop-cb-fire-boats": "props/prop-cb-fire-boats.png",
+    "prop-cb-chained-fleet": "props/prop-cb-chained-fleet.png"
+  },
+  "npcs": {
+    "npc-cb-zhouyu-lusu": "npcs/npc-cb-zhouyu-lusu.png",
+    "npc-cb-huanggai": "npcs/npc-cb-huanggai.png",
+    "npc-cb-caojun-sailors": "npcs/npc-cb-caojun-sailors.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 64,
+      "topColor": "rgba(176, 98, 62, 0)",
+      "midColor": "rgba(96, 72, 68, 0.24)",
+      "bottomColor": "rgba(46, 40, 44, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.34,
+    "mistColor": "rgba(182, 134, 114, 0.28)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-cb-far-cliffs",
+        "x": 620,
+        "y": 506,
+        "scale": 0.64,
+        "anchorY": 1.0,
+        "alpha": 0.54,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-chibi-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.95,
+      "items": [
+        {
+          "asset": "prop-cb-midfar-river",
+          "x": 0,
+          "y": 560,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 28, 34, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "chibi-jiangji-tower",
+          "asset": "prop-cb-jiangji-tower",
+          "x": 420,
+          "y": 556,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 68,
+            "y": -116,
+            "r": 140,
+            "color": "rgba(255, 166, 76, 0.36)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.1
+          }
+        },
+        {
+          "id": "chibi-fire-boats",
+          "asset": "prop-cb-fire-boats",
+          "x": 1920,
+          "y": 550,
+          "scale": 0.68,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 320, "ry": 14, "alpha": 0.38 },
+          "glow": [
+            {
+              "x": 148,
+              "y": -94,
+              "r": 220,
+              "color": "rgba(255, 148, 58, 0.46)",
+              "pulseAmp": 0.20,
+              "pulseFreq": 3.8
+            },
+            {
+              "x": -115,
+              "y": -92,
+              "r": 165,
+              "color": "rgba(255, 134, 52, 0.36)",
+              "pulseAmp": 0.16,
+              "pulseFreq": 3.2
+            }
+          ]
+        },
+        {
+          "id": "chibi-chained-fleet",
+          "asset": "prop-cb-chained-fleet",
+          "x": 3340,
+          "y": 556,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 240, "ry": 13, "alpha": 0.38 },
+          "glow": {
+            "x": -110,
+            "y": -175,
+            "r": 195,
+            "color": "rgba(248, 134, 62, 0.32)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 2.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "cb-zhouyu-lusu",
+          "patrolId": "cb-zhouyu-lusu",
+          "asset": "npc-cb-zhouyu-lusu",
+          "x": 940,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 5,
+          "driftRange": 12,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "cb-huanggai",
+          "patrolId": "cb-huanggai",
+          "asset": "npc-cb-huanggai",
+          "x": 2180,
+          "y": 560,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.8,
+          "bobFreq": 2.7,
+          "driftSpeed": 6,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": -28,
+            "y": -182,
+            "r": 105,
+            "color": "rgba(255, 174, 72, 0.42)",
+            "pulseAmp": 0.22,
+            "pulseFreq": 4.2
+          }
+        },
+        {
+          "id": "cb-caojun-sailors",
+          "patrolId": "cb-caojun-sailors",
+          "asset": "npc-cb-caojun-sailors",
+          "x": 3020,
+          "y": 560,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "crimson-epic",
+      "strength": 0.72
+    },
+    "tint": "rgba(246, 158, 96, 0.06)",
+    "tintNight": "rgba(32, 34, 52, 0.14)",
+    "vignette": 0.22
+  }
+}

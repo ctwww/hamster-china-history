@@ -1,0 +1,255 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "13-sui",
+  "title": "瓦岗军起义",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 366,
+    "height": 168,
+    "color": "rgba(234, 212, 174, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.46
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-wg-far-songmang": "props/prop-wg-far-songmang.png",
+    "prop-wg-midfar-luokou": "props/prop-wg-midfar-luokou.png",
+    "prop-wg-relief-baskets": "props/prop-wg-relief-baskets.png",
+    "prop-wg-luokou-granary": "props/prop-wg-luokou-granary.png",
+    "prop-wg-luohe-barge": "props/prop-wg-luohe-barge.png",
+    "fg-wg-reeds": "props/fg-wg-reeds.png"
+  },
+  "npcs": {
+    "npc-wg-villagers": "npcs/npc-wg-villagers.png",
+    "npc-wg-limi-zhairang": "npcs/npc-wg-limi-zhairang.png",
+    "npc-wg-qin-cheng": "npcs/npc-wg-qin-cheng.png",
+    "npc-wg-boatmen": "npcs/npc-wg-boatmen.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(214, 186, 146, 0)",
+      "midColor": "rgba(156, 126, 88, 0.20)",
+      "bottomColor": "rgba(96, 74, 52, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(188, 206, 214, 0.24)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-wg-far-songmang",
+        "x": 640,
+        "y": 478,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-luokou-panorama",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-wg-midfar-luokou",
+          "x": 0,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(66, 48, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-wg-relief-baskets",
+          "x": 430,
+          "y": 560,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 8,
+          "shadow": { "rx": 165, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-wg-luokou-granary",
+          "x": 1465,
+          "y": 558,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 8,
+          "shadow": { "rx": 205, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 64,
+            "y": -88,
+            "r": 120,
+            "color": "rgba(255, 214, 126, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-wg-luohe-barge",
+          "x": 3090,
+          "y": 558,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 8,
+          "shadow": { "rx": 185, "ry": 11, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "wg-villagers",
+          "patrolId": "wg-villagers",
+          "asset": "npc-wg-villagers",
+          "x": 880,
+          "y": 562,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.2,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "wg-limi-zhairang",
+          "patrolId": "wg-limi-zhairang",
+          "asset": "npc-wg-limi-zhairang",
+          "x": 1825,
+          "y": 562,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -14,
+            "y": -146,
+            "r": 96,
+            "color": "rgba(255, 218, 134, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "wg-qin-cheng",
+          "patrolId": "wg-qin-cheng",
+          "asset": "npc-wg-qin-cheng",
+          "x": 2495,
+          "y": 562,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 3.8,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -8,
+            "y": -134,
+            "r": 88,
+            "color": "rgba(255, 212, 114, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "wg-boatmen",
+          "patrolId": "wg-boatmen",
+          "asset": "npc-wg-boatmen",
+          "x": 3440,
+          "y": 562,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-reeds-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-wg-reeds",
+          "x": 96,
+          "y": 642,
+          "scale": 0.30,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 174, 0.05)",
+    "tintNight": "rgba(38, 36, 46, 0.14)",
+    "vignette": 0.16
+  }
+}

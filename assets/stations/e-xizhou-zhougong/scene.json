@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "04-xizhou",
+  "title": "周公制礼作乐",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 376,
+    "height": 162,
+    "color": "rgba(240, 224, 194, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.46,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-zg-far-mangshan": "props/prop-zg-far-mangshan.png",
+    "prop-zg-midfar-city": "props/prop-zg-midfar-city.png",
+    "prop-zg-mingtang": "props/prop-zg-mingtang.png",
+    "prop-zg-bronze-chimes": "props/prop-zg-bronze-chimes.png",
+    "prop-zg-hezun-table": "props/prop-zg-hezun-table.png"
+  },
+  "npcs": {
+    "npc-zg-zhougong": "npcs/npc-zg-zhougong.png",
+    "npc-zg-musicians": "npcs/npc-zg-musicians.png",
+    "npc-zg-he-scholars": "npcs/npc-zg-he-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 222, 204, 0)",
+      "midColor": "rgba(176, 166, 150, 0.22)",
+      "bottomColor": "rgba(104, 96, 86, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(236, 226, 206, 0.26)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-zg-far-mangshan",
+        "x": 520,
+        "y": 532,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.74,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-luoyi-city",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-zg-midfar-city",
+          "x": 40,
+          "y": 564,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 42, 34, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-zg-mingtang",
+          "x": 330,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-zg-bronze-chimes",
+          "x": 1230,
+          "y": 557,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 148, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-zg-hezun-table",
+          "x": 2720,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 118, "ry": 10, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "zg-zhougong",
+          "patrolId": "zg-zhougong",
+          "asset": "npc-zg-zhougong",
+          "x": 785,
+          "y": 563,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "zg-musicians",
+          "patrolId": "zg-musicians",
+          "asset": "npc-zg-musicians",
+          "x": 1835,
+          "y": 563,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 142, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "zg-he-scholars",
+          "patrolId": "zg-he-scholars",
+          "asset": "npc-zg-he-scholars",
+          "x": 3360,
+          "y": 563,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 170, 0.05)",
+    "tintNight": "rgba(36, 42, 54, 0.14)",
+    "vignette": 0.17
+  }
+}

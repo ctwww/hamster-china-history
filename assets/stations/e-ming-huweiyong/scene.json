@@ -1,0 +1,262 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "胡惟庸案",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 360,
+    "height": 168,
+    "color": "rgba(218, 224, 228, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.18,
+      "density": 0.36,
+      "speed": 0.22
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.16,
+      "density": 0.32,
+      "speed": 0.24
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hwy-far-zijin": "props/prop-hwy-far-zijin.png",
+    "prop-hwy-midfar-palace": "props/prop-hwy-midfar-palace.png",
+    "prop-hwy-clerk-desks": "props/prop-hwy-clerk-desks.png",
+    "prop-hwy-fengtian-dais": "props/prop-hwy-fengtian-dais.png",
+    "prop-hwy-six-ministries": "props/prop-hwy-six-ministries.png",
+    "fg-hwy-cypress": "props/fg-hwy-cypress.png"
+  },
+  "npcs": {
+    "npc-hwy-clerks": "npcs/npc-hwy-clerks.png",
+    "npc-hwy-zhuyuanzhang": "npcs/npc-hwy-zhuyuanzhang.png",
+    "npc-hwy-huweiyong": "npcs/npc-hwy-huweiyong.png",
+    "npc-hwy-ministers": "npcs/npc-hwy-ministers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 62,
+      "topColor": "rgba(208, 214, 218, 0)",
+      "midColor": "rgba(138, 136, 130, 0.18)",
+      "bottomColor": "rgba(82, 80, 76, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(186, 198, 208, 0.24)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-hwy-far-zijin",
+        "x": 640,
+        "y": 454,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.40,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-nanjing-palace",
+      "zOrder": "behind-road",
+      "parallax": 0.46,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-hwy-midfar-palace",
+          "x": 0,
+          "y": 560,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 62, 68, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hwy-clerk-desks",
+          "x": 460,
+          "y": 558,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 162, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-hwy-fengtian-dais",
+          "x": 1560,
+          "y": 558,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 190, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -84,
+            "r": 156,
+            "color": "rgba(255, 224, 158, 0.24)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-hwy-six-ministries",
+          "x": 3120,
+          "y": 558,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 178, "ry": 10, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hwy-clerks",
+          "patrolId": "hwy-clerks",
+          "asset": "npc-hwy-clerks",
+          "x": 890,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.6,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "hwy-zhuyuanzhang",
+          "patrolId": "hwy-zhuyuanzhang",
+          "asset": "npc-hwy-zhuyuanzhang",
+          "x": 2010,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -18,
+            "y": -136,
+            "r": 96,
+            "color": "rgba(255, 224, 152, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "hwy-huweiyong",
+          "patrolId": "hwy-huweiyong",
+          "asset": "npc-hwy-huweiyong",
+          "x": 2760,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "hwy-ministers",
+          "patrolId": "hwy-ministers",
+          "asset": "npc-hwy-ministers",
+          "x": 3490,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-cypress-frame",
+      "zOrder": "foreground",
+      "parallax": 1.05,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-hwy-cypress",
+          "x": -60,
+          "y": 360,
+          "scale": 0.70,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "celadon-mist",
+      "strength": 0.62,
+      "multiply": "rgba(186, 202, 214, 0.05)",
+      "softLight": "rgba(255, 224, 166, 0.12)",
+      "screen": "rgba(228, 236, 240, 0.03)",
+      "vignette": "rgba(26, 34, 44, 0.14)",
+      "halationColor": "rgba(255, 224, 164, 1)",
+      "halationAlpha": 0.05
+    },
+    "tint": "rgba(222, 228, 234, 0.04)",
+    "tintNight": "rgba(28, 36, 48, 0.14)",
+    "vignette": 0.16
+  }
+}

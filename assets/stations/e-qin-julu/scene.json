@@ -1,0 +1,266 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "07-qin",
+  "title": "巨鹿之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 358,
+    "height": 180,
+    "color": "rgba(198, 210, 222, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.34,
+      "density": 0.56,
+      "speed": 0.68
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.46
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jl-far-plains": "props/prop-jl-far-plains.png",
+    "prop-jl-midfar-horizon": "props/prop-jl-midfar-horizon.png",
+    "prop-jl-river-boats": "props/prop-jl-river-boats.png",
+    "prop-jl-corridor-wall": "props/prop-jl-corridor-wall.png",
+    "prop-jl-lord-rampart": "props/prop-jl-lord-rampart.png",
+    "prop-jl-julu-gate": "props/prop-jl-julu-gate.png"
+  },
+  "npcs": {
+    "npc-jl-vanguard": "npcs/npc-jl-vanguard.png",
+    "npc-jl-xiangyu": "npcs/npc-jl-xiangyu.png",
+    "npc-jl-lords": "npcs/npc-jl-lords.png",
+    "npc-jl-zhao-king": "npcs/npc-jl-zhao-king.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(188, 194, 198, 0)",
+      "midColor": "rgba(116, 104, 92, 0.22)",
+      "bottomColor": "rgba(66, 56, 46, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(188, 204, 218, 0.24)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-jl-far-plains",
+        "x": 640,
+        "y": 468,
+        "scale": 0.28,
+        "anchorY": 1.0,
+        "alpha": 0.68,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-julu-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-jl-midfar-horizon",
+          "x": 0,
+          "y": 560,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 84,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(44, 38, 34, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "jl-river-boats",
+          "asset": "prop-jl-river-boats",
+          "x": 420,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 200, "ry": 11, "alpha": 0.35 },
+          "glow": {
+            "x": -78,
+            "y": -78,
+            "r": 92,
+            "color": "rgba(232, 138, 76, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "id": "jl-corridor-wall",
+          "asset": "prop-jl-corridor-wall",
+          "x": 1760,
+          "y": 556,
+          "scale": 0.29,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 175, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "id": "jl-lord-rampart",
+          "asset": "prop-jl-lord-rampart",
+          "x": 2780,
+          "y": 556,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 160, "ry": 10, "alpha": 0.36 }
+        },
+        {
+          "id": "jl-julu-gate",
+          "asset": "prop-jl-julu-gate",
+          "x": 3400,
+          "y": 556,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 165, "ry": 10, "alpha": 0.36 },
+          "glow": {
+            "x": -96,
+            "y": -168,
+            "r": 96,
+            "color": "rgba(244, 198, 126, 0.20)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jl-vanguard",
+          "patrolId": "jl-vanguard",
+          "asset": "npc-jl-vanguard",
+          "x": 910,
+          "y": 560,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "jl-xiangyu",
+          "patrolId": "jl-xiangyu",
+          "asset": "npc-jl-xiangyu",
+          "x": 2240,
+          "y": 560,
+          "scale": 0.250,
+          "anchorY": 1.0,
+          "bobAmp": 1.7,
+          "bobFreq": 2.8,
+          "driftSpeed": 6,
+          "driftRange": 10,
+          "pauseSec": 2.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": 16,
+            "y": -148,
+            "r": 122,
+            "color": "rgba(255, 206, 120, 0.28)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 3.0
+          }
+        },
+        {
+          "id": "jl-lords",
+          "patrolId": "jl-lords",
+          "asset": "npc-jl-lords",
+          "x": 3010,
+          "y": 560,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "jl-zhao-king",
+          "patrolId": "jl-zhao-king",
+          "asset": "npc-jl-zhao-king",
+          "x": 3620,
+          "y": 560,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -46,
+            "y": -132,
+            "r": 96,
+            "color": "rgba(248, 206, 134, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(222, 186, 138, 0.05)",
+    "tintNight": "rgba(28, 36, 52, 0.16)",
+    "vignette": 0.20
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "魏徵直谏",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "indoor-palace",
+  "horizonMist": {
+    "y": 374,
+    "height": 120,
+    "color": "rgba(244, 214, 168, 0.20)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.44,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-wz-far-hall": "props/prop-wz-far-hall.png",
+    "prop-wz-midfar-courtyard": "props/prop-wz-midfar-courtyard.png",
+    "prop-wz-indoor-pillars": "props/prop-wz-indoor-pillars.png",
+    "prop-wz-fg-curtain": "props/prop-wz-fg-curtain.png",
+    "prop-wz-stationery": "props/prop-wz-stationery.png",
+    "prop-wz-screen": "props/prop-wz-screen.png",
+    "prop-wz-corridor": "props/prop-wz-corridor.png",
+    "prop-wz-kicked-cup": "props/prop-wz-kicked-cup.png"
+  },
+  "npcs": {
+    "npc-wz-weizheng": "npcs/npc-wz-weizheng.png",
+    "npc-wz-taizong-held": "npcs/npc-wz-taizong-held.png",
+    "npc-wz-clerks": "npcs/npc-wz-clerks.png",
+    "npc-wz-empress-eunuch": "npcs/npc-wz-empress-eunuch.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 58,
+      "topColor": "rgba(232, 198, 158, 0)",
+      "midColor": "rgba(148, 108, 76, 0.22)",
+      "bottomColor": "rgba(74, 48, 32, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.18,
+    "mistColor": "rgba(240, 212, 174, 0.20)",
+    "mistTop": 374,
+    "items": [
+      {
+        "asset": "prop-wz-far-hall",
+        "x": 640,
+        "y": 526,
+        "scale": 0.84,
+        "anchorY": 1.0,
+        "alpha": 0.58,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-palace-courtyard",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-wz-midfar-courtyard",
+          "x": 0,
+          "y": 562,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 40, 24, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-wz-indoor-pillars",
+          "x": 540,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "shadow": { "rx": 195, "ry": 14, "alpha": 0.34 },
+          "glow": {
+            "x": 0,
+            "y": -180,
+            "r": 150,
+            "color": "rgba(255, 206, 128, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-wz-stationery",
+          "x": 1180,
+          "y": 556,
+          "scale": 0.22,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 106, "ry": 9, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-wz-screen",
+          "x": 1880,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 50,
+          "shadow": { "rx": 180, "ry": 13, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -135,
+            "r": 140,
+            "color": "rgba(255, 212, 146, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-wz-kicked-cup",
+          "x": 1320,
+          "y": 556,
+          "scale": 0.05,
+          "anchorY": 1.0,
+          "edgeFeather": 14,
+          "shadow": { "rx": 18, "ry": 4, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-wz-corridor",
+          "x": 3150,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 48,
+          "shadow": { "rx": 220, "ry": 13, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "wz-weizheng",
+          "patrolId": "wz-weizheng",
+          "asset": "npc-wz-weizheng",
+          "x": 1680,
+          "y": 558,
+          "scale": 0.23,
+          "anchorY": 1.0,
+          "bobAmp": 2.0,
+          "bobFreq": 3.2,
+          "driftSpeed": 6,
+          "driftRange": 12,
+          "pauseSec": 2.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 9, "alpha": 0.40 }
+        },
+        {
+          "id": "wz-taizong-held",
+          "patrolId": "wz-taizong",
+          "asset": "npc-wz-taizong-held",
+          "x": 2200,
+          "y": 562,
+          "scale": 0.219,
+          "anchorY": 1.0,
+          "bobAmp": 2.2,
+          "bobFreq": 3.6,
+          "driftSpeed": 8,
+          "driftRange": 12,
+          "pauseSec": 2.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 9, "alpha": 0.40 }
+        },
+        {
+          "id": "wz-clerks",
+          "patrolId": "wz-clerks",
+          "asset": "npc-wz-clerks",
+          "x": 2680,
+          "y": 560,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.8,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "wz-empress-eunuch",
+          "patrolId": "wz-empress-eunuch",
+          "asset": "npc-wz-empress-eunuch",
+          "x": 3330,
+          "y": 560,
+          "scale": 0.216,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-palace-curtain",
+      "zOrder": "foreground",
+      "parallax": 1.14,
+      "alpha": 0.82,
+      "items": [
+        {
+          "asset": "prop-wz-fg-curtain",
+          "x": 380,
+          "y": 565,
+          "scale": 0.42,
+          "anchorX": 0.25,
+          "anchorY": 0.92,
+          "tile": true
+        }
+      ]
+    }
+  ],
+  "ultraForeground": {
+    "parallax": 1.48,
+    "tileWidth": 1680,
+    "alpha": 0.38,
+    "items": [
+      {
+        "asset": "prop-wz-fg-curtain",
+        "x": 180,
+        "y": 565,
+        "scale": 0.46,
+        "anchorX": 0.25,
+        "anchorY": 0.92
+      },
+      {
+        "asset": "prop-wz-fg-curtain",
+        "x": 1020,
+        "y": 565,
+        "scale": 0.44,
+        "anchorX": 0.75,
+        "anchorY": 0.92,
+        "flipX": true
+      }
+    ]
+  },
+  "atmosphere": {
+    "colorGrade": "golden-tang",
+    "tint": "rgba(255, 214, 152, 0.05)",
+    "tintNight": "rgba(52, 36, 26, 0.10)",
+    "vignette": 0.16
+  }
+}

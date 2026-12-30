@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "红军长征出发",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(76, 98, 120, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.45,
+      "speed": 0.34
+    },
+    {
+      "preset": "fireflies",
+      "alpha": 0.30,
+      "density": 0.36,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-czc-far-gannan": "props/prop-czc-far-gannan.png",
+    "prop-czc-midfar-river": "props/prop-czc-midfar-river.png",
+    "prop-czc-east-pier": "props/prop-czc-east-pier.png",
+    "prop-czc-ferry-post": "props/prop-czc-ferry-post.png",
+    "prop-czc-pontoon-bridge": "props/prop-czc-pontoon-bridge.png",
+    "fg-czc-reeds-lantern": "props/fg-czc-reeds-lantern.png"
+  },
+  "npcs": {
+    "npc-czc-boatmen": "npcs/npc-czc-boatmen.png",
+    "npc-czc-leaders": "npcs/npc-czc-leaders.png",
+    "npc-czc-marchers": "npcs/npc-czc-marchers.png",
+    "npc-czc-farewell": "npcs/npc-czc-farewell.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(49, 69, 94, 0)",
+      "midColor": "rgba(46, 66, 88, 0.24)",
+      "bottomColor": "rgba(26, 38, 56, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(96, 122, 148, 0.24)",
+    "mistTop": 310,
+    "items": [
+      {
+        "asset": "prop-czc-far-gannan",
+        "x": 580,
+        "y": 492,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.68,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yudu-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.86,
+      "depthTint": "rgba(32, 48, 68, 0.12)",
+      "items": [
+        {
+          "asset": "prop-czc-midfar-river",
+          "x": 180,
+          "y": 568,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 160,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(25, 37, 58, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "czc-east-pier",
+          "asset": "prop-czc-east-pier",
+          "x": 420,
+          "y": 560,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 198, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": -54,
+            "y": -124,
+            "r": 96,
+            "color": "rgba(240, 179, 76, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "czc-ferry-post",
+          "asset": "prop-czc-ferry-post",
+          "x": 1480,
+          "y": 560,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 76,
+            "y": -194,
+            "r": 126,
+            "color": "rgba(240, 179, 76, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "czc-pontoon-bridge",
+          "asset": "prop-czc-pontoon-bridge",
+          "x": 2660,
+          "y": 576,
+          "scale": 0.72,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 340, "ry": 12, "alpha": 0.42 },
+          "glow": {
+            "x": -180,
+            "y": -78,
+            "r": 118,
+            "color": "rgba(240, 179, 76, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "czc-boatmen",
+          "patrolId": "czc-boatmen",
+          "asset": "npc-czc-boatmen",
+          "x": 940,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "czc-leaders",
+          "patrolId": "czc-leaders",
+          "asset": "npc-czc-leaders",
+          "x": 1880,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": -28,
+            "y": -116,
+            "r": 122,
+            "color": "rgba(240, 179, 76, 0.38)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "czc-marchers",
+          "patrolId": "czc-marchers",
+          "asset": "npc-czc-marchers",
+          "x": 2740,
+          "y": 560,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.8,
+          "driftSpeed": 5.5,
+          "driftRange": 12,
+          "pauseSec": 2.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 74,
+            "y": -108,
+            "r": 104,
+            "color": "rgba(240, 179, 76, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "czc-farewell",
+          "patrolId": "czc-farewell",
+          "asset": "npc-czc-farewell",
+          "x": 3340,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.5,
+          "driftRange": 4,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -110,
+            "r": 92,
+            "color": "rgba(240, 179, 76, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-reeds-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-czc-reeds-lantern",
+          "x": 140,
+          "y": 648,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-czc-reeds-lantern",
+          "x": 3500,
+          "y": 648,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "moonlit-blue",
+    "tint": "rgba(38, 62, 92, 0.10)",
+    "tintNight": "rgba(24, 38, 58, 0.16)",
+    "vignette": 0.20
+  }
+}

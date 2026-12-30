@@ -1,0 +1,267 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "重庆谈判",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(240, 224, 192, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.24
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.34,
+      "speed": 0.26
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-cq-far-jialing": "props/prop-cq-far-jialing.png",
+    "prop-cq-midfar-guiyuan": "props/prop-cq-midfar-guiyuan.png",
+    "prop-cq-bookstall": "props/prop-cq-bookstall.png",
+    "prop-cq-guiyuan-hall": "props/prop-cq-guiyuan-hall.png",
+    "prop-cq-banyan-tea": "props/prop-cq-banyan-tea.png",
+    "fg-cq-osmanthus": "props/fg-cq-osmanthus.png"
+  },
+  "npcs": {
+    "npc-cq-students": "npcs/npc-cq-students.png",
+    "npc-cq-mao-zhou": "npcs/npc-cq-mao-zhou.png",
+    "npc-cq-delegates": "npcs/npc-cq-delegates.png",
+    "npc-cq-citizens": "npcs/npc-cq-citizens.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 218, 192, 0)",
+      "midColor": "rgba(164, 150, 128, 0.18)",
+      "bottomColor": "rgba(96, 86, 74, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(236, 226, 206, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-cq-far-jialing",
+        "x": 640,
+        "y": 510,
+        "scale": 0.58,
+        "anchorY": 1.0,
+        "alpha": 0.40,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-guiyuan-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-cq-midfar-guiyuan",
+          "x": 0,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 68, 58, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "chongqing-bookstall",
+          "asset": "prop-cq-bookstall",
+          "x": 440,
+          "y": 560,
+          "scale": 0.375,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 160, "ry": 10, "alpha": 0.30 }
+        },
+        {
+          "id": "guiyuan-hall",
+          "asset": "prop-cq-guiyuan-hall",
+          "x": 1960,
+          "y": 560,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 208, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": 0,
+            "y": -108,
+            "r": 140,
+            "color": "rgba(255, 224, 152, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "banyan-tea",
+          "asset": "prop-cq-banyan-tea",
+          "x": 3020,
+          "y": 560,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 10, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "cq-students",
+          "patrolId": "cq-students",
+          "asset": "npc-cq-students",
+          "x": 880,
+          "y": 562,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "cq-mao-zhou",
+          "patrolId": "cq-mao-zhou",
+          "asset": "npc-cq-mao-zhou",
+          "x": 1560,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 8,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 24,
+            "y": -132,
+            "r": 92,
+            "color": "rgba(255, 224, 156, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "cq-delegates",
+          "patrolId": "cq-delegates",
+          "asset": "npc-cq-delegates",
+          "x": 2420,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "cq-citizens",
+          "patrolId": "cq-citizens",
+          "asset": "npc-cq-citizens",
+          "x": 3440,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-osmanthus-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "alpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-cq-osmanthus",
+          "x": 240,
+          "y": 64,
+          "scale": 0.68,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-cq-osmanthus",
+          "x": 3600,
+          "y": 64,
+          "scale": 0.68,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 226, 178, 0.05)",
+    "tintNight": "rgba(38, 44, 54, 0.12)",
+    "vignette": 0.14
+  }
+}

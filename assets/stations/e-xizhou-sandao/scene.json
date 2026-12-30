@@ -1,0 +1,238 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "04-xizhou",
+  "title": "三监之乱",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 370,
+    "height": 166,
+    "color": "rgba(218, 210, 196, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.44
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.40,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-sd-far-hills": "props/prop-sd-far-hills.png",
+    "prop-sd-midfar-realm": "props/prop-sd-midfar-realm.png",
+    "prop-sd-yin-altar": "props/prop-sd-yin-altar.png",
+    "prop-sd-zhou-temple": "props/prop-sd-zhou-temple.png",
+    "prop-sd-village-wall": "props/prop-sd-village-wall.png",
+    "prop-sd-fg-dust": "props/prop-sd-fg-dust.png"
+  },
+  "npcs": {
+    "npc-sd-three-guards": "npcs/npc-sd-three-guards.png",
+    "npc-sd-zhougong-duke": "npcs/npc-sd-zhougong-duke.png",
+    "npc-sd-chengwang": "npcs/npc-sd-chengwang.png",
+    "npc-sd-villagers": "npcs/npc-sd-villagers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 210, 196, 0)",
+      "midColor": "rgba(164, 152, 134, 0.22)",
+      "bottomColor": "rgba(97, 86, 72, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(210, 214, 218, 0.26)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-sd-far-hills",
+        "x": 500,
+        "y": 532,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-realm-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-sd-midfar-realm",
+          "x": 0,
+          "y": 562,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 64,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(42, 46, 54, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-sd-yin-altar",
+          "x": 410,
+          "y": 558,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-sd-zhou-temple",
+          "x": 1520,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 192, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-sd-village-wall",
+          "x": 3040,
+          "y": 558,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 186, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "sd-three-guards",
+          "patrolId": "sd-three-guards",
+          "asset": "npc-sd-three-guards",
+          "x": 960,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "sd-zhougong-duke",
+          "patrolId": "sd-zhougong-duke",
+          "asset": "npc-sd-zhougong-duke",
+          "x": 1900,
+          "y": 560,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "sd-chengwang",
+          "patrolId": "sd-chengwang",
+          "asset": "npc-sd-chengwang",
+          "x": 2340,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "sd-villagers",
+          "patrolId": "sd-villagers",
+          "asset": "npc-sd-villagers",
+          "x": 3440,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumn-branch",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "prop-sd-fg-dust",
+          "x": 3720,
+          "y": 736,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(182, 194, 210, 0.06)",
+    "tintNight": "rgba(30, 36, 48, 0.16)",
+    "vignette": 0.22
+  }
+}

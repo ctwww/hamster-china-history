@@ -1,0 +1,253 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "08-xihan",
+  "title": "七国之乱",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 366,
+    "height": 168,
+    "color": "rgba(218, 214, 198, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.44
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.38,
+      "speed": 0.48
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-qg-far-huaisi": "props/prop-qg-far-huaisi.png",
+    "prop-qg-midfar-campaign": "props/prop-qg-midfar-campaign.png",
+    "prop-qg-changan-hall": "props/prop-qg-changan-hall.png",
+    "prop-qg-sandbox-camp": "props/prop-qg-sandbox-camp.png",
+    "prop-qg-suiyang-wall": "props/prop-qg-suiyang-wall.png",
+    "fg-qg-spring-dust": "props/fg-qg-spring-dust.png"
+  },
+  "npcs": {
+    "npc-qg-chao-jingdi": "npcs/npc-qg-chao-jingdi.png",
+    "npc-qg-zhouyafu-staff": "npcs/npc-qg-zhouyafu-staff.png",
+    "npc-qg-liangwang": "npcs/npc-qg-liangwang.png",
+    "npc-qg-farmers-scouts": "npcs/npc-qg-farmers-scouts.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 212, 194, 0)",
+      "midColor": "rgba(156, 146, 126, 0.22)",
+      "bottomColor": "rgba(92, 86, 74, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(210, 218, 214, 0.26)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-qg-far-huaisi",
+        "x": 420,
+        "y": 498,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.40,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-campaign-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-qg-midfar-campaign",
+          "x": 0,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 88,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(54, 58, 62, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-qg-changan-hall",
+          "x": 380,
+          "y": 558,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-qg-sandbox-camp",
+          "x": 1450,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.35 },
+          "glow": {
+            "x": 96,
+            "y": -76,
+            "r": 122,
+            "color": "rgba(240, 206, 134, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-qg-suiyang-wall",
+          "x": 3065,
+          "y": 558,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "qg-chao-jingdi",
+          "patrolId": "qg-chao-jingdi",
+          "asset": "npc-qg-chao-jingdi",
+          "x": 830,
+          "y": 566,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "qg-zhouyafu-staff",
+          "patrolId": "qg-zhouyafu-staff",
+          "asset": "npc-qg-zhouyafu-staff",
+          "x": 1850,
+          "y": 566,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 28,
+            "y": -148,
+            "r": 92,
+            "color": "rgba(244, 212, 138, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "qg-liangwang",
+          "patrolId": "qg-liangwang",
+          "asset": "npc-qg-liangwang",
+          "x": 2685,
+          "y": 566,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "qg-farmers-scouts",
+          "patrolId": "qg-farmers-scouts",
+          "asset": "npc-qg-farmers-scouts",
+          "x": 3525,
+          "y": 570,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 140, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-spring-dust-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-qg-spring-dust",
+          "x": 180,
+          "y": 732,
+          "scale": 0.29,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "cool-morning",
+    "tint": "rgba(218, 224, 232, 0.06)",
+    "tintNight": "rgba(38, 46, 62, 0.16)",
+    "vignette": 0.20
+  }
+}

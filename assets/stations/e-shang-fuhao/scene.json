@@ -1,0 +1,254 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "03-shang",
+  "title": "妇好伐羌",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(238, 206, 156, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.56
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-fh-far-taihang": "props/prop-fh-far-taihang.png",
+    "prop-fh-midfar-road": "props/prop-fh-midfar-road.png",
+    "prop-fh-farewell-altar": "props/prop-fh-farewell-altar.png",
+    "prop-fh-chariot": "props/prop-fh-chariot.png",
+    "prop-fh-supply-slope": "props/prop-fh-supply-slope.png",
+    "fg-fh-banner": "props/fg-fh-banner.png"
+  },
+  "npcs": {
+    "npc-fh-wuding": "npcs/npc-fh-wuding.png",
+    "npc-fh-fuhao": "npcs/npc-fh-fuhao.png",
+    "npc-fh-soldiers": "npcs/npc-fh-soldiers.png",
+    "npc-fh-attendants": "npcs/npc-fh-attendants.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(222, 196, 158, 0)",
+      "midColor": "rgba(154, 124, 90, 0.22)",
+      "bottomColor": "rgba(92, 72, 48, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(232, 204, 166, 0.24)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-fh-far-taihang",
+        "x": 560,
+        "y": 530,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-fuhao-road",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-fh-midfar-road",
+          "x": 0,
+          "y": 562,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 88,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 34, 18, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-fh-farewell-altar",
+          "x": 430,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 225, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-fh-chariot",
+          "x": 1585,
+          "y": 556,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 245, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-fh-supply-slope",
+          "x": 3085,
+          "y": 556,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 255, "ry": 12, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "fh-wuding",
+          "patrolId": "fh-wuding",
+          "asset": "npc-fh-wuding",
+          "x": 915,
+          "y": 564,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 148, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "fh-fuhao",
+          "patrolId": "fh-fuhao",
+          "asset": "npc-fh-fuhao",
+          "x": 2015,
+          "y": 566,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 146, "ry": 10, "alpha": 0.38 },
+          "glow": {
+            "x": 78,
+            "y": -188,
+            "r": 96,
+            "color": "rgba(255, 214, 128, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "fh-soldiers",
+          "patrolId": "fh-soldiers",
+          "asset": "npc-fh-soldiers",
+          "x": 2490,
+          "y": 562,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.8,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 152, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "fh-attendants",
+          "patrolId": "fh-attendants",
+          "asset": "npc-fh-attendants",
+          "x": 3530,
+          "y": 562,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 144, "ry": 9, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-banner-frame",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-fh-banner",
+          "x": 115,
+          "y": 585,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "warm-dawn",
+      "strength": 0.32,
+      "multiply": "rgba(246, 212, 162, 0.05)",
+      "softLight": "rgba(255, 206, 134, 0.08)",
+      "screen": "rgba(255, 224, 174, 0.02)",
+      "vignette": "rgba(38, 28, 16, 0.16)",
+      "halationColor": "rgba(255, 214, 140, 1)",
+      "halationAlpha": 0.03
+    },
+    "tint": "rgba(255, 202, 134, 0.05)",
+    "tintNight": "rgba(46, 36, 26, 0.12)",
+    "vignette": 0.18
+  }
+}

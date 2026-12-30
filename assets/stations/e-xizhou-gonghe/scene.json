@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "04-xizhou",
+  "title": "周召共和",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(246, 228, 194, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.3
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-gh-far-zhongnan": "props/prop-gh-far-zhongnan.png",
+    "prop-gh-midfar-hall": "props/prop-gh-midfar-hall.png",
+    "prop-gh-chronicle-desk": "props/prop-gh-chronicle-desk.png",
+    "prop-gh-council-hall": "props/prop-gh-council-hall.png",
+    "prop-gh-fair-market": "props/prop-gh-fair-market.png",
+    "prop-gh-fg-plum": "props/prop-gh-fg-plum.png"
+  },
+  "npcs": {
+    "npc-gh-historian": "npcs/npc-gh-historian.png",
+    "npc-gh-zhou-zhao": "npcs/npc-gh-zhou-zhao.png",
+    "npc-gh-representatives": "npcs/npc-gh-representatives.png",
+    "npc-gh-marketfolk": "npcs/npc-gh-marketfolk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(236, 224, 200, 0)",
+      "midColor": "rgba(182, 168, 146, 0.2)",
+      "bottomColor": "rgba(116, 106, 92, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(244, 230, 204, 0.26)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-gh-far-zhongnan",
+        "x": 480,
+        "y": 508,
+        "scale": 0.54,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-hall-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-gh-midfar-hall",
+          "x": 0,
+          "y": 562,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 80,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 40, 32, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-gh-chronicle-desk",
+          "x": 490,
+          "y": 558,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 182, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-gh-council-hall",
+          "x": 1620,
+          "y": 556,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 250, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-gh-fair-market",
+          "x": 2940,
+          "y": 558,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 195, "ry": 10, "alpha": 0.33 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "gh-historian",
+          "patrolId": "gh-historian",
+          "asset": "npc-gh-historian",
+          "x": 890,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "gh-zhou-zhao",
+          "patrolId": "gh-zhou-zhao",
+          "asset": "npc-gh-zhou-zhao",
+          "x": 2060,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 0.95,
+          "bobFreq": 1.65,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "gh-representatives",
+          "patrolId": "gh-representatives",
+          "asset": "npc-gh-representatives",
+          "x": 2470,
+          "y": 560,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 0.95,
+          "bobFreq": 1.65,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "gh-marketfolk",
+          "patrolId": "gh-marketfolk",
+          "asset": "npc-gh-marketfolk",
+          "x": 3420,
+          "y": 560,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.75,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 132, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-plum-morning",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-gh-fg-plum",
+          "x": 3740,
+          "y": 736,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 178, 0.06)",
+    "tintNight": "rgba(36, 42, 54, 0.14)",
+    "vignette": 0.16
+  }
+}

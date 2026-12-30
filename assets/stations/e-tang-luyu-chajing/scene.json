@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "陆羽著茶经",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 374,
+    "height": 158,
+    "color": "rgba(232, 238, 226, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.46,
+      "speed": 0.34
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.24,
+      "density": 0.36,
+      "speed": 0.38
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-lycj-far-guzhu": "props/prop-lycj-far-guzhu.png",
+    "prop-lycj-midfar-tiaoxi": "props/prop-lycj-midfar-tiaoxi.png",
+    "prop-lycj-tea-baskets": "props/prop-lycj-tea-baskets.png",
+    "prop-lycj-stove-desk": "props/prop-lycj-stove-desk.png",
+    "prop-lycj-tea-stall": "props/prop-lycj-tea-stall.png",
+    "fg-lycj-tea-steam": "props/fg-lycj-tea-steam.png"
+  },
+  "npcs": {
+    "npc-lycj-pickers": "npcs/npc-lycj-pickers.png",
+    "npc-lycj-luyu": "npcs/npc-lycj-luyu.png",
+    "npc-lycj-yan-jiaoran": "npcs/npc-lycj-yan-jiaoran.png",
+    "npc-lycj-teahouse": "npcs/npc-lycj-teahouse.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 228, 214, 0)",
+      "midColor": "rgba(138, 158, 134, 0.20)",
+      "bottomColor": "rgba(74, 88, 72, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(222, 234, 226, 0.24)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-lycj-far-guzhu",
+        "x": 640,
+        "y": 514,
+        "scale": 0.72,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-tiaoxi-panorama",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-lycj-midfar-tiaoxi",
+          "x": 0,
+          "y": 566,
+          "scale": 0.58,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(44, 64, 52, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-lycj-tea-baskets",
+          "x": 455,
+          "y": 564,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 152, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-lycj-stove-desk",
+          "x": 2030,
+          "y": 564,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": -92,
+            "y": -64,
+            "r": 88,
+            "color": "rgba(236, 152, 82, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "asset": "prop-lycj-tea-stall",
+          "x": 3145,
+          "y": 564,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 154, "ry": 10, "alpha": 0.34 },
+          "glow": {
+            "x": -24,
+            "y": -70,
+            "r": 72,
+            "color": "rgba(238, 166, 98, 0.18)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "lycj-pickers",
+          "patrolId": "lycj-pickers",
+          "asset": "npc-lycj-pickers",
+          "x": 820,
+          "y": 566,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "lycj-luyu",
+          "patrolId": "lycj-luyu",
+          "asset": "npc-lycj-luyu",
+          "x": 1720,
+          "y": 566,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.4,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 58, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 54,
+            "y": -88,
+            "r": 84,
+            "color": "rgba(240, 232, 206, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "lycj-yan-jiaoran",
+          "patrolId": "lycj-yan-jiaoran",
+          "asset": "npc-lycj-yan-jiaoran",
+          "x": 2425,
+          "y": 566,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "lycj-teahouse",
+          "patrolId": "lycj-teahouse",
+          "asset": "npc-lycj-teahouse",
+          "x": 3390,
+          "y": 566,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-tea-steam-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-lycj-tea-steam",
+          "x": -140,
+          "y": 716,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-lycj-tea-steam",
+          "x": 3420,
+          "y": 716,
+          "scale": 0.34,
+          "flipX": true,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(192, 222, 206, 0.05)",
+    "tintNight": "rgba(38, 48, 52, 0.14)",
+    "vignette": 0.16
+  }
+}

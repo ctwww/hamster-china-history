@@ -1,0 +1,278 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "屈原投江",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "boardwalk-river",
+  "horizonMist": {
+    "y": 368,
+    "height": 158,
+    "color": "rgba(186, 208, 212, 0.28)"
+  },
+  "waterStrip": {
+    "y": 522,
+    "height": 42,
+    "topColor": "rgba(104, 128, 139, 0.08)",
+    "midColor": "rgba(77, 114, 100, 0.34)",
+    "bottomColor": "rgba(54, 82, 86, 0.52)",
+    "shimmerColor": "rgba(220, 234, 232, 0.38)",
+    "rippleColor": "rgba(182, 206, 204, 0.26)",
+    "alpha": 0.72,
+    "density": 1.08,
+    "parallax": 0.94
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.36,
+      "density": 0.52,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-qy-far-miluo": "props/prop-qy-far-miluo.png",
+    "prop-qy-midfar-river": "props/prop-qy-midfar-river.png",
+    "prop-qy-river-bank": "props/prop-qy-river-bank.png",
+    "prop-qy-quyuan-terrace": "props/prop-qy-quyuan-terrace.png",
+    "prop-qy-fishing-boat": "props/prop-qy-fishing-boat.png",
+    "prop-qy-river-pavilion": "props/prop-qy-river-pavilion.png",
+    "fg-qy-reeds-mist": "props/fg-qy-reeds-mist.png"
+  },
+  "npcs": {
+    "npc-qy-villagers": "npcs/npc-qy-villagers.png",
+    "npc-qy-quyuan": "npcs/npc-qy-quyuan.png",
+    "npc-qy-fisherman": "npcs/npc-qy-fisherman.png",
+    "npc-qy-scholars": "npcs/npc-qy-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(182, 206, 208, 0)",
+      "midColor": "rgba(104, 128, 132, 0.20)",
+      "bottomColor": "rgba(54, 72, 78, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(188, 208, 214, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-qy-far-miluo",
+        "x": 640,
+        "y": 508,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-miluo-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-qy-midfar-river",
+          "x": 0,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(44, 62, 68, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-qy-river-bank",
+          "x": 420,
+          "y": 556,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 124, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-qy-quyuan-terrace",
+          "x": 1520,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 160, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-qy-fishing-boat",
+          "x": 2360,
+          "y": 562,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 16,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 38,
+            "y": -78,
+            "r": 96,
+            "color": "rgba(218, 176, 134, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-qy-river-pavilion",
+          "x": 3440,
+          "y": 558,
+          "scale": 0.415,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 190, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "qy-villagers",
+          "patrolId": "qy-villagers",
+          "asset": "npc-qy-villagers",
+          "x": 840,
+          "y": 560,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.5,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "qy-quyuan",
+          "patrolId": "qy-quyuan",
+          "asset": "npc-qy-quyuan",
+          "x": 1800,
+          "y": 560,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 18,
+            "y": -148,
+            "r": 118,
+            "color": "rgba(232, 224, 198, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "qy-fisherman",
+          "patrolId": "qy-fisherman",
+          "asset": "npc-qy-fisherman",
+          "x": 2205,
+          "y": 545,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 70, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "qy-scholars",
+          "patrolId": "qy-scholars",
+          "asset": "npc-qy-scholars",
+          "x": 3040,
+          "y": 560,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-reeds-mist",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-qy-reeds-mist",
+          "x": 90,
+          "y": 495,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "celadon-mist",
+      "strength": 0.44,
+      "multiply": "rgba(186, 204, 210, 0.07)",
+      "softLight": "rgba(172, 196, 202, 0.12)",
+      "screen": "rgba(236, 232, 220, 0.03)",
+      "vignette": "rgba(26, 36, 42, 0.16)",
+      "halationColor": "rgba(232, 224, 198, 1)",
+      "halationAlpha": 0.035
+    },
+    "tint": "rgba(188, 208, 214, 0.04)",
+    "tintNight": "rgba(32, 42, 48, 0.14)",
+    "vignette": 0.16
+  }
+}

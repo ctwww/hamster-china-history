@@ -1,0 +1,305 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "庆历新政",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 360,
+    "height": 162,
+    "color": "rgba(182, 202, 220, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.30
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.30,
+      "speed": 0.38
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-qlx-far-bianjing-dongting": "props/prop-qlx-far-bianjing-dongting.png",
+    "prop-qlx-midfar-qingli": "props/prop-qlx-midfar-qingli.png",
+    "prop-qlx-prefecture-school": "props/prop-qlx-prefecture-school.png",
+    "prop-qlx-zhengshitang-hall": "props/prop-qlx-zhengshitang-hall.png",
+    "prop-qlx-yueyang-pavilion": "props/prop-qlx-yueyang-pavilion.png",
+    "fg-qlx-autumn-lantern": "props/fg-qlx-autumn-lantern.png"
+  },
+  "npcs": {
+    "npc-qlx-students": "npcs/npc-qlx-students.png",
+    "npc-qlx-fanzhongyan-fubi": "npcs/npc-qlx-fanzhongyan-fubi.png",
+    "npc-qlx-renzong-ouyang": "npcs/npc-qlx-renzong-ouyang.png",
+    "npc-qlx-tengzijing": "npcs/npc-qlx-tengzijing.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(176, 198, 214, 0)",
+      "midColor": "rgba(96, 114, 132, 0.22)",
+      "bottomColor": "rgba(38, 48, 62, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(176, 200, 218, 0.24)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-qlx-far-bianjing-dongting",
+        "x": 640,
+        "y": 516,
+        "scale": 0.72,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-qingli-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.82,
+      "depthTint": "rgba(22, 32, 48, 0.14)",
+      "items": [
+        {
+          "asset": "prop-qlx-midfar-qingli",
+          "x": 0,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(24, 34, 48, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-qlx-prefecture-school",
+          "x": 560,
+          "y": 558,
+          "scale": 0.325,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 168, "ry": 10, "alpha": 0.34 },
+          "glow": {
+            "x": -44,
+            "y": -58,
+            "r": 74,
+            "color": "rgba(246, 198, 108, 0.30)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "asset": "prop-qlx-zhengshitang-hall",
+          "x": 1945,
+          "y": 558,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 178, "ry": 11, "alpha": 0.36 },
+          "glow": [
+            {
+              "x": 70,
+              "y": -65,
+              "r": 98,
+              "color": "rgba(248, 194, 96, 0.32)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.4
+            },
+            {
+              "x": 94,
+              "y": -65,
+              "r": 74,
+              "color": "rgba(255, 214, 128, 0.24)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.8
+            }
+          ]
+        },
+        {
+          "asset": "prop-qlx-yueyang-pavilion",
+          "x": 3510,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 218, "ry": 10, "alpha": 0.32 },
+          "glow": {
+            "x": -176,
+            "y": -48,
+            "r": 72,
+            "color": "rgba(248, 190, 92, 0.32)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "qlx-students",
+          "patrolId": "qlx-students",
+          "asset": "npc-qlx-students",
+          "x": 875,
+          "y": 562,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.4,
+          "driftRange": 7,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 18,
+            "y": -118,
+            "r": 82,
+            "color": "rgba(248, 206, 120, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "qlx-fanzhongyan-fubi",
+          "patrolId": "qlx-fanzhongyan-fubi",
+          "asset": "npc-qlx-fanzhongyan-fubi",
+          "x": 1625,
+          "y": 562,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 22,
+            "y": -134,
+            "r": 98,
+            "color": "rgba(255, 214, 134, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "qlx-renzong-ouyang",
+          "patrolId": "qlx-renzong-ouyang",
+          "asset": "npc-qlx-renzong-ouyang",
+          "x": 2305,
+          "y": 562,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -48,
+            "y": -128,
+            "r": 86,
+            "color": "rgba(255, 212, 132, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "qlx-tengzijing",
+          "patrolId": "qlx-tengzijing",
+          "asset": "npc-qlx-tengzijing",
+          "x": 3105,
+          "y": 562,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.4,
+          "driftRange": 7,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumn-lantern-frame",
+      "zOrder": "foreground",
+      "parallax": 1.12,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-qlx-autumn-lantern",
+          "x": 128,
+          "y": 88,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "cool-morning",
+      "strength": 0.36,
+      "multiply": "rgba(24, 36, 54, 0.06)",
+      "softLight": "rgba(248, 210, 148, 0.08)",
+      "screen": "rgba(218, 232, 244, 0.03)",
+      "vignette": "rgba(18, 24, 38, 0.20)",
+      "halationColor": "rgba(246, 198, 114, 1)",
+      "halationAlpha": 0.04
+    },
+    "tint": "rgba(220, 234, 246, 0.025)",
+    "tintNight": "rgba(22, 30, 46, 0.18)",
+    "vignette": 0.18
+  }
+}

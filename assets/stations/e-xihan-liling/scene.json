@@ -1,0 +1,256 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "08-xihan",
+  "title": "李陵之祸",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 172,
+    "color": "rgba(74, 88, 102, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.46,
+      "speed": 0.48
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.42,
+      "density": 0.40,
+      "speed": 0.58
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ll-far-clouds": "props/prop-ll-far-clouds.png",
+    "prop-ll-midfar-court": "props/prop-ll-midfar-court.png",
+    "prop-ll-junji-carts": "props/prop-ll-junji-carts.png",
+    "prop-ll-weiyang-throne": "props/prop-ll-weiyang-throne.png",
+    "prop-ll-archive-study": "props/prop-ll-archive-study.png",
+    "fg-ll-court-mist": "props/fg-ll-court-mist.png"
+  },
+  "npcs": {
+    "npc-ll-liling-troops": "npcs/npc-ll-liling-troops.png",
+    "npc-ll-court-ministers": "npcs/npc-ll-court-ministers.png",
+    "npc-ll-simaqian-wudi": "npcs/npc-ll-simaqian-wudi.png",
+    "npc-ll-study-keepers": "npcs/npc-ll-study-keepers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(66, 78, 90, 0)",
+      "midColor": "rgba(54, 62, 72, 0.24)",
+      "bottomColor": "rgba(32, 38, 46, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.30,
+    "mistColor": "rgba(82, 96, 110, 0.28)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-ll-far-clouds",
+        "x": 0,
+        "y": 528,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-court-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.66,
+      "items": [
+        {
+          "asset": "prop-ll-midfar-court",
+          "x": 160,
+          "y": 558,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 48, 58, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "ll-junji-carts",
+          "asset": "prop-ll-junji-carts",
+          "x": 440,
+          "y": 556,
+          "scale": 0.375,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 188, "ry": 10, "alpha": 0.36 }
+        },
+        {
+          "id": "ll-weiyang-throne",
+          "asset": "prop-ll-weiyang-throne",
+          "x": 2300,
+          "y": 556,
+          "scale": 0.345,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 190, "ry": 12, "alpha": 0.38 }
+        },
+        {
+          "id": "ll-archive-study",
+          "asset": "prop-ll-archive-study",
+          "x": 3060,
+          "y": 556,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 155, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -64,
+            "y": -60,
+            "r": 100,
+            "color": "rgba(227, 162, 76, 0.38)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ll-liling-troops",
+          "patrolId": "ll-liling-troops",
+          "asset": "npc-ll-liling-troops",
+          "x": 920,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ll-court-ministers",
+          "patrolId": "ll-court-ministers",
+          "asset": "npc-ll-court-ministers",
+          "x": 1620,
+          "y": 560,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ll-simaqian-wudi",
+          "patrolId": "ll-simaqian-wudi",
+          "asset": "npc-ll-simaqian-wudi",
+          "x": 2300,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.7,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 130, "ry": 9, "alpha": 0.40 }
+        },
+        {
+          "id": "ll-study-keepers",
+          "patrolId": "ll-study-keepers",
+          "asset": "npc-ll-study-keepers",
+          "x": 3440,
+          "y": 560,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-court-mist-frame",
+      "zOrder": "foreground",
+      "parallax": 1.16,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-ll-court-mist",
+          "x": 200,
+          "y": 728,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-ll-court-mist",
+          "x": 3660,
+          "y": 734,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(96, 118, 138, 0.06)",
+    "tintNight": "rgba(22, 28, 38, 0.16)",
+    "vignette": 0.22
+  }
+}

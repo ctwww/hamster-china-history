@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "太原起兵",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(247, 212, 152, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.42,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-tyq-far-jinyang": "props/prop-tyq-far-jinyang.png",
+    "prop-tyq-midfar-guanzhong": "props/prop-tyq-midfar-guanzhong.png",
+    "prop-tyq-jinyang-gate": "props/prop-tyq-jinyang-gate.png",
+    "prop-tyq-western-road": "props/prop-tyq-western-road.png",
+    "prop-tyq-yongfeng-granary": "props/prop-tyq-yongfeng-granary.png",
+    "fg-tyq-sunrise": "props/fg-tyq-sunrise.png"
+  },
+  "npcs": {
+    "npc-tyq-liyuan": "npcs/npc-tyq-liyuan.png",
+    "npc-tyq-lishimin": "npcs/npc-tyq-lishimin.png",
+    "npc-tyq-pingyang": "npcs/npc-tyq-pingyang.png",
+    "npc-tyq-elders": "npcs/npc-tyq-elders.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(235, 206, 158, 0)",
+      "midColor": "rgba(184, 152, 110, 0.20)",
+      "bottomColor": "rgba(116, 94, 68, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(244, 218, 174, 0.22)",
+    "mistTop": 342,
+    "items": [
+      {
+        "asset": "prop-tyq-far-jinyang",
+        "x": 640,
+        "y": 510,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-guanzhong-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-tyq-midfar-guanzhong",
+          "x": 0,
+          "y": 552,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(96, 68, 36, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-tyq-jinyang-gate",
+          "x": 460,
+          "y": 558,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-tyq-western-road",
+          "x": 1380,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-tyq-yongfeng-granary",
+          "x": 3040,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "tyq-liyuan",
+          "patrolId": "tyq-liyuan",
+          "asset": "npc-tyq-liyuan",
+          "x": 920,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "tyq-lishimin",
+          "patrolId": "tyq-lishimin",
+          "asset": "npc-tyq-lishimin",
+          "x": 1760,
+          "y": 564,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 5.5,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 9, "alpha": 0.36 },
+          "glow": {
+            "x": 12,
+            "y": -148,
+            "r": 96,
+            "color": "rgba(255, 224, 148, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "tyq-pingyang",
+          "patrolId": "tyq-pingyang",
+          "asset": "npc-tyq-pingyang",
+          "x": 2540,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -18,
+            "y": -152,
+            "r": 88,
+            "color": "rgba(255, 212, 136, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "tyq-elders",
+          "patrolId": "tyq-elders",
+          "asset": "npc-tyq-elders",
+          "x": 3460,
+          "y": 564,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-sunrise-frame",
+      "zOrder": "foreground",
+      "parallax": 1.05,
+      "depthAlpha": 0.78,
+      "items": [
+        {
+          "asset": "fg-tyq-sunrise",
+          "x": 120,
+          "y": 525,
+          "scale": 0.46,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 162, 0.06)",
+    "tintNight": "rgba(38, 36, 48, 0.12)",
+    "vignette": 0.16
+  }
+}

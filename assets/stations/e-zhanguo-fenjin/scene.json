@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "三家分晋",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 372,
+    "height": 154,
+    "color": "rgba(220, 210, 194, 0.25)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.36
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-fj-far-taihang": "props/prop-fj-far-taihang.png",
+    "prop-fj-midfar-sanjin": "props/prop-fj-midfar-sanjin.png",
+    "prop-fj-jinyang-wall": "props/prop-fj-jinyang-wall.png",
+    "prop-fj-zhou-temple": "props/prop-fj-zhou-temple.png",
+    "prop-fj-coin-table": "props/prop-fj-coin-table.png",
+    "prop-fj-coin-workshop": "props/prop-fj-coin-workshop.png",
+    "prop-fj-fg-autumn": "props/prop-fj-fg-autumn.png"
+  },
+  "npcs": {
+    "npc-fj-jinyang-allies": "npcs/npc-fj-jinyang-allies.png",
+    "npc-fj-zhou-envoy": "npcs/npc-fj-zhou-envoy.png",
+    "npc-fj-three-marquis": "npcs/npc-fj-three-marquis.png",
+    "npc-fj-craftsmen": "npcs/npc-fj-craftsmen.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(210, 202, 188, 0)",
+      "midColor": "rgba(150, 142, 128, 0.22)",
+      "bottomColor": "rgba(88, 80, 70, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(196, 206, 212, 0.22)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-fj-far-taihang",
+        "x": 620,
+        "y": 536,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.76,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-sanjin-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-fj-midfar-sanjin",
+          "x": 0,
+          "y": 560,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 92,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 54, 44, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-fj-jinyang-wall",
+          "x": 410,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 210, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-fj-zhou-temple",
+          "x": 1495,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 224, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 14,
+            "y": -76,
+            "r": 124,
+            "color": "rgba(255, 218, 138, 0.25)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "asset": "prop-fj-coin-table",
+          "x": 2885,
+          "y": 558,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "edgeFeather": 16,
+          "shadow": { "rx": 152, "ry": 10, "alpha": 0.34 },
+          "glow": {
+            "x": -12,
+            "y": -78,
+            "r": 88,
+            "color": "rgba(255, 224, 154, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "asset": "prop-fj-coin-workshop",
+          "x": 3560,
+          "y": 556,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 218, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -82,
+            "y": -52,
+            "r": 80,
+            "color": "rgba(255, 148, 72, 0.28)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "fj-jinyang-allies",
+          "patrolId": "fj-jinyang-allies",
+          "asset": "npc-fj-jinyang-allies",
+          "x": 890,
+          "y": 562,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 168, "ry": 9, "alpha": 0.36 },
+          "glow": {
+            "x": -2,
+            "y": -146,
+            "r": 68,
+            "color": "rgba(255, 212, 146, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "fj-zhou-envoy",
+          "patrolId": "fj-zhou-envoy",
+          "asset": "npc-fj-zhou-envoy",
+          "x": 1835,
+          "y": 562,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 9, "alpha": 0.36 },
+          "glow": {
+            "x": 22,
+            "y": -144,
+            "r": 92,
+            "color": "rgba(255, 218, 132, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "fj-three-marquis",
+          "patrolId": "fj-three-marquis",
+          "asset": "npc-fj-three-marquis",
+          "x": 2370,
+          "y": 562,
+          "scale": 0.278,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 166, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "fj-craftsmen",
+          "patrolId": "fj-craftsmen",
+          "asset": "npc-fj-craftsmen",
+          "x": 3185,
+          "y": 562,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.4,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 142, "ry": 9, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumn-frame",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-fj-fg-autumn",
+          "x": 3720,
+          "y": 590,
+          "anchorX": 0.5,
+          "anchorY": 1.0,
+          "scale": 0.34,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "warm-dawn",
+      "strength": 0.28,
+      "multiply": "rgba(232, 210, 174, 0.05)",
+      "softLight": "rgba(255, 206, 134, 0.08)",
+      "screen": "rgba(255, 224, 174, 0.02)",
+      "vignette": "rgba(32, 30, 28, 0.18)",
+      "halationColor": "rgba(255, 216, 146, 1)",
+      "halationAlpha": 0.03
+    },
+    "tint": "rgba(248, 204, 138, 0.04)",
+    "tintNight": "rgba(34, 42, 54, 0.14)",
+    "vignette": 0.18
+  }
+}

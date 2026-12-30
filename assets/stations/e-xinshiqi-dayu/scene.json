@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "01-xinshiqi",
+  "title": "大禹治水",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 374,
+    "height": 158,
+    "color": "rgba(232, 214, 178, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.45,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-dy-far-hills": "props/prop-dy-far-hills.png",
+    "prop-dy-midfar-hills": "props/prop-dy-midfar-hills.png",
+    "prop-dy-village-hut": "props/prop-dy-village-hut.png",
+    "prop-dy-longmen-gorge": "props/prop-dy-longmen-gorge.png",
+    "prop-dy-canal-bank": "props/prop-dy-canal-bank.png"
+  },
+  "npcs": {
+    "npc-dy-tushan": "npcs/npc-dy-tushan.png",
+    "npc-dy-dayu": "npcs/npc-dy-dayu.png",
+    "npc-dy-workers-villagers": "npcs/npc-dy-workers-villagers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 494,
+      "height": 66,
+      "topColor": "rgba(232, 212, 174, 0)",
+      "midColor": "rgba(186, 162, 122, 0.20)",
+      "bottomColor": "rgba(112, 92, 66, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.18,
+    "mistColor": "rgba(218, 212, 194, 0.22)",
+    "mistTop": 366,
+    "items": [
+      {
+        "asset": "prop-dy-far-hills",
+        "x": 640,
+        "y": 518,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yellow-river-valley",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-dy-midfar-hills",
+          "x": 0,
+          "y": 560,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(68, 52, 34, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-dy-village-hut",
+          "x": 520,
+          "y": 556,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "shadow": { "rx": 220, "ry": 13, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-dy-longmen-gorge",
+          "x": 1640,
+          "y": 556,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "shadow": { "rx": 260, "ry": 14, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-dy-canal-bank",
+          "x": 3380,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 34,
+          "shadow": { "rx": 240, "ry": 13, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "dy-tushan",
+          "patrolId": "dy-tushan",
+          "asset": "npc-dy-tushan",
+          "x": 920,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.9,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 72, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "dy-dayu",
+          "patrolId": "dy-dayu",
+          "asset": "npc-dy-dayu",
+          "x": 2180,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 5,
+          "driftRange": 12,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "dy-workers-villagers",
+          "patrolId": "dy-workers-villagers",
+          "asset": "npc-dy-workers-villagers",
+          "x": 2840,
+          "y": 560,
+          "scale": 0.425,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.5,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 145, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 166, 0.05)",
+    "tintNight": "rgba(38, 34, 46, 0.14)",
+    "vignette": 0.16
+  }
+}

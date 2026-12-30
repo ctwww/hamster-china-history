@@ -1,0 +1,255 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "07-qin",
+  "title": "焚书坑儒",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(92, 86, 108, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.42,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-fsk-far-xianyang": "props/prop-fsk-far-xianyang.png",
+    "prop-fsk-midfar-palace": "props/prop-fsk-midfar-palace.png",
+    "prop-fsk-luwall-desk": "props/prop-fsk-luwall-desk.png",
+    "prop-fsk-collection-table": "props/prop-fsk-collection-table.png",
+    "prop-fsk-qin-hall": "props/prop-fsk-qin-hall.png",
+    "fg-fsk-lamp-smoke": "props/fg-fsk-lamp-smoke.png"
+  },
+  "npcs": {
+    "npc-fsk-luwall-scholars": "npcs/npc-fsk-luwall-scholars.png",
+    "npc-fsk-students-clerks": "npcs/npc-fsk-students-clerks.png",
+    "npc-fsk-lisi-chunyuyue": "npcs/npc-fsk-lisi-chunyuyue.png",
+    "npc-fsk-qin-fusu": "npcs/npc-fsk-qin-fusu.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(72, 68, 86, 0)",
+      "midColor": "rgba(86, 80, 92, 0.22)",
+      "bottomColor": "rgba(46, 42, 50, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(116, 102, 126, 0.24)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-fsk-far-xianyang",
+        "x": 640,
+        "y": 540,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-xianyang-qufu",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-fsk-midfar-palace",
+          "x": 0,
+          "y": 566,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 34, 48, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-fsk-luwall-desk",
+          "x": 500,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": -112,
+            "y": -108,
+            "r": 135,
+            "color": "rgba(232, 166, 76, 0.34)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "asset": "prop-fsk-collection-table",
+          "x": 1550,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 180, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-fsk-qin-hall",
+          "x": 3200,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 12, "alpha": 0.40 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "fsk-luwall-scholars",
+          "patrolId": "fsk-luwall-scholars",
+          "asset": "npc-fsk-luwall-scholars",
+          "x": 860,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": 58,
+            "y": -108,
+            "r": 88,
+            "color": "rgba(232, 166, 76, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "fsk-students-clerks",
+          "patrolId": "fsk-students-clerks",
+          "asset": "npc-fsk-students-clerks",
+          "x": 1850,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.40 }
+        },
+        {
+          "id": "fsk-lisi-chunyuyue",
+          "patrolId": "fsk-lisi-chunyuyue",
+          "asset": "npc-fsk-lisi-chunyuyue",
+          "x": 2780,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 8, "alpha": 0.40 }
+        },
+        {
+          "id": "fsk-qin-fusu",
+          "patrolId": "fsk-qin-fusu",
+          "asset": "npc-fsk-qin-fusu",
+          "x": 3530,
+          "y": 564,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.5,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.42 }
+        }
+      ]
+    },
+    {
+      "id": "fg-lamp-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-fsk-lamp-smoke",
+          "x": 155,
+          "y": 724,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "shadow": false,
+          "glow": {
+            "x": -52,
+            "y": -48,
+            "r": 110,
+            "color": "rgba(232, 166, 76, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.8
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "dusk",
+    "tint": "rgba(62, 56, 78, 0.07)",
+    "tintNight": "rgba(26, 24, 36, 0.16)",
+    "vignette": 0.22
+  }
+}

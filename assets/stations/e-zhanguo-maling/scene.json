@@ -1,0 +1,264 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "马陵之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 344,
+    "height": 184,
+    "color": "rgba(42, 54, 78, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.45,
+      "speed": 0.40
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.28,
+      "density": 0.32,
+      "speed": 0.52
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ml-far-valley": "props/prop-ml-far-valley.png",
+    "prop-ml-midfar-maling": "props/prop-ml-midfar-maling.png",
+    "prop-ml-crossbow-nest": "props/prop-ml-crossbow-nest.png",
+    "prop-ml-peeled-tree": "props/prop-ml-peeled-tree.png",
+    "prop-ml-cooking-pits": "props/prop-ml-cooking-pits.png",
+    "fg-ml-night-sparks": "props/fg-ml-night-sparks.png"
+  },
+  "npcs": {
+    "npc-ml-qi-archers": "npcs/npc-ml-qi-archers.png",
+    "npc-ml-sunbin-tianji": "npcs/npc-ml-sunbin-tianji.png",
+    "npc-ml-pangjuan": "npcs/npc-ml-pangjuan.png",
+    "npc-ml-wei-rear": "npcs/npc-ml-wei-rear.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 68,
+      "topColor": "rgba(28, 38, 56, 0)",
+      "midColor": "rgba(38, 48, 68, 0.24)",
+      "bottomColor": "rgba(24, 30, 42, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(44, 56, 80, 0.28)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-ml-far-valley",
+        "x": 540,
+        "y": 518,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.52,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-maling-gorge",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-ml-midfar-maling",
+          "x": 0,
+          "y": 562,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(20, 28, 44, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "ml-crossbow-nest",
+          "asset": "prop-ml-crossbow-nest",
+          "x": 420,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 188, "ry": 10, "alpha": 0.40 }
+        },
+        {
+          "id": "ml-peeled-tree",
+          "asset": "prop-ml-peeled-tree",
+          "x": 2440,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.44 },
+          "glow": {
+            "x": 36,
+            "y": -185,
+            "r": 165,
+            "color": "rgba(255, 166, 72, 0.30)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.1
+          }
+        },
+        {
+          "id": "ml-cooking-pits",
+          "asset": "prop-ml-cooking-pits",
+          "x": 3260,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 208, "ry": 9, "alpha": 0.40 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ml-qi-archers",
+          "patrolId": "ml-qi-archers",
+          "asset": "npc-ml-qi-archers",
+          "x": 900,
+          "y": 560,
+          "scale": 0.278,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.8,
+          "driftSpeed": 2,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.42 }
+        },
+        {
+          "id": "ml-sunbin-tianji",
+          "patrolId": "ml-sunbin-tianji",
+          "asset": "npc-ml-sunbin-tianji",
+          "x": 1700,
+          "y": 560,
+          "scale": 0.346,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 144, "ry": 9, "alpha": 0.42 }
+        },
+        {
+          "id": "ml-pangjuan",
+          "patrolId": "ml-pangjuan",
+          "asset": "npc-ml-pangjuan",
+          "x": 2770,
+          "y": 560,
+          "scale": 0.326,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.4,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.44 },
+          "glow": {
+            "x": -82,
+            "y": -248,
+            "r": 160,
+            "color": "rgba(255, 164, 68, 0.36)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 3.6
+          }
+        },
+        {
+          "id": "ml-wei-rear",
+          "patrolId": "ml-wei-rear",
+          "asset": "npc-ml-wei-rear",
+          "x": 3650,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.40 }
+        }
+      ]
+    },
+    {
+      "id": "fg-night-sparks-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-ml-night-sparks",
+          "x": 140,
+          "y": 742,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-ml-night-sparks",
+          "x": 3760,
+          "y": 742,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(26, 38, 60, 0.08)",
+    "tintNight": "rgba(18, 28, 46, 0.22)",
+    "vignette": 0.26
+  }
+}

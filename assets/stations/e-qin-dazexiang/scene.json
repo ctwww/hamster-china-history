@@ -1,0 +1,243 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "07-qin",
+  "title": "大泽乡起义",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 340,
+    "height": 176,
+    "color": "rgba(44, 58, 84, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.58,
+      "speed": 0.85
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.56,
+      "density": 0.64,
+      "speed": 0.82
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-dzx-far-marsh": "props/prop-dzx-far-marsh.png",
+    "prop-dzx-midfar-camp": "props/prop-dzx-midfar-camp.png",
+    "prop-dzx-broken-road": "props/prop-dzx-broken-road.png",
+    "prop-dzx-temple-fire": "props/prop-dzx-temple-fire.png",
+    "prop-dzx-post-pavilion": "props/prop-dzx-post-pavilion.png"
+  },
+  "npcs": {
+    "npc-dzx-conscripts": "npcs/npc-dzx-conscripts.png",
+    "npc-dzx-chen-wu": "npcs/npc-dzx-chen-wu.png",
+    "npc-dzx-qin-officers": "npcs/npc-dzx-qin-officers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(68, 62, 64, 0)",
+      "midColor": "rgba(92, 86, 82, 0.22)",
+      "bottomColor": "rgba(46, 42, 44, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(42, 56, 78, 0.30)",
+    "mistTop": 334,
+    "items": [
+      {
+        "asset": "prop-dzx-far-marsh",
+        "x": 520,
+        "y": 468,
+        "scale": 0.30,
+        "anchorY": 1.0,
+        "alpha": 0.82,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-dazexiang-camp",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-dzx-midfar-camp",
+          "x": 0,
+          "y": 560,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(26, 34, 52, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "dzx-broken-road",
+          "asset": "prop-dzx-broken-road",
+          "x": 420,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 228, "ry": 12, "alpha": 0.40 }
+        },
+        {
+          "id": "dzx-temple-fire",
+          "asset": "prop-dzx-temple-fire",
+          "x": 1660,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 248, "ry": 12, "alpha": 0.42 },
+          "glow": {
+            "x": 162,
+            "y": -62,
+            "r": 225,
+            "color": "rgba(255, 148, 56, 0.46)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 3.6
+          }
+        },
+        {
+          "id": "dzx-post-pavilion",
+          "asset": "prop-dzx-post-pavilion",
+          "x": 3450,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 208, "ry": 11, "alpha": 0.40 },
+          "glow": {
+            "x": 0,
+            "y": -196,
+            "r": 135,
+            "color": "rgba(255, 194, 102, 0.36)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "dzx-conscripts",
+          "patrolId": "dzx-conscripts",
+          "asset": "npc-dzx-conscripts",
+          "x": 960,
+          "y": 560,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 6,
+          "driftRange": 12,
+          "pauseSec": 2.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 158, "ry": 9, "alpha": 0.42 },
+          "glow": {
+            "x": -162,
+            "y": -192,
+            "r": 98,
+            "color": "rgba(255, 168, 72, 0.38)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 4.0
+          }
+        },
+        {
+          "id": "dzx-chen-wu",
+          "patrolId": "dzx-chen-wu",
+          "asset": "npc-dzx-chen-wu",
+          "x": 2210,
+          "y": 560,
+          "scale": 0.355,
+          "anchorY": 1.0,
+          "bobAmp": 1.7,
+          "bobFreq": 2.7,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 170, "ry": 9, "alpha": 0.44 },
+          "glow": {
+            "x": 152,
+            "y": -168,
+            "r": 128,
+            "color": "rgba(255, 162, 66, 0.44)",
+            "pulseAmp": 0.20,
+            "pulseFreq": 3.8
+          }
+        },
+        {
+          "id": "dzx-qin-officers",
+          "patrolId": "dzx-qin-officers",
+          "asset": "npc-dzx-qin-officers",
+          "x": 2940,
+          "y": 560,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.4,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 9, "alpha": 0.42 },
+          "glow": {
+            "x": 16,
+            "y": -120,
+            "r": 94,
+            "color": "rgba(255, 198, 108, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.8
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(42, 58, 86, 0.06)",
+    "tintNight": "rgba(24, 32, 48, 0.16)",
+    "vignette": 0.22
+  }
+}

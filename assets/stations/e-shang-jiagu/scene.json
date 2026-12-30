@@ -1,0 +1,273 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "03-shang",
+  "title": "殷墟刻甲骨",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 376,
+    "height": 154,
+    "color": "rgba(196, 152, 108, 0.18)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.44,
+      "speed": 0.36
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.42,
+      "density": 0.46,
+      "speed": 0.58
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jg-far-huanriver": "props/prop-jg-far-huanriver.png",
+    "prop-jg-midfar-temple": "props/prop-jg-midfar-temple.png",
+    "prop-jg-study-desk": "props/prop-jg-study-desk.png",
+    "prop-jg-divine-table": "props/prop-jg-divine-table.png",
+    "prop-jg-yh127-pit": "props/prop-jg-yh127-pit.png"
+  },
+  "npcs": {
+    "npc-jg-apprentice": "npcs/npc-jg-apprentice.png",
+    "npc-jg-diviners": "npcs/npc-jg-diviners.png",
+    "npc-jg-wuding": "npcs/npc-jg-wuding.png",
+    "npc-jg-archivists": "npcs/npc-jg-archivists.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 62,
+      "topColor": "rgba(186, 150, 112, 0)",
+      "midColor": "rgba(116, 92, 68, 0.24)",
+      "bottomColor": "rgba(66, 52, 38, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(130, 152, 178, 0.20)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-jg-far-huanriver",
+        "x": 580,
+        "y": 524,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yinxu-temple",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.95,
+      "items": [
+        {
+          "asset": "prop-jg-midfar-temple",
+          "x": 0,
+          "y": 562,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 88,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(28, 24, 22, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-jg-study-desk",
+          "x": 420,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 10, "alpha": 0.34 },
+          "glow": [
+            {
+              "x": -142,
+              "y": -116,
+              "r": 78,
+              "color": "rgba(255, 184, 96, 0.34)",
+              "pulseAmp": 0.14,
+              "pulseFreq": 2.8
+            }
+          ]
+        },
+        {
+          "asset": "prop-jg-divine-table",
+          "x": 2160,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 },
+          "glow": [
+            {
+              "x": -110,
+              "y": -82,
+              "r": 96,
+              "color": "rgba(255, 134, 58, 0.36)",
+              "pulseAmp": 0.18,
+              "pulseFreq": 3.4
+            },
+            {
+              "x": 134,
+              "y": -126,
+              "r": 72,
+              "color": "rgba(255, 198, 108, 0.34)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.4
+            }
+          ]
+        },
+        {
+          "asset": "prop-jg-yh127-pit",
+          "x": 3130,
+          "y": 556,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 200, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 38,
+            "y": -116,
+            "r": 68,
+            "color": "rgba(255, 186, 98, 0.32)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jg-apprentice",
+          "patrolId": "jg-apprentice",
+          "asset": "npc-jg-apprentice",
+          "x": 910,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jg-diviners",
+          "patrolId": "jg-diviners",
+          "asset": "npc-jg-diviners",
+          "x": 1600,
+          "y": 564,
+          "scale": 0.250,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.0,
+          "driftRange": 10,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": -18,
+            "y": -148,
+            "r": 62,
+            "color": "rgba(255, 148, 66, 0.28)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.2
+          }
+        },
+        {
+          "id": "jg-wuding",
+          "patrolId": "jg-wuding",
+          "asset": "npc-jg-wuding",
+          "x": 2740,
+          "y": 562,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "jg-archivists",
+          "patrolId": "jg-archivists",
+          "asset": "npc-jg-archivists",
+          "x": 3550,
+          "y": 562,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.8,
+          "driftRange": 8,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "custom",
+      "strength": 0.34,
+      "multiply": "rgba(218, 198, 178, 0.06)",
+      "softLight": "rgba(244, 182, 118, 0.10)",
+      "screen": "rgba(28, 42, 68, 0.04)",
+      "vignette": "rgba(14, 18, 28, 0.22)",
+      "halationColor": "rgba(255, 194, 126, 1)",
+      "halationAlpha": 0.032
+    },
+    "tint": "rgba(242, 186, 122, 0.04)",
+    "tintNight": "rgba(22, 34, 56, 0.16)",
+    "vignette": 0.20
+  }
+}

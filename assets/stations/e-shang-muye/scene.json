@@ -1,0 +1,220 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "03-shang",
+  "title": "牧野之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 372,
+    "height": 166,
+    "color": "rgba(232, 206, 168, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.52,
+      "speed": 0.42
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.54
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-muye-far-hills": "props/prop-muye-far-hills.png",
+    "prop-muye-midfar-horizon": "props/prop-muye-midfar-horizon.png",
+    "prop-muye-altar": "props/prop-muye-altar.png",
+    "prop-muye-chariots": "props/prop-muye-chariots.png",
+    "prop-muye-camp-palisade": "props/prop-muye-camp-palisade.png"
+  },
+  "npcs": {
+    "npc-muye-wuwang-jiang": "npcs/npc-muye-wuwang-jiang.png",
+    "npc-muye-zhou-vanguard": "npcs/npc-muye-zhou-vanguard.png",
+    "npc-muye-shang-defectors": "npcs/npc-muye-shang-defectors.png",
+    "npc-muye-villagers": "npcs/npc-muye-villagers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 196, 162, 0)",
+      "midColor": "rgba(148, 120, 88, 0.22)",
+      "bottomColor": "rgba(88, 68, 48, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(226, 204, 174, 0.24)",
+    "mistTop": 362,
+    "items": [
+      {
+        "asset": "prop-muye-far-hills",
+        "x": 560,
+        "y": 544,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.80,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-muye-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.95,
+      "items": [
+        {
+          "asset": "prop-muye-midfar-horizon",
+          "x": 0,
+          "y": 564,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 80,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 36, 26, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-muye-altar",
+          "x": 420,
+          "y": 555,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "shadow": { "rx": 168, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-muye-chariots",
+          "x": 1875,
+          "y": 555,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 32,
+          "shadow": { "rx": 172, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-muye-camp-palisade",
+          "x": 3060,
+          "y": 554,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 34,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "muye-wuwang-jiang",
+          "patrolId": "muye-wuwang-jiang",
+          "asset": "npc-muye-wuwang-jiang",
+          "x": 920,
+          "y": 564,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 12,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "muye-zhou-vanguard",
+          "patrolId": "muye-zhou-vanguard",
+          "asset": "npc-muye-zhou-vanguard",
+          "x": 1470,
+          "y": 560,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 6,
+          "driftRange": 16,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 132, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "muye-shang-defectors",
+          "patrolId": "muye-shang-defectors",
+          "asset": "npc-muye-shang-defectors",
+          "x": 2305,
+          "y": 560,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 5,
+          "driftRange": 12,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "muye-villagers",
+          "patrolId": "muye-villagers",
+          "asset": "npc-muye-villagers",
+          "x": 3465,
+          "y": 560,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.1,
+          "driftSpeed": 4,
+          "driftRange": 12,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 198, 134, 0.06)",
+    "tintNight": "rgba(42, 36, 46, 0.14)",
+    "vignette": 0.20
+  }
+}

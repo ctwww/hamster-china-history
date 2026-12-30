@@ -1,0 +1,304 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "文成公主入藏",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-earth",
+  "horizonMist": {
+    "y": 378,
+    "height": 162,
+    "color": "rgba(222, 198, 162, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.3,
+      "density": 0.48,
+      "speed": 0.48
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-wc-stele": "props/prop-wc-stele.png",
+    "prop-wc-gifts": "props/prop-wc-gifts.png",
+    "prop-wc-carriage": "props/prop-wc-carriage.png",
+    "prop-wc-far-peaks": "props/prop-wc-far-peaks.png",
+    "prop-wc-mid-camp": "props/prop-wc-mid-camp.png",
+    "prop-wc-fg-grass": "props/prop-wc-fg-grass.png"
+  },
+  "npcs": {
+    "npc-wc-daozong-xiaowei": "npcs/npc-wc-daozong-xiaowei.png",
+    "npc-wc-princess-maid": "npcs/npc-wc-princess-maid.png",
+    "npc-wc-ludongzan-envoy": "npcs/npc-wc-ludongzan-envoy.png",
+    "npc-wc-tibetan-family": "npcs/npc-wc-tibetan-family.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(224, 204, 174, 0)",
+      "midColor": "rgba(164, 134, 98, 0.24)",
+      "bottomColor": "rgba(84, 66, 46, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.2,
+    "mistColor": "rgba(220, 192, 152, 0.22)",
+    "mistTop": 366,
+    "items": [
+      {
+        "asset": "prop-wc-far-peaks",
+        "x": 640,
+        "y": 520,
+        "scale": 0.85,
+        "anchorY": 1,
+        "alpha": 0.68,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "mid-foliage-depth",
+      "zOrder": "behind-road",
+      "parallax": 0.44,
+      "tileWidth": 1440,
+      "depthTint": "rgba(218, 198, 172, 0.14)",
+      "depthAlpha": 0.8,
+      "items": [
+        {
+          "asset": "prop-wc-mid-camp",
+          "x": 420,
+          "y": 600,
+          "scale": 0.34,
+          "anchorY": 1,
+          "edgeFeather": 48,
+          "shadow": false
+        },
+        {
+          "asset": "prop-wc-mid-camp",
+          "x": 1140,
+          "y": 600,
+          "scale": 0.32,
+          "flipX": true,
+          "anchorY": 1,
+          "edgeFeather": 48,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(54, 42, 26, 0.08)",
+      "depthAlpha": 0.98,
+      "items": [
+        {
+          "asset": "prop-wc-stele",
+          "x": 520,
+          "y": 554,
+          "scale": 0.28,
+          "anchorY": 1,
+          "edgeFeather": 36,
+          "clearHedgeFront": {
+            "widthRatio": 0.48,
+            "feather": 30
+          },
+          "shadow": {
+            "rx": 128,
+            "ry": 11,
+            "alpha": 0.34
+          }
+        },
+        {
+          "asset": "prop-wc-gifts",
+          "x": 660,
+          "y": 554,
+          "scale": 0.145,
+          "anchorY": 1,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 66,
+            "ry": 8,
+            "alpha": 0.28
+          }
+        },
+        {
+          "asset": "prop-wc-carriage",
+          "x": 1250,
+          "y": 556,
+          "scale": 0.26,
+          "anchorY": 1,
+          "edgeFeather": 36,
+          "clearHedgeFront": {
+            "widthRatio": 0.52,
+            "feather": 34
+          },
+          "shadow": {
+            "rx": 128,
+            "ry": 11,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": 0,
+            "y": -120,
+            "r": 120,
+            "color": "rgba(255, 212, 132, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "wc-daozong",
+          "patrolId": "wc-daozong",
+          "asset": "npc-wc-daozong-xiaowei",
+          "x": 900,
+          "y": 560,
+          "scale": 0.236,
+          "anchorY": 1,
+          "bobAmp": 1.4,
+          "bobFreq": 2.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 74,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "wc-princess",
+          "patrolId": "wc-princess",
+          "asset": "npc-wc-princess-maid",
+          "x": 1700,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1,
+          "bobAmp": 1.5,
+          "bobFreq": 2.1,
+          "flipX": true,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 74,
+            "ry": 8,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -95,
+            "r": 105,
+            "color": "rgba(255, 214, 138, 0.24)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "wc-ludongzan",
+          "patrolId": "wc-ludongzan",
+          "asset": "npc-wc-ludongzan-envoy",
+          "x": 2150,
+          "y": 560,
+          "scale": 0.246,
+          "anchorY": 1,
+          "bobAmp": 1.5,
+          "bobFreq": 2.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 76,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "wc-family",
+          "patrolId": "wc-family",
+          "asset": "npc-wc-tibetan-family",
+          "x": 2750,
+          "y": 560,
+          "scale": 0.224,
+          "anchorY": 1,
+          "bobAmp": 1.6,
+          "bobFreq": 2.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 78,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-watercolor-depth",
+      "zOrder": "foreground",
+      "parallax": 1.14,
+      "alpha": 0.78,
+      "items": [
+        {
+          "asset": "prop-wc-fg-grass",
+          "x": 380,
+          "y": 625,
+          "scale": 0.4,
+          "anchorX": 0.3,
+          "anchorY": 0.96,
+          "tile": true
+        }
+      ]
+    }
+  ],
+  "ultraForeground": {
+    "parallax": 1.48,
+    "tileWidth": 1680,
+    "alpha": 0.38,
+    "items": [
+      {
+        "asset": "prop-wc-fg-grass",
+        "x": 180,
+        "y": 632,
+        "scale": 0.44,
+        "anchorX": 0.3,
+        "anchorY": 0.98
+      },
+      {
+        "asset": "prop-wc-fg-grass",
+        "x": 1020,
+        "y": 634,
+        "scale": 0.42,
+        "anchorX": 0.7,
+        "anchorY": 0.98,
+        "flipX": true
+      }
+    ]
+  },
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 216, 162, 0.05)",
+    "tintNight": "rgba(44, 42, 58, 0.12)",
+    "vignette": 0.19
+  }
+}

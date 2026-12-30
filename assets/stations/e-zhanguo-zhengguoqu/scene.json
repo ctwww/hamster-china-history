@@ -1,0 +1,274 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "秦凿郑国渠",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-earth",
+  "horizonMist": {
+    "y": 374,
+    "height": 158,
+    "color": "rgba(238, 224, 194, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.46,
+      "speed": 0.42
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.36,
+      "speed": 0.46
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-zgq-far-zhongshan": "props/prop-zgq-far-zhongshan.png",
+    "prop-zgq-midfar-canal": "props/prop-zgq-midfar-canal.png",
+    "prop-zgq-dam-levee": "props/prop-zgq-dam-levee.png",
+    "prop-zgq-headworks": "props/prop-zgq-headworks.png",
+    "prop-zgq-fertile-fields": "props/prop-zgq-fertile-fields.png",
+    "fg-zgq-water-mist": "props/fg-zgq-water-mist.png"
+  },
+  "npcs": {
+    "npc-zgq-workers": "npcs/npc-zgq-workers.png",
+    "npc-zgq-zhengguo": "npcs/npc-zgq-zhengguo.png",
+    "npc-zgq-yingzheng": "npcs/npc-zgq-yingzheng.png",
+    "npc-zgq-farmers": "npcs/npc-zgq-farmers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(222, 204, 174, 0)",
+      "midColor": "rgba(164, 140, 108, 0.22)",
+      "bottomColor": "rgba(96, 78, 56, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(226, 218, 196, 0.24)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-zgq-far-zhongshan",
+        "x": 640,
+        "y": 540,
+        "scaleX": 1.08,
+        "scaleY": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-canal-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-zgq-midfar-canal",
+          "x": 0,
+          "y": 576,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 58, 36, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-zgq-dam-levee",
+          "x": 430,
+          "y": 566,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 195, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-zgq-headworks",
+          "x": 2165,
+          "y": 566,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 320, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -250,
+            "y": -78,
+            "r": 144,
+            "color": "rgba(255, 226, 152, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-zgq-fertile-fields",
+          "x": 3100,
+          "y": 566,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 212, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "zgq-workers",
+          "patrolId": "zgq-workers",
+          "asset": "npc-zgq-workers",
+          "x": 860,
+          "y": 566,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "zgq-zhengguo",
+          "patrolId": "zgq-zhengguo",
+          "asset": "npc-zgq-zhengguo",
+          "x": 1760,
+          "y": 566,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 44,
+            "y": -134,
+            "r": 96,
+            "color": "rgba(255, 222, 132, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "zgq-yingzheng",
+          "patrolId": "zgq-yingzheng",
+          "asset": "npc-zgq-yingzheng",
+          "x": 2380,
+          "y": 566,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -46,
+            "y": -142,
+            "r": 108,
+            "color": "rgba(255, 214, 122, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "zgq-farmers",
+          "patrolId": "zgq-farmers",
+          "asset": "npc-zgq-farmers",
+          "x": 3420,
+          "y": 566,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-water-mist-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-zgq-water-mist",
+          "x": 240,
+          "y": 716,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-zgq-water-mist",
+          "x": 3760,
+          "y": 718,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "warm-dawn",
+      "strength": 0.16
+    },
+    "tint": "rgba(246, 218, 166, 0.04)",
+    "tintNight": "rgba(26, 34, 52, 0.16)",
+    "vignette": 0.14
+  }
+}

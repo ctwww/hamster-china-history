@@ -1,0 +1,220 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "03-shang",
+  "title": "景亳之命",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(242, 223, 184, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.48,
+      "speed": 0.40
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.48
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jb-far-plains": "props/prop-jb-far-plains.png",
+    "prop-jb-midfar-city": "props/prop-jb-midfar-city.png",
+    "prop-jb-pottery-kiln": "props/prop-jb-pottery-kiln.png",
+    "prop-jb-altar-ding": "props/prop-jb-altar-ding.png",
+    "prop-jb-spring-field": "props/prop-jb-spring-field.png"
+  },
+  "npcs": {
+    "npc-jb-potters": "npcs/npc-jb-potters.png",
+    "npc-jb-tang-ministers": "npcs/npc-jb-tang-ministers.png",
+    "npc-jb-lords": "npcs/npc-jb-lords.png",
+    "npc-jb-farmers": "npcs/npc-jb-farmers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 494,
+      "height": 64,
+      "topColor": "rgba(232, 212, 178, 0)",
+      "midColor": "rgba(196, 181, 154, 0.22)",
+      "bottomColor": "rgba(120, 105, 83, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(242, 223, 184, 0.24)",
+    "mistTop": 358,
+    "items": [
+      {
+        "asset": "prop-jb-far-plains",
+        "x": 580,
+        "y": 530,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.68,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-jingbo-city",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.91,
+      "items": [
+        {
+          "asset": "prop-jb-midfar-city",
+          "x": 0,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 84,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 38, 24, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-jb-pottery-kiln",
+          "x": 460,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 195, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-jb-altar-ding",
+          "x": 1710,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 270, "ry": 13, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-jb-spring-field",
+          "x": 3120,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 215, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jb-potters",
+          "patrolId": "jb-potters",
+          "asset": "npc-jb-potters",
+          "x": 920,
+          "y": 562,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "jb-tang-ministers",
+          "patrolId": "jb-tang-ministers",
+          "asset": "npc-jb-tang-ministers",
+          "x": 2010,
+          "y": 562,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 10,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "jb-lords",
+          "patrolId": "jb-lords",
+          "asset": "npc-jb-lords",
+          "x": 2680,
+          "y": 562,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 10,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "jb-farmers",
+          "patrolId": "jb-farmers",
+          "asset": "npc-jb-farmers",
+          "x": 3540,
+          "y": 562,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 132, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 210, 148, 0.06)",
+    "tintNight": "rgba(38, 46, 56, 0.14)",
+    "vignette": 0.18
+  }
+}

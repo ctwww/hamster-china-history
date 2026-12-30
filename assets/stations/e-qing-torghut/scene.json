@@ -1,0 +1,292 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "土尔扈特东归",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-earth",
+  "horizonMist": {
+    "y": 340,
+    "height": 190,
+    "color": "rgba(232, 240, 246, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.32
+    },
+    {
+      "preset": "snow",
+      "alpha": 0.14,
+      "density": 0.22,
+      "speed": 0.35
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-teh-far-bayinbuluk": "props/prop-teh-far-bayinbuluk.png",
+    "prop-teh-midfar-ili-river": "props/prop-teh-midfar-ili-river.png",
+    "prop-teh-volga-pack": "props/prop-teh-volga-pack.png",
+    "prop-teh-relief-wagon": "props/prop-teh-relief-wagon.png",
+    "prop-teh-new-yurt": "props/prop-teh-new-yurt.png",
+    "fg-teh-grass": "props/fg-teh-grass.png"
+  },
+  "npcs": {
+    "npc-teh-elders-start": "npcs/npc-teh-elders-start.png",
+    "npc-teh-ubashi": "npcs/npc-teh-ubashi.png",
+    "npc-teh-yiletu": "npcs/npc-teh-yiletu.png",
+    "npc-teh-new-home": "npcs/npc-teh-new-home.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 232, 214, 0)",
+      "midColor": "rgba(148, 178, 132, 0.20)",
+      "bottomColor": "rgba(96, 118, 84, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(236, 242, 248, 0.26)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-teh-far-bayinbuluk",
+        "x": 640,
+        "y": 472,
+        "scale": 0.5,
+        "anchorY": 1.0,
+        "alpha": 0.4,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-ili-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-teh-midfar-ili-river",
+          "x": 960,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "tileDrawW": 2400,
+          "tileDrawH": 344,
+          "seamlessBlend": 160,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 48, 36, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-teh-volga-pack",
+          "x": 460,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 205,
+            "ry": 11,
+            "alpha": 0.35
+          }
+        },
+        {
+          "asset": "prop-teh-relief-wagon",
+          "x": 2740,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 210,
+            "ry": 12,
+            "alpha": 0.36
+          }
+        },
+        {
+          "asset": "prop-teh-new-yurt",
+          "x": 3190,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 162,
+            "ry": 12,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 18,
+            "y": -96,
+            "r": 110,
+            "color": "rgba(255, 224, 152, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "teh-elders-start",
+          "patrolId": "teh-elders-start",
+          "asset": "npc-teh-elders-start",
+          "x": 880,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.6,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 106,
+            "ry": 9,
+            "alpha": 0.38
+          }
+        },
+        {
+          "id": "teh-ubashi",
+          "patrolId": "teh-ubashi",
+          "asset": "npc-teh-ubashi",
+          "x": 1660,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 108,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 72,
+            "y": -148,
+            "r": 96,
+            "color": "rgba(255, 240, 192, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "teh-yiletu",
+          "patrolId": "teh-yiletu",
+          "asset": "npc-teh-yiletu",
+          "x": 2240,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 106,
+            "ry": 9,
+            "alpha": 0.38
+          }
+        },
+        {
+          "id": "teh-new-home",
+          "patrolId": "teh-new-home",
+          "asset": "npc-teh-new-home",
+          "x": 3495,
+          "y": 564,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 82,
+            "ry": 8,
+            "alpha": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-grass-frame",
+      "zOrder": "foreground",
+      "parallax": 1.0,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-teh-grass",
+          "x": 110,
+          "y": 636,
+          "scale": 0.28,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-teh-grass",
+          "x": 3730,
+          "y": 636,
+          "scale": 0.28,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-summer",
+    "tint": "rgba(255, 232, 186, 0.05)",
+    "tintNight": "rgba(32, 44, 62, 0.14)",
+    "vignette": 0.16
+  }
+}

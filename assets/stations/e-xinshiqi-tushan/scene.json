@@ -1,0 +1,249 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "01-xinshiqi",
+  "title": "涂山会盟",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 374,
+    "height": 154,
+    "color": "rgba(232, 236, 224, 0.22)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.2,
+      "density": 0.42,
+      "speed": 0.38
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-tshm-far-huaihe": "props/prop-tshm-far-huaihe.png",
+    "prop-tshm-midfar-altar": "props/prop-tshm-midfar-altar.png",
+    "prop-tshm-steps-boat": "props/prop-tshm-steps-boat.png",
+    "prop-tshm-white-altar": "props/prop-tshm-white-altar.png",
+    "prop-tshm-vessels-table": "props/prop-tshm-vessels-table.png",
+    "prop-tshm-kitchen-shed": "props/prop-tshm-kitchen-shed.png",
+    "fg-tshm-silk": "props/fg-tshm-silk.png"
+  },
+  "npcs": {
+    "npc-tshm-chiefs": "npcs/npc-tshm-chiefs.png",
+    "npc-tshm-dayu": "npcs/npc-tshm-dayu.png",
+    "npc-tshm-officers": "npcs/npc-tshm-officers.png",
+    "npc-tshm-villagers": "npcs/npc-tshm-villagers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 492,
+      "height": 68,
+      "topColor": "rgba(232, 224, 206, 0)",
+      "midColor": "rgba(184, 174, 152, 0.20)",
+      "bottomColor": "rgba(116, 108, 92, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.2,
+    "mistColor": "rgba(218, 228, 224, 0.22)",
+    "mistTop": 366,
+    "items": [
+      {
+        "asset": "prop-tshm-far-huaihe",
+        "x": 640,
+        "y": 528,
+        "scale": 0.38,
+        "anchorY": 1.0,
+        "alpha": 0.84,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-tushan-huaihe",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.93,
+      "items": [
+        {
+          "asset": "prop-tshm-midfar-altar",
+          "x": 0,
+          "y": 562,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(64, 58, 44, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-tshm-steps-boat",
+          "x": 480,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 220, "ry": 12, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-tshm-white-altar",
+          "x": 1620,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 30,
+          "shadow": { "rx": 240, "ry": 13, "alpha": 0.34 },
+          "glow": {
+            "x": 10,
+            "y": -96,
+            "r": 74,
+            "color": "rgba(255, 166, 78, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "asset": "prop-tshm-vessels-table",
+          "x": 2740,
+          "y": 556,
+          "scale": 0.20,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 140, "ry": 9, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-tshm-kitchen-shed",
+          "x": 3320,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 11, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "tshm-chiefs",
+          "patrolId": "tshm-chiefs",
+          "asset": "npc-tshm-chiefs",
+          "x": 920,
+          "y": 560,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.6,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "tshm-dayu",
+          "patrolId": "tshm-dayu",
+          "asset": "npc-tshm-dayu",
+          "x": 2040,
+          "y": 560,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 120, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "tshm-officers",
+          "patrolId": "tshm-officers",
+          "asset": "npc-tshm-officers",
+          "x": 3040,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.4,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "tshm-villagers",
+          "patrolId": "tshm-villagers",
+          "asset": "npc-tshm-villagers",
+          "x": 3680,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-tshm-silk-frame",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-tshm-silk",
+          "x": 180,
+          "y": 716,
+          "scale": 0.88,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 232, 184, 0.05)",
+    "tintNight": "rgba(36, 34, 46, 0.14)",
+    "vignette": 0.14
+  }
+}

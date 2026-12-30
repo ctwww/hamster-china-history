@@ -1,0 +1,240 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "04-xizhou",
+  "title": "国人暴动",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 356,
+    "height": 172,
+    "color": "rgba(118, 96, 80, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.32,
+      "density": 0.54,
+      "speed": 0.62
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.42,
+      "density": 0.56,
+      "speed": 0.88
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-gr-far-haojing": "props/prop-gr-far-haojing.png",
+    "prop-gr-midfar-capital": "props/prop-gr-midfar-capital.png",
+    "prop-gr-workshop": "props/prop-gr-workshop.png",
+    "prop-gr-sophora-lane": "props/prop-gr-sophora-lane.png",
+    "prop-gr-palace-gate": "props/prop-gr-palace-gate.png",
+    "prop-gr-fg-dust": "props/prop-gr-fg-dust.png"
+  },
+  "npcs": {
+    "npc-gr-citizens": "npcs/npc-gr-citizens.png",
+    "npc-gr-zhaomugong": "npcs/npc-gr-zhaomugong.png",
+    "npc-gr-liwang": "npcs/npc-gr-liwang.png",
+    "npc-gr-wei-wizard": "npcs/npc-gr-wei-wizard.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(184, 170, 147, 0)",
+      "midColor": "rgba(138, 122, 102, 0.24)",
+      "bottomColor": "rgba(100, 88, 73, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(138, 126, 114, 0.26)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-gr-far-haojing",
+        "x": 520,
+        "y": 532,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-capital-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-gr-midfar-capital",
+          "x": 0,
+          "y": 560,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 80,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 42, 38, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "gr-workshop",
+          "asset": "prop-gr-workshop",
+          "x": 480,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 220, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "id": "gr-sophora-lane",
+          "asset": "prop-gr-sophora-lane",
+          "x": 1620,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 250, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "id": "gr-palace-gate",
+          "asset": "prop-gr-palace-gate",
+          "x": 3120,
+          "y": 556,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 276, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "gr-citizens",
+          "patrolId": "gr-citizens",
+          "asset": "npc-gr-citizens",
+          "x": 960,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 168, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "gr-zhaomugong",
+          "patrolId": "gr-zhaomugong",
+          "asset": "npc-gr-zhaomugong",
+          "x": 1920,
+          "y": 560,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "gr-liwang",
+          "patrolId": "gr-liwang",
+          "asset": "npc-gr-liwang",
+          "x": 2760,
+          "y": 560,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 5,
+          "driftRange": 8,
+          "pauseSec": 2.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 144, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "gr-wei-wizard",
+          "patrolId": "gr-wei-wizard",
+          "asset": "npc-gr-wei-wizard",
+          "x": 3420,
+          "y": 560,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-dust-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-gr-fg-dust",
+          "x": 140,
+          "y": 736,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(62, 58, 66, 0.06)",
+    "tintNight": "rgba(32, 38, 48, 0.16)",
+    "vignette": 0.20
+  }
+}

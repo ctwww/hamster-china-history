@@ -1,0 +1,282 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "10-sanguo",
+  "title": "水淹七军",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "waterStrip": {
+    "y": 496,
+    "height": 64,
+    "topColor": "rgba(126, 104, 78, 0.16)",
+    "midColor": "rgba(116, 94, 68, 0.44)",
+    "bottomColor": "rgba(44, 52, 64, 0.56)",
+    "shimmerColor": "rgba(220, 186, 134, 0.36)",
+    "rippleColor": "rgba(214, 196, 162, 0.30)",
+    "reflectionColor": "rgba(138, 114, 84, 0.36)",
+    "alpha": 0.82,
+    "density": 1.18,
+    "parallax": 0.92
+  },
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(116, 134, 152, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.46,
+      "density": 0.62,
+      "speed": 0.62
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-xfs-far-jingshan": "props/prop-xfs-far-jingshan.png",
+    "prop-xfs-midfar-river": "props/prop-xfs-midfar-river.png",
+    "prop-xfs-dock-yard": "props/prop-xfs-dock-yard.png",
+    "prop-xfs-guan-ship": "props/prop-xfs-guan-ship.png",
+    "prop-xfs-wei-dike": "props/prop-xfs-wei-dike.png",
+    "fg-xfs-rain": "props/fg-xfs-rain.png"
+  },
+  "npcs": {
+    "npc-xfs-boatmen": "npcs/npc-xfs-boatmen.png",
+    "npc-xfs-guanyu": "npcs/npc-xfs-guanyu.png",
+    "npc-xfs-yujin": "npcs/npc-xfs-yujin.png",
+    "npc-xfs-pangde": "npcs/npc-xfs-pangde.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(104, 118, 134, 0)",
+      "midColor": "rgba(96, 86, 74, 0.24)",
+      "bottomColor": "rgba(42, 46, 56, 0.38)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.32,
+    "mistColor": "rgba(128, 146, 166, 0.28)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-xfs-far-jingshan",
+        "x": 640,
+        "y": 462,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-han-river-walls",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-xfs-midfar-river",
+          "x": 0,
+          "y": 556,
+          "scale": 0.60,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 48, 60, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "xfs-dock-yard",
+          "asset": "prop-xfs-dock-yard",
+          "x": 450,
+          "y": 558,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "xfs-guan-ship",
+          "asset": "prop-xfs-guan-ship",
+          "x": 1500,
+          "y": 558,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 18,
+            "y": -152,
+            "r": 132,
+            "color": "rgba(232, 178, 108, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "xfs-wei-dike",
+          "asset": "prop-xfs-wei-dike",
+          "x": 2930,
+          "y": 558,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 208, "ry": 12, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "xfs-boatmen",
+          "patrolId": "xfs-boatmen",
+          "asset": "npc-xfs-boatmen",
+          "x": 860,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.2,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "xfs-guanyu",
+          "patrolId": "xfs-guanyu",
+          "asset": "npc-xfs-guanyu",
+          "x": 1715,
+          "y": 562,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": -18,
+            "y": -146,
+            "r": 96,
+            "color": "rgba(236, 184, 112, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "xfs-yujin",
+          "patrolId": "xfs-yujin",
+          "asset": "npc-xfs-yujin",
+          "x": 2620,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "xfs-pangde",
+          "patrolId": "xfs-pangde",
+          "asset": "npc-xfs-pangde",
+          "x": 3300,
+          "y": 562,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -28,
+            "y": -140,
+            "r": 88,
+            "color": "rgba(224, 186, 128, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-rain-reeds",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.80,
+      "items": [
+        {
+          "asset": "fg-xfs-rain",
+          "x": -60,
+          "y": 626,
+          "scale": 0.44,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-xfs-rain",
+          "x": 3560,
+          "y": 626,
+          "scale": 0.44,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "ash-tragic",
+      "strength": 0.56
+    },
+    "tint": "rgba(72, 92, 114, 0.08)",
+    "tintNight": "rgba(26, 32, 44, 0.18)",
+    "vignette": 0.20
+  }
+}

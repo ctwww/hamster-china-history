@@ -1,0 +1,269 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "玉壁之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(218, 178, 136, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.42
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.22,
+      "density": 0.26,
+      "speed": 0.50
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yb-far-fenhe": "props/prop-yb-far-fenhe.png",
+    "prop-yb-midfar-yubi": "props/prop-yb-midfar-yubi.png",
+    "prop-yb-civic-looms": "props/prop-yb-civic-looms.png",
+    "prop-yb-fortress-wall": "props/prop-yb-fortress-wall.png",
+    "prop-yb-eastern-mound": "props/prop-yb-eastern-mound.png",
+    "fg-yb-reeds": "props/fg-yb-reeds.png"
+  },
+  "npcs": {
+    "npc-yb-civilians": "npcs/npc-yb-civilians.png",
+    "npc-yb-weixiaokuan": "npcs/npc-yb-weixiaokuan.png",
+    "npc-yb-gaohuan-chulvjin": "npcs/npc-yb-gaohuan-chulvjin.png",
+    "npc-yb-soldiers": "npcs/npc-yb-soldiers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 184, 144, 0)",
+      "midColor": "rgba(164, 126, 92, 0.22)",
+      "bottomColor": "rgba(84, 64, 48, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(218, 178, 136, 0.22)",
+    "mistTop": 344,
+    "items": [
+        {
+          "asset": "prop-yb-far-fenhe",
+          "x": 640,
+          "y": 484,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "alpha": 0.62,
+          "tile": true
+        }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yubi-valley",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-yb-midfar-yubi",
+          "x": 0,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 44, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-yb-civic-looms",
+          "x": 420,
+          "y": 558,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 192, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-yb-fortress-wall",
+          "x": 1500,
+          "y": 558,
+          "scale": 0.47,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 235, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 18,
+            "y": -220,
+            "r": 140,
+            "color": "rgba(236, 186, 118, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "asset": "prop-yb-eastern-mound",
+          "x": 3190,
+          "y": 558,
+          "scale": 0.60,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 298, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 92,
+            "y": -172,
+            "r": 112,
+            "color": "rgba(224, 152, 92, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yb-civilians",
+          "patrolId": "yb-civilians",
+          "asset": "npc-yb-civilians",
+          "x": 840,
+          "y": 562,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.8,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "yb-weixiaokuan",
+          "patrolId": "yb-weixiaokuan",
+          "asset": "npc-yb-weixiaokuan",
+          "x": 1810,
+          "y": 562,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -140,
+            "r": 96,
+            "color": "rgba(240, 194, 126, 0.24)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "yb-gaohuan-chulvjin",
+          "patrolId": "yb-gaohuan-chulvjin",
+          "asset": "npc-yb-gaohuan-chulvjin",
+          "x": 2690,
+          "y": 562,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 142, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 52,
+            "y": -178,
+            "r": 110,
+            "color": "rgba(242, 198, 134, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "yb-soldiers",
+          "patrolId": "yb-soldiers",
+          "asset": "npc-yb-soldiers",
+          "x": 3620,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-reeds-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-yb-reeds",
+          "x": 48,
+          "y": 652,
+          "scale": 0.28,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(217, 160, 106, 0.06)",
+    "tintNight": "rgba(38, 42, 54, 0.14)",
+    "vignette": 0.19
+  }
+}

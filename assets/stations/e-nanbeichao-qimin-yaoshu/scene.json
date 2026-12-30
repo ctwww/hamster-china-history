@@ -1,0 +1,254 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "贾思勰著齐民要术",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(246, 224, 174, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.40,
+      "speed": 0.34
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.22,
+      "density": 0.28,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jmxys-far-qingzhou": "props/prop-jmxys-far-qingzhou.png",
+    "prop-jmxys-midfar-farmland": "props/prop-jmxys-midfar-farmland.png",
+    "prop-jmxys-farmyard": "props/prop-jmxys-farmyard.png",
+    "prop-jmxys-plow-sheep": "props/prop-jmxys-plow-sheep.png",
+    "prop-jmxys-desk-cart": "props/prop-jmxys-desk-cart.png",
+    "fg-jmxys-wheat": "props/fg-jmxys-wheat.png"
+  },
+  "npcs": {
+    "npc-jmxys-farmwomen": "npcs/npc-jmxys-farmwomen.png",
+    "npc-jmxys-jiasixie": "npcs/npc-jmxys-jiasixie.png",
+    "npc-jmxys-scribes": "npcs/npc-jmxys-scribes.png",
+    "npc-jmxys-harvesters": "npcs/npc-jmxys-harvesters.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(240, 218, 168, 0)",
+      "midColor": "rgba(182, 146, 98, 0.20)",
+      "bottomColor": "rgba(104, 80, 54, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(238, 232, 206, 0.24)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-jmxys-far-qingzhou",
+        "x": 420,
+        "y": 486,
+        "scale": 0.52,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-qingzhou-farmland",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-jmxys-midfar-farmland",
+          "x": -180,
+          "y": 560,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(96, 72, 38, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-jmxys-farmyard",
+          "x": 450,
+          "y": 558,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 222, "ry": 11, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-jmxys-plow-sheep",
+          "x": 1365,
+          "y": 558,
+          "scale": 0.60,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 268, "ry": 10, "alpha": 0.28 }
+        },
+        {
+          "asset": "prop-jmxys-desk-cart",
+          "x": 2860,
+          "y": 558,
+          "scale": 0.58,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 268, "ry": 11, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jmxys-farmwomen",
+          "patrolId": "jmxys-farmwomen",
+          "asset": "npc-jmxys-farmwomen",
+          "x": 860,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "jmxys-jiasixie",
+          "patrolId": "jmxys-jiasixie",
+          "asset": "npc-jmxys-jiasixie",
+          "x": 1815,
+          "y": 562,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -18,
+            "y": -110,
+            "r": 92,
+            "color": "rgba(255, 226, 148, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "jmxys-scribes",
+          "patrolId": "jmxys-scribes",
+          "asset": "npc-jmxys-scribes",
+          "x": 2430,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "jmxys-harvesters",
+          "patrolId": "jmxys-harvesters",
+          "asset": "npc-jmxys-harvesters",
+          "x": 3310,
+          "y": 562,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.0,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-wheat-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-jmxys-wheat",
+          "x": -150,
+          "y": 660,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-jmxys-wheat",
+          "x": 3580,
+          "y": 625,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 226, 168, 0.06)",
+    "tintNight": "rgba(38, 42, 52, 0.14)",
+    "vignette": 0.15
+  }
+}

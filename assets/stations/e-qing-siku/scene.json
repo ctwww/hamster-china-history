@@ -1,0 +1,257 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "编纂四库全书",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 352,
+    "height": 168,
+    "color": "rgba(242, 232, 210, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-sik-far-pavilions": "props/prop-sik-far-pavilions.png",
+    "prop-sik-midfar-wenyuange": "props/prop-sik-midfar-wenyuange.png",
+    "prop-sik-tianyige": "props/prop-sik-tianyige.png",
+    "prop-sik-wenyuan-hall": "props/prop-sik-wenyuan-hall.png",
+    "prop-sik-wenlan-pavilion": "props/prop-sik-wenlan-pavilion.png",
+    "fg-sik-willow": "props/fg-sik-willow.png"
+  },
+  "npcs": {
+    "npc-sik-fan-family": "npcs/npc-sik-fan-family.png",
+    "npc-sik-jiyun-daizhen": "npcs/npc-sik-jiyun-daizhen.png",
+    "npc-sik-copyists": "npcs/npc-sik-copyists.png",
+    "npc-sik-westlake-scholar": "npcs/npc-sik-westlake-scholar.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(240, 232, 214, 0)",
+      "midColor": "rgba(176, 172, 160, 0.20)",
+      "bottomColor": "rgba(96, 94, 88, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(222, 234, 240, 0.28)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-sik-far-pavilions",
+        "x": 640,
+        "y": 472,
+        "scale": 0.58,
+        "anchorY": 1.0,
+        "alpha": 0.34,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-wenyuange-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.70,
+      "depthTint": "rgba(186, 206, 216, 0.22)",
+      "items": [
+        {
+          "asset": "prop-sik-midfar-wenyuange",
+          "x": 0,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(56, 62, 54, 0.03)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-sik-tianyige",
+          "x": 450,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-sik-wenyuan-hall",
+          "x": 1815,
+          "y": 556,
+          "scale": 0.49,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 236, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 140,
+            "y": -148,
+            "r": 130,
+            "color": "rgba(255, 232, 174, 0.20)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-sik-wenlan-pavilion",
+          "x": 3060,
+          "y": 556,
+          "scale": 0.47,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 216, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "sik-fan-family",
+          "patrolId": "sik-fan-family",
+          "asset": "npc-sik-fan-family",
+          "x": 830,
+          "y": 562,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "sik-jiyun-daizhen",
+          "patrolId": "sik-jiyun-daizhen",
+          "asset": "npc-sik-jiyun-daizhen",
+          "x": 1515,
+          "y": 562,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 16,
+            "y": -126,
+            "r": 96,
+            "color": "rgba(255, 228, 162, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "sik-copyists",
+          "patrolId": "sik-copyists",
+          "asset": "npc-sik-copyists",
+          "x": 2560,
+          "y": 562,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.4,
+          "driftRange": 4,
+          "pauseSec": 4.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "sik-westlake-scholar",
+          "patrolId": "sik-westlake-scholar",
+          "asset": "npc-sik-westlake-scholar",
+          "x": 3385,
+          "y": 562,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-sik-willow",
+          "x": 80,
+          "y": 615,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-sik-willow",
+          "x": 3740,
+          "y": 615,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 232, 186, 0.05)",
+    "tintNight": "rgba(36, 40, 52, 0.14)",
+    "vignette": 0.15
+  }
+}

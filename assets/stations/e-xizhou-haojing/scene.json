@@ -1,0 +1,241 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "04-xizhou",
+  "title": "犬戎陷镐京",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 370,
+    "height": 168,
+    "color": "rgba(180, 128, 104, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.36
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.32,
+      "density": 0.36,
+      "speed": 0.56
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hj-far-guanzhong": "props/prop-hj-far-guanzhong.png",
+    "prop-hj-midfar-ruins": "props/prop-hj-midfar-ruins.png",
+    "prop-hj-lonely-beacon": "props/prop-hj-lonely-beacon.png",
+    "prop-hj-broken-gate": "props/prop-hj-broken-gate.png",
+    "prop-hj-hoard-pit": "props/prop-hj-hoard-pit.png",
+    "fg-hj-twilight-leaves": "props/fg-hj-twilight-leaves.png"
+  },
+  "npcs": {
+    "npc-hj-beacon-guards": "npcs/npc-hj-beacon-guards.png",
+    "npc-hj-zhenghuangong": "npcs/npc-hj-zhenghuangong.png",
+    "npc-hj-noble-hoard": "npcs/npc-hj-noble-hoard.png",
+    "npc-hj-refugees": "npcs/npc-hj-refugees.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(176, 164, 146, 0)",
+      "midColor": "rgba(128, 118, 108, 0.24)",
+      "bottomColor": "rgba(74, 66, 58, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(136, 134, 146, 0.28)",
+    "mistTop": 362,
+    "items": [
+      {
+        "asset": "prop-hj-far-guanzhong",
+        "x": 520,
+        "y": 544,
+        "scale": 0.42,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-ruins-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-hj-midfar-ruins",
+          "x": 0,
+          "y": 574,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(42, 38, 46, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hj-lonely-beacon",
+          "x": 460,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 132, "ry": 10, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-hj-broken-gate",
+          "x": 1480,
+          "y": 556,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-hj-hoard-pit",
+          "x": 3110,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hj-beacon-guards",
+          "patrolId": "hj-beacon-guards",
+          "asset": "npc-hj-beacon-guards",
+          "x": 890,
+          "y": 560,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "hj-zhenghuangong",
+          "patrolId": "hj-zhenghuangong",
+          "asset": "npc-hj-zhenghuangong",
+          "x": 1980,
+          "y": 560,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "hj-noble-hoard",
+          "patrolId": "hj-noble-hoard",
+          "asset": "npc-hj-noble-hoard",
+          "x": 2760,
+          "y": 560,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.5,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "hj-refugees",
+          "patrolId": "hj-refugees",
+          "asset": "npc-hj-refugees",
+          "x": 3550,
+          "y": 560,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-twilight-leaves-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-hj-twilight-leaves",
+          "x": 3750,
+          "y": 742,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "ash-tragic",
+      "strength": 0.24
+    },
+    "tint": "rgba(180, 126, 98, 0.05)",
+    "tintNight": "rgba(28, 32, 46, 0.16)",
+    "vignette": 0.22
+  }
+}

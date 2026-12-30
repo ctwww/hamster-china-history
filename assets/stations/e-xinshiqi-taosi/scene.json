@@ -1,0 +1,310 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "01-xinshiqi",
+  "title": "陶寺观象授时",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(242, 186, 114, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.20,
+      "density": 0.40,
+      "speed": 0.36
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.28,
+      "density": 0.38,
+      "speed": 0.45
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ts-far-taershan": "props/prop-ts-far-taershan.png",
+    "prop-ts-midfar-city": "props/prop-ts-midfar-city.png",
+    "prop-ts-observatory": "props/prop-ts-observatory.png",
+    "prop-ts-drum-table": "props/prop-ts-drum-table.png",
+    "prop-ts-house-foundry": "props/prop-ts-house-foundry.png",
+    "fg-ts-terrace": "props/fg-ts-terrace.png"
+  },
+  "npcs": {
+    "npc-ts-xihe": "npcs/npc-ts-xihe.png",
+    "npc-ts-ritual": "npcs/npc-ts-ritual.png",
+    "npc-ts-farmers": "npcs/npc-ts-farmers.png",
+    "npc-ts-founder": "npcs/npc-ts-founder.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 198, 152, 0)",
+      "midColor": "rgba(176, 152, 118, 0.20)",
+      "bottomColor": "rgba(104, 86, 62, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(240, 192, 132, 0.22)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-ts-far-taershan",
+        "x": 560,
+        "y": 518,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.76,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-taosi-city",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-ts-midfar-city",
+          "x": 0,
+          "y": 562,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 92,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 42, 58, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "ts-observatory",
+          "asset": "prop-ts-observatory",
+          "x": 460,
+          "y": 556,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": {
+            "rx": 300,
+            "ry": 13,
+            "alpha": 0.36
+          },
+          "glow": [
+            {
+              "x": 142,
+              "y": -182,
+              "r": 96,
+              "color": "rgba(255, 178, 72, 0.34)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 1.8
+            },
+            {
+              "x": 0,
+              "y": -96,
+              "r": 108,
+              "color": "rgba(255, 196, 98, 0.28)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 1.6
+            }
+          ]
+        },
+        {
+          "id": "ts-drum-table",
+          "asset": "prop-ts-drum-table",
+          "x": 1580,
+          "y": 556,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 225,
+            "ry": 12,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "ts-house-foundry",
+          "asset": "prop-ts-house-foundry",
+          "x": 3120,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 255,
+            "ry": 13,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 116,
+            "y": -74,
+            "r": 96,
+            "color": "rgba(255, 152, 62, 0.36)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ts-xihe",
+          "patrolId": "ts-xihe",
+          "asset": "npc-ts-xihe",
+          "x": 980,
+          "y": 562,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 108,
+            "ry": 8,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 14,
+            "y": -158,
+            "r": 95,
+            "color": "rgba(255, 198, 106, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "ts-ritual",
+          "patrolId": "ts-ritual",
+          "asset": "npc-ts-ritual",
+          "x": 1980,
+          "y": 562,
+          "scale": 0.29,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 94,
+            "ry": 8,
+            "alpha": 0.38
+          }
+        },
+        {
+          "id": "ts-farmers",
+          "patrolId": "ts-farmers",
+          "asset": "npc-ts-farmers",
+          "x": 2720,
+          "y": 562,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 110,
+            "ry": 8,
+            "alpha": 0.38
+          }
+        },
+        {
+          "id": "ts-founder",
+          "patrolId": "ts-founder",
+          "asset": "npc-ts-founder",
+          "x": 3560,
+          "y": 562,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 98,
+            "ry": 8,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": -56,
+            "y": -190,
+            "r": 72,
+            "color": "rgba(255, 206, 112, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-taosi-terrace",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-ts-terrace",
+          "x": 140,
+          "y": 756,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 204, 138, 0.05)",
+    "tintNight": "rgba(24, 32, 52, 0.16)",
+    "vignette": 0.18
+  }
+}

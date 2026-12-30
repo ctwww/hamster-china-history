@@ -1,0 +1,297 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "慈恩塔题诗",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 380,
+    "height": 160,
+    "color": "rgba(230, 194, 138, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "leaves",
+      "alpha": 0.58,
+      "density": 0.68,
+      "speed": 0.5
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ct-stele": "props/prop-ct-stele.png",
+    "prop-ct-poetry-desk": "props/prop-ct-poetry-desk.png",
+    "prop-ct-pagoda": "props/prop-ct-pagoda.png",
+    "prop-ct-far-qinchuan": "props/prop-ct-far-qinchuan.png",
+    "prop-ct-mid-ginkgo": "props/prop-ct-mid-ginkgo.png",
+    "prop-ct-fg-ginkgo": "props/prop-ct-fg-ginkgo.png"
+  },
+  "npcs": {
+    "npc-ct-dufu-gaoshi": "npcs/npc-ct-dufu-gaoshi.png",
+    "npc-ct-three-poets": "npcs/npc-ct-three-poets.png",
+    "npc-ct-monk-woman": "npcs/npc-ct-monk-woman.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 208, 174, 0)",
+      "midColor": "rgba(176, 148, 114, 0.24)",
+      "bottomColor": "rgba(84, 68, 52, 0.35)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.2,
+    "mistColor": "rgba(228, 186, 130, 0.22)",
+    "mistTop": 366,
+    "items": [
+      {
+        "asset": "prop-ct-far-qinchuan",
+        "x": 640,
+        "y": 520,
+        "scale": 0.85,
+        "anchorY": 1,
+        "alpha": 0.68,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "mid-foliage-depth",
+      "zOrder": "behind-road",
+      "parallax": 0.44,
+      "tileWidth": 1440,
+      "depthTint": "rgba(222, 196, 152, 0.16)",
+      "depthAlpha": 0.8,
+      "items": [
+        {
+          "asset": "prop-ct-mid-ginkgo",
+          "x": 400,
+          "y": 600,
+          "scale": 0.36,
+          "anchorY": 1,
+          "edgeFeather": 48,
+          "shadow": false
+        },
+        {
+          "asset": "prop-ct-mid-ginkgo",
+          "x": 1120,
+          "y": 600,
+          "scale": 0.34,
+          "flipX": true,
+          "anchorY": 1,
+          "edgeFeather": 48,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 36, 24, 0.08)",
+      "depthAlpha": 0.98,
+      "items": [
+        {
+          "asset": "prop-ct-stele",
+          "x": 600,
+          "y": 554,
+          "scale": 0.27,
+          "anchorY": 1,
+          "edgeFeather": 36,
+          "clearHedgeFront": {
+            "widthRatio": 0.48,
+            "feather": 30
+          },
+          "shadow": {
+            "rx": 126,
+            "ry": 11,
+            "alpha": 0.34
+          }
+        },
+        {
+          "asset": "prop-ct-poetry-desk",
+          "x": 1150,
+          "y": 554,
+          "scale": 0.2,
+          "anchorY": 1,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 94,
+            "ry": 9,
+            "alpha": 0.32
+          }
+        },
+        {
+          "asset": "prop-ct-pagoda",
+          "x": 1880,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1,
+          "edgeFeather": 56,
+          "clearHedgeFront": {
+            "widthRatio": 0.5,
+            "feather": 36
+          },
+          "shadow": {
+            "rx": 210,
+            "ry": 15,
+            "alpha": 0.39
+          },
+          "glow": [
+            {
+              "x": 0,
+              "y": -240,
+              "r": 215,
+              "color": "rgba(255, 202, 114, 0.28)",
+              "pulseAmp": 0.11,
+              "pulseFreq": 2
+            },
+            {
+              "x": 0,
+              "y": -400,
+              "r": 165,
+              "color": "rgba(255, 214, 132, 0.24)",
+              "pulseAmp": 0.13,
+              "pulseFreq": 2.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ct-dufu-gaoshi",
+          "patrolId": "ct-dufu-gaoshi",
+          "asset": "npc-ct-dufu-gaoshi",
+          "x": 1050,
+          "y": 560,
+          "scale": 0.245,
+          "anchorY": 1,
+          "bobAmp": 1.4,
+          "bobFreq": 2.1,
+          "driftSpeed": 8,
+          "driftRange": 30,
+          "pauseSec": 2.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 82,
+            "ry": 8,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -105,
+            "r": 115,
+            "color": "rgba(255, 206, 128, 0.24)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "ct-three-poets",
+          "patrolId": "ct-three-poets",
+          "asset": "npc-ct-three-poets",
+          "x": 1750,
+          "y": 560,
+          "scale": 0.252,
+          "anchorY": 1,
+          "bobAmp": 1.4,
+          "bobFreq": 2.0,
+          "driftSpeed": 8,
+          "driftRange": 25,
+          "pauseSec": 2.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 95,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "asset": "npc-ct-monk-woman",
+          "x": 2600,
+          "y": 566,
+          "scale": 0.277,
+          "anchorY": 1,
+          "flipX": true,
+          "bobAmp": 1.2,
+          "bobFreq": 1.8,
+          "shadow": {
+            "rx": 88,
+            "ry": 8,
+            "alpha": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-watercolor-depth",
+      "zOrder": "foreground",
+      "parallax": 1.14,
+      "alpha": 0.78,
+      "items": [
+        {
+          "asset": "prop-ct-fg-ginkgo",
+          "x": 380,
+          "y": 575,
+          "scale": 0.4,
+          "anchorX": 0.3,
+          "anchorY": 0.96,
+          "tile": true
+        }
+      ]
+    }
+  ],
+  "ultraForeground": {
+    "parallax": 1.48,
+    "tileWidth": 1680,
+    "alpha": 0.38,
+    "items": [
+      {
+        "asset": "prop-ct-fg-ginkgo",
+        "x": 180,
+        "y": 582,
+        "scale": 0.44,
+        "anchorX": 0.3,
+        "anchorY": 0.96
+      },
+      {
+        "asset": "prop-ct-fg-ginkgo",
+        "x": 1020,
+        "y": 584,
+        "scale": 0.42,
+        "anchorX": 0.7,
+        "anchorY": 0.96,
+        "flipX": true
+      }
+    ]
+  },
+  "atmosphere": {
+    "colorGrade": "golden-tang",
+    "tint": "rgba(255, 204, 138, 0.05)",
+    "tintNight": "rgba(46, 36, 48, 0.12)",
+    "vignette": 0.2
+  }
+}

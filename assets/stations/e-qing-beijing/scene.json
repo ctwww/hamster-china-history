@@ -1,0 +1,297 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "清廷定都北京",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 366,
+    "height": 160,
+    "color": "rgba(247, 218, 156, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.38,
+      "speed": 0.26
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-qbj-far-capital": "props/prop-qbj-far-capital.png",
+    "prop-qbj-midfar-palace": "props/prop-qbj-midfar-palace.png",
+    "prop-qbj-shengjing-hall": "props/prop-qbj-shengjing-hall.png",
+    "prop-qbj-imperial-way": "props/prop-qbj-imperial-way.png",
+    "prop-qbj-taihe-gate": "props/prop-qbj-taihe-gate.png",
+    "prop-qbj-gongyuan-tea": "props/prop-qbj-gongyuan-tea.png",
+    "fg-qbj-dawn": "props/fg-qbj-dawn.png"
+  },
+  "npcs": {
+    "npc-qbj-shengjing": "npcs/npc-qbj-shengjing.png",
+    "npc-qbj-envoys": "npcs/npc-qbj-envoys.png",
+    "npc-qbj-shunzhi": "npcs/npc-qbj-shunzhi.png",
+    "npc-qbj-scholars": "npcs/npc-qbj-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(246, 218, 160, 0)",
+      "midColor": "rgba(186, 152, 114, 0.18)",
+      "bottomColor": "rgba(104, 82, 66, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.18,
+    "mistColor": "rgba(246, 220, 166, 0.22)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-qbj-far-capital",
+        "x": 640,
+        "y": 468,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-imperial-capital",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-qbj-midfar-palace",
+          "x": 220,
+          "y": 558,
+          "scale": 0.68,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 52, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-qbj-shengjing-hall",
+          "x": 400,
+          "y": 558,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 212, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-qbj-imperial-way",
+          "x": 1480,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": 0,
+            "y": -82,
+            "r": 112,
+            "color": "rgba(255, 224, 146, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-qbj-taihe-gate",
+          "x": 2480,
+          "y": 558,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 228, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -190,
+            "r": 150,
+            "color": "rgba(255, 222, 138, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-qbj-gongyuan-tea",
+          "x": 3160,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 200, "ry": 11, "alpha": 0.35 },
+          "glow": {
+            "x": -78,
+            "y": -48,
+            "r": 72,
+            "color": "rgba(255, 212, 128, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "qbj-shengjing",
+          "patrolId": "qbj-shengjing",
+          "asset": "npc-qbj-shengjing",
+          "x": 890,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 4.0,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "qbj-envoys",
+          "patrolId": "qbj-envoys",
+          "asset": "npc-qbj-envoys",
+          "x": 1810,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -126,
+            "r": 96,
+            "color": "rgba(255, 224, 142, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "qbj-shunzhi",
+          "patrolId": "qbj-shunzhi",
+          "asset": "npc-qbj-shunzhi",
+          "x": 2500,
+          "y": 562,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.2,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -116,
+            "r": 110,
+            "color": "rgba(255, 226, 140, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "qbj-scholars",
+          "patrolId": "qbj-scholars",
+          "asset": "npc-qbj-scholars",
+          "x": 3520,
+          "y": 562,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.6,
+          "driftRange": 7,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -24,
+            "y": -88,
+            "r": 78,
+            "color": "rgba(255, 214, 132, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-dawn-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.72,
+      "items": [
+        {
+          "asset": "fg-qbj-dawn",
+          "x": 90,
+          "y": 656,
+          "scale": 0.42,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-qbj-dawn",
+          "x": 3680,
+          "y": 656,
+          "scale": 0.40,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 168, 0.05)",
+    "tintNight": "rgba(32, 34, 48, 0.14)",
+    "vignette": 0.15
+  }
+}

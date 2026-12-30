@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "04-xizhou",
+  "title": "武王分封",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 372,
+    "height": 164,
+    "color": "rgba(243, 223, 185, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.46,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ff-far-zhongnan": "props/prop-ff-far-zhongnan.png",
+    "prop-ff-midfar-haojing": "props/prop-ff-midfar-haojing.png",
+    "prop-ff-wellfield-kitchen": "props/prop-ff-wellfield-kitchen.png",
+    "prop-ff-altar-edict": "props/prop-ff-altar-edict.png",
+    "prop-ff-journey-chariot": "props/prop-ff-journey-chariot.png",
+    "prop-ff-fg-millet": "props/prop-ff-fg-millet.png"
+  },
+  "npcs": {
+    "npc-ff-farmers": "npcs/npc-ff-farmers.png",
+    "npc-ff-kingwu": "npcs/npc-ff-kingwu.png",
+    "npc-ff-enfeoffed": "npcs/npc-ff-enfeoffed.png",
+    "npc-ff-sanguards": "npcs/npc-ff-sanguards.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 220, 196, 0)",
+      "midColor": "rgba(174, 162, 142, 0.22)",
+      "bottomColor": "rgba(104, 94, 82, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(238, 224, 198, 0.26)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-ff-far-zhongnan",
+        "x": 520,
+        "y": 532,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-haojing-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-ff-midfar-haojing",
+          "x": 0,
+          "y": 562,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 80,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 40, 32, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ff-wellfield-kitchen",
+          "x": 460,
+          "y": 558,
+          "scale": 0.23,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 122, "ry": 10, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-ff-altar-edict",
+          "x": 1560,
+          "y": 556,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.35 }
+        },
+        {
+          "asset": "prop-ff-journey-chariot",
+          "x": 2980,
+          "y": 558,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 124, "ry": 10, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ff-farmers",
+          "patrolId": "ff-farmers",
+          "asset": "npc-ff-farmers",
+          "x": 880,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ff-kingwu",
+          "patrolId": "ff-kingwu",
+          "asset": "npc-ff-kingwu",
+          "x": 1910,
+          "y": 560,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ff-enfeoffed",
+          "patrolId": "ff-enfeoffed",
+          "asset": "npc-ff-enfeoffed",
+          "x": 2430,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ff-sanguards",
+          "patrolId": "ff-sanguards",
+          "asset": "npc-ff-sanguards",
+          "x": 3440,
+          "y": 560,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-millet-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "prop-ff-fg-millet",
+          "x": 115,
+          "y": 736,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 170, 0.05)",
+    "tintNight": "rgba(36, 42, 54, 0.14)",
+    "vignette": 0.18
+  }
+}

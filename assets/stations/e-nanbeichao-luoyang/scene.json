@@ -1,0 +1,200 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "北魏迁都洛阳",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(232, 206, 166, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "leaves",
+      "alpha": 0.42,
+      "density": 0.48,
+      "speed": 0.46
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.38,
+      "speed": 0.40
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-luoyang-far-mangshan": "props/prop-luoyang-far-mangshan.png",
+    "prop-luoyang-midfar-city": "props/prop-luoyang-midfar-city.png",
+    "prop-luoyang-city-gate": "props/prop-luoyang-city-gate.png",
+    "prop-luoyang-imperial-chariot": "props/prop-luoyang-imperial-chariot.png",
+    "prop-luoyang-plan-table": "props/prop-luoyang-plan-table.png"
+  },
+  "npcs": {
+    "npc-luoyang-elders": "npcs/npc-luoyang-elders.png",
+    "npc-luoyang-xiaowen": "npcs/npc-luoyang-xiaowen.png",
+    "npc-luoyang-builders": "npcs/npc-luoyang-builders.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 62,
+      "topColor": "rgba(218, 198, 168, 0)",
+      "midColor": "rgba(168, 148, 118, 0.20)",
+      "bottomColor": "rgba(96, 86, 72, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(228, 214, 188, 0.24)",
+    "mistTop": 324,
+    "items": [
+      {
+        "asset": "prop-luoyang-far-mangshan",
+        "x": 640,
+        "y": 516,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.72,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-luoyang-city",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-luoyang-midfar-city",
+          "x": 0,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(88, 66, 36, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-luoyang-city-gate",
+          "x": 380,
+          "y": 556,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 255, "ry": 13, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-luoyang-imperial-chariot",
+          "x": 1585,
+          "y": 556,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 210, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-luoyang-plan-table",
+          "x": 2955,
+          "y": 558,
+          "scale": 0.195,
+          "anchorY": 1.0,
+          "edgeFeather": 16,
+          "shadow": { "rx": 148, "ry": 9, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "luoyang-elders",
+          "patrolId": "luoyang-elders",
+          "asset": "npc-luoyang-elders",
+          "x": 940,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 4.5,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "luoyang-xiaowen",
+          "patrolId": "luoyang-xiaowen",
+          "asset": "npc-luoyang-xiaowen",
+          "x": 2100,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 4.5,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "luoyang-builders",
+          "patrolId": "luoyang-builders",
+          "asset": "npc-luoyang-builders",
+          "x": 3445,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 4.5,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 128, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(244, 198, 132, 0.06)",
+    "tintNight": "rgba(44, 42, 56, 0.14)",
+    "vignette": 0.18
+  }
+}

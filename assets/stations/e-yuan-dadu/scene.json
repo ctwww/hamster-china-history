@@ -1,0 +1,241 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "16-yuan",
+  "title": "大都勾栏演戏",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 352,
+    "height": 148,
+    "color": "rgba(222, 198, 168, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.46,
+      "speed": 0.42
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.22,
+      "density": 0.32,
+      "speed": 0.52
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-dd-far-dadu": "props/prop-dd-far-dadu.png",
+    "prop-dd-midfar-market": "props/prop-dd-midfar-market.png",
+    "prop-dd-goulan-gate": "props/prop-dd-goulan-gate.png",
+    "prop-dd-tea-stall": "props/prop-dd-tea-stall.png",
+    "prop-dd-opera-stage": "props/prop-dd-opera-stage.png",
+    "prop-dd-lantern-arch": "props/prop-dd-lantern-arch.png"
+  },
+  "npcs": {
+    "npc-dd-guanhanqing": "npcs/npc-dd-guanhanqing.png",
+    "npc-dd-actors": "npcs/npc-dd-actors.png",
+    "npc-dd-audience": "npcs/npc-dd-audience.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 62,
+      "topColor": "rgba(196, 184, 166, 0)",
+      "midColor": "rgba(126, 114, 98, 0.20)",
+      "bottomColor": "rgba(68, 58, 48, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(196, 176, 184, 0.22)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-dd-far-dadu",
+        "x": 640,
+        "y": 518,
+        "scale": 0.82,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-dadu-market",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-dd-midfar-market",
+          "x": 0,
+          "y": 560,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 38, 42, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-dd-goulan-gate",
+          "x": 340,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 270, "ry": 14, "alpha": 0.34 },
+          "glow": [
+            { "x": -166, "y": -190, "r": 96, "color": "rgba(255, 196, 102, 0.34)", "pulseAmp": 0.14, "pulseFreq": 2.4 },
+            { "x": 166, "y": -190, "r": 96, "color": "rgba(255, 196, 102, 0.34)", "pulseAmp": 0.14, "pulseFreq": 2.7 }
+          ]
+        },
+        {
+          "asset": "prop-dd-tea-stall",
+          "x": 800,
+          "y": 556,
+          "scale": 0.195,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 118, "ry": 9, "alpha": 0.32 },
+          "glow": {
+            "x": -86,
+            "y": -108,
+            "r": 68,
+            "color": "rgba(255, 204, 118, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        },
+        {
+          "asset": "prop-dd-opera-stage",
+          "x": 1920,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 278, "ry": 14, "alpha": 0.36 },
+          "glow": [
+            { "x": -152, "y": -294, "r": 110, "color": "rgba(255, 200, 106, 0.38)", "pulseAmp": 0.14, "pulseFreq": 2.3 },
+            { "x": 152, "y": -294, "r": 110, "color": "rgba(255, 200, 106, 0.38)", "pulseAmp": 0.14, "pulseFreq": 2.6 },
+            { "x": 0, "y": -215, "r": 165, "color": "rgba(255, 206, 128, 0.24)", "pulseAmp": 0.10, "pulseFreq": 1.9 }
+          ]
+        },
+        {
+          "asset": "prop-dd-lantern-arch",
+          "x": 3440,
+          "y": 556,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 30,
+          "shadow": { "rx": 310, "ry": 13, "alpha": 0.34 },
+          "glow": [
+            { "x": -224, "y": -162, "r": 96, "color": "rgba(255, 176, 92, 0.34)", "pulseAmp": 0.14, "pulseFreq": 2.2 },
+            { "x": -136, "y": -162, "r": 96, "color": "rgba(255, 176, 92, 0.34)", "pulseAmp": 0.14, "pulseFreq": 2.5 },
+            { "x": 168, "y": -205, "r": 120, "color": "rgba(255, 202, 112, 0.30)", "pulseAmp": 0.12, "pulseFreq": 2.1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "dd-guanhanqing",
+          "patrolId": "dd-guanhanqing",
+          "asset": "npc-dd-guanhanqing",
+          "x": 1100,
+          "y": 560,
+          "scale": 0.215,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.9,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "dd-actors",
+          "patrolId": "dd-actors",
+          "asset": "npc-dd-actors",
+          "x": 1880,
+          "y": 414,
+          "scale": 0.185,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 6, "alpha": 0.30 }
+        },
+        {
+          "id": "dd-audience",
+          "patrolId": "dd-audience",
+          "asset": "npc-dd-audience",
+          "x": 2940,
+          "y": 560,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 142, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "golden-tang",
+      "strength": 0.82,
+      "multiply": "rgba(186, 176, 196, 0.06)",
+      "softLight": "rgba(255, 206, 134, 0.14)",
+      "screen": "rgba(255, 224, 162, 0.04)",
+      "vignette": "rgba(26, 22, 32, 0.16)",
+      "halationColor": "rgba(255, 214, 138, 1)",
+      "halationAlpha": 0.05
+    },
+    "tint": "rgba(255, 208, 142, 0.04)",
+    "tintNight": "rgba(30, 26, 44, 0.14)",
+    "vignette": 0.16
+  }
+}

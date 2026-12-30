@@ -1,0 +1,237 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "长平之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(116, 126, 142, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.44,
+      "speed": 0.34
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.56
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-chp-far-taihang": "props/prop-chp-far-taihang.png",
+    "prop-chp-midfar-walls": "props/prop-chp-midfar-walls.png",
+    "prop-chp-qin-camp": "props/prop-chp-qin-camp.png",
+    "prop-chp-stone-wall": "props/prop-chp-stone-wall.png",
+    "prop-chp-zhao-camp": "props/prop-chp-zhao-camp.png",
+    "fg-chp-autumn-leaves": "props/fg-chp-autumn-leaves.png"
+  },
+  "npcs": {
+    "npc-chp-baiqi": "npcs/npc-chp-baiqi.png",
+    "npc-chp-qin-guards": "npcs/npc-chp-qin-guards.png",
+    "npc-chp-zhaokuo": "npcs/npc-chp-zhaokuo.png",
+    "npc-chp-zhao-soldier": "npcs/npc-chp-zhao-soldier.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(128, 134, 144, 0)",
+      "midColor": "rgba(116, 110, 102, 0.22)",
+      "bottomColor": "rgba(68, 62, 56, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(116, 126, 142, 0.26)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-chp-far-taihang",
+        "x": 540,
+        "y": 530,
+        "scale": 0.60,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-changping-walls",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-chp-midfar-walls",
+          "x": -40,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 42, 48, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-chp-qin-camp",
+          "x": 495,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-chp-stone-wall",
+          "x": 1560,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 205, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-chp-zhao-camp",
+          "x": 2825,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 165, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "chp-baiqi",
+          "patrolId": "chp-baiqi",
+          "asset": "npc-chp-baiqi",
+          "x": 920,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "chp-qin-guards",
+          "patrolId": "chp-qin-guards",
+          "asset": "npc-chp-qin-guards",
+          "x": 1960,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "chp-zhaokuo",
+          "patrolId": "chp-zhaokuo",
+          "asset": "npc-chp-zhaokuo",
+          "x": 2470,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.1,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "chp-zhao-soldier",
+          "patrolId": "chp-zhao-soldier",
+          "asset": "npc-chp-zhao-soldier",
+          "x": 3480,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.6,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumn-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-chp-autumn-leaves",
+          "x": 135,
+          "y": 736,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(166, 152, 138, 0.05)",
+    "tintNight": "rgba(28, 32, 42, 0.16)",
+    "vignette": 0.20
+  }
+}

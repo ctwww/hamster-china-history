@@ -1,0 +1,289 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "西安事变",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(232, 236, 242, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-xasb-far-qinling": "props/prop-xasb-far-qinling.png",
+    "prop-xasb-midfar-xian": "props/prop-xasb-midfar-xian.png",
+    "prop-xasb-yanan-cave": "props/prop-xasb-yanan-cave.png",
+    "prop-xasb-zhang-mansion": "props/prop-xasb-zhang-mansion.png",
+    "prop-xasb-press-desk": "props/prop-xasb-press-desk.png",
+    "prop-xasb-city-wall": "props/prop-xasb-city-wall.png",
+    "fg-xasb-snow-dawn": "props/fg-xasb-snow-dawn.png"
+  },
+  "npcs": {
+    "npc-xasb-yanan": "npcs/npc-xasb-yanan.png",
+    "npc-xasb-negotiators": "npcs/npc-xasb-negotiators.png",
+    "npc-xasb-press-folk": "npcs/npc-xasb-press-folk.png",
+    "npc-xasb-soldiers": "npcs/npc-xasb-soldiers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(224, 232, 240, 0)",
+      "midColor": "rgba(182, 192, 204, 0.20)",
+      "bottomColor": "rgba(116, 122, 132, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(204, 218, 232, 0.24)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-xasb-far-qinling",
+        "x": 640,
+        "y": 468,
+        "scale": 0.54,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yanan-xian",
+      "zOrder": "behind-road",
+      "parallax": 0.44,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-xasb-midfar-xian",
+          "x": 0,
+          "y": 556,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 70, 82, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-xasb-yanan-cave",
+          "x": 440,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 196, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-xasb-zhang-mansion",
+          "x": 1580,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 212, "ry": 10, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -148,
+            "r": 124,
+            "color": "rgba(252, 224, 162, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-xasb-press-desk",
+          "x": 2460,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 184, "ry": 10, "alpha": 0.34 },
+          "glow": {
+            "x": 12,
+            "y": -132,
+            "r": 96,
+            "color": "rgba(255, 214, 146, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-xasb-city-wall",
+          "x": 3255,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 208, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -180,
+            "r": 120,
+            "color": "rgba(250, 220, 158, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "xasb-yanan",
+          "patrolId": "xasb-yanan",
+          "asset": "npc-xasb-yanan",
+          "x": 920,
+          "y": 562,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -126,
+            "r": 84,
+            "color": "rgba(250, 222, 166, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "xasb-negotiators",
+          "patrolId": "xasb-negotiators",
+          "asset": "npc-xasb-negotiators",
+          "x": 2040,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -124,
+            "r": 102,
+            "color": "rgba(255, 224, 158, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "xasb-press-folk",
+          "patrolId": "xasb-press-folk",
+          "asset": "npc-xasb-press-folk",
+          "x": 2865,
+          "y": 562,
+          "scale": 0.260,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.0,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "xasb-soldiers",
+          "patrolId": "xasb-soldiers",
+          "asset": "npc-xasb-soldiers",
+          "x": 3655,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.4,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 80, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -8,
+            "y": -124,
+            "r": 88,
+            "color": "rgba(252, 218, 152, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-snow-dawn-frame",
+      "zOrder": "foreground",
+      "parallax": 1.0,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-xasb-snow-dawn",
+          "x": 205,
+          "y": 634,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(250, 228, 190, 0.05)",
+    "tintNight": "rgba(36, 42, 54, 0.14)",
+    "vignette": 0.16
+  }
+}

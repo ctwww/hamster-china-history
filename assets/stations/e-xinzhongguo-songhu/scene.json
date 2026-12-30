@@ -1,0 +1,288 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "淞沪会战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(176, 194, 212, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.48,
+      "speed": 0.30
+    },
+    {
+      "preset": "rain",
+      "alpha": 0.22,
+      "density": 0.34,
+      "speed": 0.62
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-shhz-far-huangpu": "props/prop-shhz-far-huangpu.png",
+    "prop-shhz-midfar-shanghai": "props/prop-shhz-midfar-shanghai.png",
+    "prop-shhz-south-bank": "props/prop-shhz-south-bank.png",
+    "prop-shhz-sihang-warehouse": "props/prop-shhz-sihang-warehouse.png",
+    "prop-shhz-evacuation-pier": "props/prop-shhz-evacuation-pier.png",
+    "fg-shhz-rain-river": "props/fg-shhz-rain-river.png"
+  },
+  "npcs": {
+    "npc-shhz-citizens": "npcs/npc-shhz-citizens.png",
+    "npc-shhz-xiejinyuan": "npcs/npc-shhz-xiejinyuan.png",
+    "npc-shhz-scout-salute": "npcs/npc-shhz-scout-salute.png",
+    "npc-shhz-factory-folk": "npcs/npc-shhz-factory-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(96, 114, 132, 0)",
+      "midColor": "rgba(66, 82, 100, 0.22)",
+      "bottomColor": "rgba(38, 50, 66, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(166, 186, 204, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-shhz-far-huangpu",
+        "x": 640,
+        "y": 536,
+        "scale": 0.52,
+        "anchorY": 1.0,
+        "alpha": 0.58,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-shanghai-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-shhz-midfar-shanghai",
+          "x": 0,
+          "y": 566,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 52, 68, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "shhz-south-bank",
+          "asset": "prop-shhz-south-bank",
+          "x": 440,
+          "y": 562,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -10,
+            "y": -188,
+            "r": 96,
+            "color": "rgba(244, 188, 96, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "shhz-sihang-warehouse",
+          "asset": "prop-shhz-sihang-warehouse",
+          "x": 1560,
+          "y": 564,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 4,
+            "y": -282,
+            "r": 156,
+            "color": "rgba(245, 192, 98, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "shhz-evacuation-pier",
+          "asset": "prop-shhz-evacuation-pier",
+          "x": 2980,
+          "y": 562,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 192, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -34,
+            "y": -172,
+            "r": 102,
+            "color": "rgba(244, 186, 94, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "shhz-citizens",
+          "patrolId": "shhz-citizens",
+          "asset": "npc-shhz-citizens",
+          "x": 885,
+          "y": 568,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 54,
+            "y": -98,
+            "r": 88,
+            "color": "rgba(244, 188, 96, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "shhz-xiejinyuan",
+          "patrolId": "shhz-xiejinyuan",
+          "asset": "npc-shhz-xiejinyuan",
+          "x": 1965,
+          "y": 570,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": 8,
+            "y": -148,
+            "r": 108,
+            "color": "rgba(246, 194, 102, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "shhz-scout-salute",
+          "patrolId": "shhz-scout-salute",
+          "asset": "npc-shhz-scout-salute",
+          "x": 2420,
+          "y": 570,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.7,
+          "driftSpeed": 2.0,
+          "driftRange": 4,
+          "pauseSec": 4.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": 0,
+            "y": -132,
+            "r": 104,
+            "color": "rgba(246, 198, 112, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "shhz-factory-folk",
+          "patrolId": "shhz-factory-folk",
+          "asset": "npc-shhz-factory-folk",
+          "x": 3445,
+          "y": 570,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.4,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 110, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-rain-umbrella",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "alpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-shhz-rain-river",
+          "x": 48,
+          "y": 734,
+          "scale": 0.80,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "rainy-dusk",
+    "tint": "rgba(62, 82, 106, 0.08)",
+    "tintNight": "rgba(26, 36, 52, 0.18)",
+    "vignette": 0.20
+  }
+}

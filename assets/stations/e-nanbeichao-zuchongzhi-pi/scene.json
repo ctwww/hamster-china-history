@@ -1,0 +1,297 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "祖冲之算圆周率",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 350,
+    "height": 182,
+    "color": "rgba(30, 48, 76, 0.36)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.38,
+      "speed": 0.28
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.26,
+      "density": 0.32,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-zczy-far-hualin": "props/prop-zczy-far-hualin.png",
+    "prop-zczy-midfar-garden": "props/prop-zczy-midfar-garden.png",
+    "prop-zczy-watermill": "props/prop-zczy-watermill.png",
+    "prop-zczy-counting-desk": "props/prop-zczy-counting-desk.png",
+    "prop-zczy-armillary": "props/prop-zczy-armillary.png",
+    "prop-zczy-chariot": "props/prop-zczy-chariot.png",
+    "fg-zczy-bamboo": "props/fg-zczy-bamboo.png"
+  },
+  "npcs": {
+    "npc-zczy-carpenters": "npcs/npc-zczy-carpenters.png",
+    "npc-zczy-zuchongzhi": "npcs/npc-zczy-zuchongzhi.png",
+    "npc-zczy-stargazers": "npcs/npc-zczy-stargazers.png",
+    "npc-zczy-scholars": "npcs/npc-zczy-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 68,
+      "topColor": "rgba(22, 36, 58, 0)",
+      "midColor": "rgba(34, 48, 68, 0.30)",
+      "bottomColor": "rgba(18, 24, 36, 0.44)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.28,
+    "mistColor": "rgba(36, 56, 84, 0.34)",
+    "mistTop": 342,
+    "items": [
+      {
+        "asset": "prop-zczy-far-hualin",
+        "x": 520,
+        "y": 430,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.34,
+        "edgeFeather": 120,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-hualin-garden",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthTint": "rgba(18, 30, 52, 0.30)",
+      "depthAlpha": 0.80,
+      "items": [
+        {
+          "asset": "prop-zczy-midfar-garden",
+          "x": 0,
+          "y": 534,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(18, 28, 46, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-zczy-watermill",
+          "x": 460,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 196, "ry": 10, "alpha": 0.36 },
+          "glow": {
+            "x": 152,
+            "y": -146,
+            "r": 96,
+            "color": "rgba(246, 186, 98, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-zczy-counting-desk",
+          "x": 1480,
+          "y": 558,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 158, "ry": 10, "alpha": 0.38 },
+          "glow": {
+            "x": 20,
+            "y": -110,
+            "r": 152,
+            "color": "rgba(248, 186, 94, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-zczy-armillary",
+          "x": 2210,
+          "y": 558,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 124, "ry": 10, "alpha": 0.36 },
+          "glow": {
+            "x": -36,
+            "y": -82,
+            "r": 88,
+            "color": "rgba(168, 212, 232, 0.20)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-zczy-chariot",
+          "x": 3040,
+          "y": 558,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 166, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -144,
+            "r": 122,
+            "color": "rgba(246, 184, 96, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "zczy-carpenters",
+          "patrolId": "zczy-carpenters",
+          "asset": "npc-zczy-carpenters",
+          "x": 850,
+          "y": 562,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "zczy-zuchongzhi",
+          "patrolId": "zczy-zuchongzhi",
+          "asset": "npc-zczy-zuchongzhi",
+          "x": 1795,
+          "y": 562,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -12,
+            "y": -128,
+            "r": 108,
+            "color": "rgba(250, 198, 108, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "zczy-stargazers",
+          "patrolId": "zczy-stargazers",
+          "asset": "npc-zczy-stargazers",
+          "x": 2430,
+          "y": 562,
+          "scale": 0.228,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 80, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "zczy-scholars",
+          "patrolId": "zczy-scholars",
+          "asset": "npc-zczy-scholars",
+          "x": 3385,
+          "y": 562,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-bamboo-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-zczy-bamboo",
+          "x": 200,
+          "y": 736,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-zczy-bamboo",
+          "x": 3660,
+          "y": 736,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "celadon-mist",
+    "tint": "rgba(22, 38, 66, 0.12)",
+    "tintNight": "rgba(18, 30, 52, 0.18)",
+    "vignette": 0.19
+  }
+}

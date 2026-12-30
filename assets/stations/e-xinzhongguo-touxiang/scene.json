@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "日本投降",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 376,
+    "height": 148,
+    "color": "rgba(248, 224, 178, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.42,
+      "speed": 0.34
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.18,
+      "density": 0.36,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-tx-far-city-hills": "props/prop-tx-far-city-hills.png",
+    "prop-tx-midfar-victory": "props/prop-tx-midfar-victory.png",
+    "prop-tx-lantern-celebration": "props/prop-tx-lantern-celebration.png",
+    "prop-tx-nanjing-hall": "props/prop-tx-nanjing-hall.png",
+    "prop-tx-drum-street": "props/prop-tx-drum-street.png",
+    "fg-tx-wutong-leaves": "props/fg-tx-wutong-leaves.png"
+  },
+  "npcs": {
+    "npc-tx-cq-yanan-crowd": "npcs/npc-tx-cq-yanan-crowd.png",
+    "npc-tx-surrender-reps": "npcs/npc-tx-surrender-reps.png",
+    "npc-tx-newsboy-drum": "npcs/npc-tx-newsboy-drum.png",
+    "npc-tx-reunion-family": "npcs/npc-tx-reunion-family.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 210, 174, 0)",
+      "midColor": "rgba(176, 152, 122, 0.20)",
+      "bottomColor": "rgba(108, 92, 74, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(246, 226, 188, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-tx-far-city-hills",
+        "x": 640,
+        "y": 478,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-victory-corridor",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.62,
+      "depthTint": "rgba(244, 224, 186, 0.22)",
+      "items": [
+        {
+          "asset": "prop-tx-midfar-victory",
+          "x": 0,
+          "y": 552,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(64, 50, 38, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "touxiang-lantern-corner",
+          "asset": "prop-tx-lantern-celebration",
+          "x": 450,
+          "y": 560,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 208, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": 92,
+            "y": -176,
+            "r": 148,
+            "color": "rgba(255, 178, 92, 0.32)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "touxiang-nanjing-hall",
+          "asset": "prop-tx-nanjing-hall",
+          "x": 1520,
+          "y": 564,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 222, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -152,
+            "r": 168,
+            "color": "rgba(255, 228, 166, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "touxiang-drum-street",
+          "asset": "prop-tx-drum-street",
+          "x": 2970,
+          "y": 560,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 242, "ry": 11, "alpha": 0.35 },
+          "glow": {
+            "x": -148,
+            "y": -200,
+            "r": 120,
+            "color": "rgba(255, 198, 120, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "tx-cq-yanan-crowd",
+          "patrolId": "tx-cq-yanan-crowd",
+          "asset": "npc-tx-cq-yanan-crowd",
+          "x": 890,
+          "y": 566,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 4.2,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -18,
+            "y": -162,
+            "r": 100,
+            "color": "rgba(255, 184, 96, 0.30)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "id": "tx-surrender-reps",
+          "patrolId": "tx-surrender-reps",
+          "asset": "npc-tx-surrender-reps",
+          "x": 1855,
+          "y": 566,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 18,
+            "y": -118,
+            "r": 96,
+            "color": "rgba(255, 226, 152, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "tx-newsboy-drum",
+          "patrolId": "tx-newsboy-drum",
+          "asset": "npc-tx-newsboy-drum",
+          "x": 2480,
+          "y": 566,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.7,
+          "driftSpeed": 4.4,
+          "driftRange": 9,
+          "pauseSec": 2.9,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "tx-reunion-family",
+          "patrolId": "tx-reunion-family",
+          "asset": "npc-tx-reunion-family",
+          "x": 3430,
+          "y": 566,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 68,
+            "y": -132,
+            "r": 84,
+            "color": "rgba(255, 224, 152, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-wutong-frame",
+      "zOrder": "foreground",
+      "parallax": 1.12,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-tx-wutong-leaves",
+          "x": -110,
+          "y": 654,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-tx-wutong-leaves",
+          "x": 3510,
+          "y": 654,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 174, 0.06)",
+    "tintNight": "rgba(38, 36, 52, 0.14)",
+    "vignette": 0.16
+  }
+}

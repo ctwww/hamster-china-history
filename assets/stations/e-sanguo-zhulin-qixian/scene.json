@@ -1,0 +1,254 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "10-sanguo",
+  "title": "竹林七贤会",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 372,
+    "height": 156,
+    "color": "rgba(228, 236, 214, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "leaves",
+      "alpha": 0.28,
+      "density": 0.32,
+      "speed": 0.32
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.16,
+      "density": 0.30,
+      "speed": 0.24
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-zlq-far-taihang": "props/prop-zlq-far-taihang.png",
+    "prop-zlq-midfar-bamboo": "props/prop-zlq-midfar-bamboo.png",
+    "prop-zlq-forge-willow": "props/prop-zlq-forge-willow.png",
+    "prop-zlq-qin-stones": "props/prop-zlq-qin-stones.png",
+    "prop-zlq-wine-pines": "props/prop-zlq-wine-pines.png",
+    "fg-zlq-bamboo": "props/fg-zlq-bamboo.png"
+  },
+  "npcs": {
+    "npc-zlq-villagers": "npcs/npc-zlq-villagers.png",
+    "npc-zlq-jikang-xiangxiu": "npcs/npc-zlq-jikang-xiangxiu.png",
+    "npc-zlq-five-sages": "npcs/npc-zlq-five-sages.png",
+    "npc-zlq-taixue-youths": "npcs/npc-zlq-taixue-youths.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 228, 206, 0)",
+      "midColor": "rgba(134, 158, 128, 0.20)",
+      "bottomColor": "rgba(74, 92, 68, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(196, 220, 212, 0.22)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-zlq-far-taihang",
+        "x": 640,
+        "y": 452,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-shanyang-bamboo",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "depthTint": "rgba(218, 232, 214, 0.06)",
+      "items": [
+        {
+          "asset": "prop-zlq-midfar-bamboo",
+          "x": 0,
+          "y": 554,
+          "scale": 0.58,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 66, 52, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-zlq-forge-willow",
+          "x": 470,
+          "y": 558,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 164, "ry": 11, "alpha": 0.32 },
+          "glow": {
+            "x": 24,
+            "y": -42,
+            "r": 62,
+            "color": "rgba(255, 162, 86, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-zlq-qin-stones",
+          "x": 1470,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 158, "ry": 11, "alpha": 0.32 }
+        },
+        {
+          "asset": "prop-zlq-wine-pines",
+          "x": 2945,
+          "y": 558,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 184, "ry": 11, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "zlq-villagers",
+          "patrolId": "zlq-villagers",
+          "asset": "npc-zlq-villagers",
+          "x": 840,
+          "y": 564,
+          "scale": 0.266,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "zlq-jikang-xiangxiu",
+          "patrolId": "zlq-jikang-xiangxiu",
+          "asset": "npc-zlq-jikang-xiangxiu",
+          "x": 1785,
+          "y": 564,
+          "scale": 0.286,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.5,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 120, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -38,
+            "y": -86,
+            "r": 96,
+            "color": "rgba(255, 240, 192, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "zlq-five-sages",
+          "patrolId": "zlq-five-sages",
+          "asset": "npc-zlq-five-sages",
+          "x": 2420,
+          "y": 564,
+          "scale": 0.405,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 2.5,
+          "driftRange": 4,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 186, "ry": 9, "alpha": 0.34 }
+        },
+        {
+          "id": "zlq-taixue-youths",
+          "patrolId": "zlq-taixue-youths",
+          "asset": "npc-zlq-taixue-youths",
+          "x": 3360,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-bamboo-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-zlq-bamboo",
+          "x": 20,
+          "y": 370,
+          "scale": 0.44,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 242, 210, 0.05)",
+    "tintNight": "rgba(32, 46, 44, 0.14)",
+    "vignette": 0.15
+  }
+}

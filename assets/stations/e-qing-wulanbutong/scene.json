@@ -1,0 +1,292 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "乌兰布通之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 318,
+    "height": 156,
+    "color": "rgba(226, 198, 158, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.44,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-wlbt-far-redhill": "props/prop-wlbt-far-redhill.png",
+    "prop-wlbt-midfar-steppe": "props/prop-wlbt-midfar-steppe.png",
+    "prop-wlbt-camel-supply": "props/prop-wlbt-camel-supply.png",
+    "prop-wlbt-cannon-post": "props/prop-wlbt-cannon-post.png",
+    "prop-wlbt-camel-fort": "props/prop-wlbt-camel-fort.png",
+    "fg-wlbt-steppe-grass": "props/fg-wlbt-steppe-grass.png"
+  },
+  "npcs": {
+    "npc-wlbt-camel-drivers": "npcs/npc-wlbt-camel-drivers.png",
+    "npc-wlbt-fuquan": "npcs/npc-wlbt-fuquan.png",
+    "npc-wlbt-tongguogang": "npcs/npc-wlbt-tongguogang.png",
+    "npc-wlbt-dzungar": "npcs/npc-wlbt-dzungar.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 192, 148, 0)",
+      "midColor": "rgba(166, 138, 102, 0.22)",
+      "bottomColor": "rgba(96, 74, 54, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(196, 208, 222, 0.22)",
+    "mistTop": 310,
+    "items": [
+      {
+        "asset": "prop-wlbt-far-redhill",
+        "x": 640,
+        "y": 478,
+        "scale": 0.45,
+        "anchorY": 1.0,
+        "alpha": 0.62,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-wulanbutong-steppe",
+      "zOrder": "behind-road",
+      "parallax": 0.34,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-wlbt-midfar-steppe",
+          "x": 0,
+          "y": 562,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 44, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-wlbt-camel-supply",
+          "x": 470,
+          "y": 558,
+          "scale": 0.49,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 228,
+            "ry": 11,
+            "alpha": 0.36
+          }
+        },
+        {
+          "asset": "prop-wlbt-cannon-post",
+          "x": 1965,
+          "y": 560,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 200,
+            "ry": 11,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 74,
+            "y": -112,
+            "r": 120,
+            "color": "rgba(255, 214, 146, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-wlbt-camel-fort",
+          "x": 2990,
+          "y": 560,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 212,
+            "ry": 11,
+            "alpha": 0.36
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "wlbt-camel-drivers",
+          "patrolId": "wlbt-camel-drivers",
+          "asset": "npc-wlbt-camel-drivers",
+          "x": 880,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 88,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "wlbt-fuquan",
+          "patrolId": "wlbt-fuquan",
+          "asset": "npc-wlbt-fuquan",
+          "x": 1560,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 94,
+            "ry": 8,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 18,
+            "y": -134,
+            "r": 92,
+            "color": "rgba(255, 216, 134, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "wlbt-tongguogang",
+          "patrolId": "wlbt-tongguogang",
+          "asset": "npc-wlbt-tongguogang",
+          "x": 2355,
+          "y": 562,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 92,
+            "ry": 8,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 12,
+            "y": -132,
+            "r": 94,
+            "color": "rgba(255, 224, 154, 0.26)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "wlbt-dzungar",
+          "patrolId": "wlbt-dzungar",
+          "asset": "npc-wlbt-dzungar",
+          "x": 3420,
+          "y": 562,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 100,
+            "ry": 8,
+            "alpha": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-steppe-grass-frame",
+      "zOrder": "foreground",
+      "parallax": 1.05,
+      "depthAlpha": 0.76,
+      "items": [
+        {
+          "asset": "fg-wlbt-steppe-grass",
+          "x": 140,
+          "y": 726,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-wlbt-steppe-grass",
+          "x": 3520,
+          "y": 726,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "crimson-epic",
+    "tint": "rgba(232, 186, 134, 0.05)",
+    "tintNight": "rgba(32, 38, 52, 0.16)",
+    "vignette": 0.18
+  }
+}

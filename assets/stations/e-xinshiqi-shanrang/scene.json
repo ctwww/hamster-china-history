@@ -1,0 +1,245 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "01-xinshiqi",
+  "title": "尧舜禅让",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(244, 224, 186, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.44,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.32
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-sr-far-lishan": "props/prop-sr-far-lishan.png",
+    "prop-sr-midfar-pingyang": "props/prop-sr-midfar-pingyang.png",
+    "prop-sr-drum-wood": "props/prop-sr-drum-wood.png",
+    "prop-sr-thatch-hall": "props/prop-sr-thatch-hall.png",
+    "prop-sr-pottery-corridor": "props/prop-sr-pottery-corridor.png",
+    "fg-sr-cypress": "props/fg-sr-cypress.png"
+  },
+  "npcs": {
+    "npc-sr-elders": "npcs/npc-sr-elders.png",
+    "npc-sr-yao-shun": "npcs/npc-sr-yao-shun.png",
+    "npc-sr-commoners": "npcs/npc-sr-commoners.png",
+    "npc-sr-family-danzhu": "npcs/npc-sr-family-danzhu.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(242, 224, 188, 0)",
+      "midColor": "rgba(196, 174, 134, 0.20)",
+      "bottomColor": "rgba(124, 112, 88, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(232, 224, 206, 0.24)",
+    "mistTop": 362,
+    "items": [
+      {
+        "asset": "prop-sr-far-lishan",
+        "x": 640,
+        "y": 518,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-pingyang-lishan",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-sr-midfar-pingyang",
+          "x": 0,
+          "y": 560,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 116,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 58, 36, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-sr-drum-wood",
+          "x": 460,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 155, "ry": 11, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-sr-thatch-hall",
+          "x": 1780,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 265, "ry": 13, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-sr-pottery-corridor",
+          "x": 2970,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 270, "ry": 12, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "sr-elders",
+          "patrolId": "sr-elders",
+          "asset": "npc-sr-elders",
+          "x": 745,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "sr-yao-shun",
+          "patrolId": "sr-yao-shun",
+          "asset": "npc-sr-yao-shun",
+          "x": 1735,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.4,
+          "driftRange": 6,
+          "pauseSec": 4.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 9, "alpha": 0.36 },
+          "glow": {
+            "x": 4,
+            "y": -118,
+            "r": 96,
+            "color": "rgba(255, 222, 152, 0.22)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "sr-commoners",
+          "patrolId": "sr-commoners",
+          "asset": "npc-sr-commoners",
+          "x": 2480,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "sr-family-danzhu",
+          "patrolId": "sr-family-danzhu",
+          "asset": "npc-sr-family-danzhu",
+          "x": 3460,
+          "y": 564,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 2.6,
+          "driftRange": 6,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    }
+  ],
+  "foreground": {
+    "parallax": 1.14,
+    "depthBlurAlpha": 0.86,
+    "tint": "rgba(66, 52, 34, 0.08)",
+    "tileWidth": 1920,
+    "items": [
+      {
+        "asset": "fg-sr-cypress",
+        "x": 200,
+        "y": 738,
+        "scale": 0.34,
+        "anchorY": 1.0,
+        "alpha": 0.88
+      }
+    ]
+  },
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 170, 0.05)",
+    "tintNight": "rgba(42, 38, 52, 0.14)",
+    "vignette": 0.15
+  }
+}

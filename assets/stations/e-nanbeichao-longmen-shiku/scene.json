@@ -1,0 +1,272 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "开凿龙门石窟",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 152,
+    "color": "rgba(232, 238, 232, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "leaves",
+      "alpha": 0.34,
+      "density": 0.40,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.34,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-lmsk-far-yique": "props/prop-lmsk-far-yique.png",
+    "prop-lmsk-midfar-longmen": "props/prop-lmsk-midfar-longmen.png",
+    "prop-lmsk-small-niches": "props/prop-lmsk-small-niches.png",
+    "prop-lmsk-guyang-stele": "props/prop-lmsk-guyang-stele.png",
+    "prop-lmsk-binyang-cave": "props/prop-lmsk-binyang-cave.png",
+    "prop-lmsk-binyang-boat": "props/prop-lmsk-binyang-boat.png",
+    "fg-lmsk-willow": "props/fg-lmsk-willow.png"
+  },
+  "npcs": {
+    "npc-lmsk-folk-niche": "npcs/npc-lmsk-folk-niche.png",
+    "npc-lmsk-calligrapher": "npcs/npc-lmsk-calligrapher.png",
+    "npc-lmsk-baizheng": "npcs/npc-lmsk-baizheng.png",
+    "npc-lmsk-yi-boatmen": "npcs/npc-lmsk-yi-boatmen.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 228, 224, 0)",
+      "midColor": "rgba(148, 162, 158, 0.18)",
+      "bottomColor": "rgba(86, 100, 102, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(210, 226, 230, 0.24)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-lmsk-far-yique",
+        "x": 640,
+        "y": 478,
+        "scale": 0.54,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-longmen-cliffs",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-lmsk-midfar-longmen",
+          "x": 0,
+          "y": 530,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 74, 80, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-lmsk-small-niches",
+          "x": 865,
+          "y": 562,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 212, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-lmsk-guyang-stele",
+          "x": 1785,
+          "y": 562,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 204, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-lmsk-binyang-cave",
+          "x": 2480,
+          "y": 562,
+          "scale": 0.49,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 224, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -94,
+            "r": 152,
+            "color": "rgba(255, 232, 178, 0.24)",
+            "pulseAmp": 0.09,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-lmsk-binyang-boat",
+          "x": 3395,
+          "y": 572,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 12,
+          "shadow": { "rx": 220, "ry": 9, "alpha": 0.28 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "lmsk-folk-niche",
+          "patrolId": "lmsk-folk-niche",
+          "asset": "npc-lmsk-folk-niche",
+          "x": 465,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "lmsk-calligrapher",
+          "patrolId": "lmsk-calligrapher",
+          "asset": "npc-lmsk-calligrapher",
+          "x": 1475,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "lmsk-baizheng",
+          "patrolId": "lmsk-baizheng",
+          "asset": "npc-lmsk-baizheng",
+          "x": 2850,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -24,
+            "y": -136,
+            "r": 90,
+            "color": "rgba(255, 224, 152, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "lmsk-yi-boatmen",
+          "patrolId": "lmsk-yi-boatmen",
+          "asset": "npc-lmsk-yi-boatmen",
+          "x": 3255,
+          "y": 547,
+          "scale": 0.215,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.2,
+          "driftSpeed": 4.0,
+          "driftRange": 7,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 6, "alpha": 0.28 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.04,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-lmsk-willow",
+          "x": 55,
+          "y": 164,
+          "scale": 0.42,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-lmsk-willow",
+          "x": 3685,
+          "y": 160,
+          "scale": 0.40,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 232, 198, 0.05)",
+    "tintNight": "rgba(38, 44, 56, 0.14)",
+    "vignette": 0.16
+  }
+}

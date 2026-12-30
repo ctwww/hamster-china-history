@@ -1,0 +1,240 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "03-shang",
+  "title": "孟津观兵",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 358,
+    "height": 168,
+    "color": "rgba(218, 206, 184, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.50,
+      "speed": 0.48
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.56
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-mj-far-yellowriver": "props/prop-mj-far-yellowriver.png",
+    "prop-mj-midfar-crossing": "props/prop-mj-midfar-crossing.png",
+    "prop-mj-ferry-boat": "props/prop-mj-ferry-boat.png",
+    "prop-mj-command-altar": "props/prop-mj-command-altar.png",
+    "prop-mj-zhou-chariot": "props/prop-mj-zhou-chariot.png",
+    "prop-mj-wind": "props/prop-mj-wind.png"
+  },
+  "npcs": {
+    "npc-mj-boatmen": "npcs/npc-mj-boatmen.png",
+    "npc-mj-kingwu": "npcs/npc-mj-kingwu.png",
+    "npc-mj-jiangshang": "npcs/npc-mj-jiangshang.png",
+    "npc-mj-lords-troops": "npcs/npc-mj-lords-troops.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(214, 198, 170, 0)",
+      "midColor": "rgba(156, 134, 102, 0.22)",
+      "bottomColor": "rgba(98, 82, 60, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(218, 208, 190, 0.24)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-mj-far-yellowriver",
+        "x": 520,
+        "y": 470,
+        "scale": 0.36,
+        "anchorY": 1.0,
+        "alpha": 0.68,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-mj-crossing",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-mj-midfar-crossing",
+          "x": 0,
+          "y": 562,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 160,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(44, 38, 32, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-mj-ferry-boat",
+          "x": 420,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 30,
+          "shadow": { "rx": 210, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-mj-command-altar",
+          "x": 1660,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 30,
+          "shadow": { "rx": 225, "ry": 12, "alpha": 0.38 }
+        },
+        {
+          "asset": "prop-mj-zhou-chariot",
+          "x": 2940,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 30,
+          "shadow": { "rx": 240, "ry": 12, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "mj-boatmen",
+          "patrolId": "mj-boatmen",
+          "asset": "npc-mj-boatmen",
+          "x": 880,
+          "y": 560,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "mj-kingwu",
+          "patrolId": "mj-kingwu",
+          "asset": "npc-mj-kingwu",
+          "x": 1910,
+          "y": 562,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "mj-jiangshang",
+          "patrolId": "mj-jiangshang",
+          "asset": "npc-mj-jiangshang",
+          "x": 2365,
+          "y": 560,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "mj-lords-troops",
+          "patrolId": "mj-lords-troops",
+          "asset": "npc-mj-lords-troops",
+          "x": 3500,
+          "y": 560,
+          "scale": 0.325,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.1,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "foreground",
+      "zOrder": "foreground",
+      "parallax": 1.48,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-mj-wind",
+          "x": 0,
+          "y": 720,
+          "scale": 0.62,
+          "anchorX": 0.0,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 160,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(232, 188, 124, 0.06)",
+    "tintNight": "rgba(38, 46, 56, 0.14)",
+    "vignette": 0.20
+  }
+}

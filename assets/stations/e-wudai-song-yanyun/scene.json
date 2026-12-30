@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "石敬瑭割燕云",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(130, 146, 162, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.36,
+      "speed": 0.26
+    },
+    {
+      "preset": "snow",
+      "alpha": 0.22,
+      "density": 0.26,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yyy-far-yanshan": "props/prop-yyy-far-yanshan.png",
+    "prop-yyy-midfar-yanyun": "props/prop-yyy-midfar-yanyun.png",
+    "prop-yyy-yanyun-farm": "props/prop-yyy-yanyun-farm.png",
+    "prop-yyy-map-table": "props/prop-yyy-map-table.png",
+    "prop-yyy-yanmen-envoys": "props/prop-yyy-yanmen-envoys.png",
+    "fg-yyy-north-mist": "props/fg-yyy-north-mist.png"
+  },
+  "npcs": {
+    "npc-yyy-border-folk": "npcs/npc-yyy-border-folk.png",
+    "npc-yyy-shijingtang-sang": "npcs/npc-yyy-shijingtang-sang.png",
+    "npc-yyy-liuzhiyuan": "npcs/npc-yyy-liuzhiyuan.png",
+    "npc-yyy-khitan-envoys": "npcs/npc-yyy-khitan-envoys.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(116, 130, 144, 0)",
+      "midColor": "rgba(96, 104, 114, 0.22)",
+      "bottomColor": "rgba(62, 66, 72, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(148, 162, 174, 0.22)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-yyy-far-yanshan",
+        "x": 640,
+        "y": 510,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yanyun-corridor",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-yyy-midfar-yanyun",
+          "x": 0,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 108,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(42, 50, 60, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-yyy-yanyun-farm",
+          "x": 460,
+          "y": 566,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-yyy-map-table",
+          "x": 1980,
+          "y": 564,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 202, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -78,
+            "r": 148,
+            "color": "rgba(232, 198, 146, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "asset": "prop-yyy-yanmen-envoys",
+          "x": 3040,
+          "y": 564,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yyy-border-folk",
+          "patrolId": "yyy-border-folk",
+          "asset": "npc-yyy-border-folk",
+          "x": 860,
+          "y": 562,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "yyy-shijingtang-sang",
+          "patrolId": "yyy-shijingtang-sang",
+          "asset": "npc-yyy-shijingtang-sang",
+          "x": 1700,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 54,
+            "y": -118,
+            "r": 88,
+            "color": "rgba(216, 108, 92, 0.22)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "yyy-liuzhiyuan",
+          "patrolId": "yyy-liuzhiyuan",
+          "asset": "npc-yyy-liuzhiyuan",
+          "x": 2340,
+          "y": 562,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "yyy-khitan-envoys",
+          "patrolId": "yyy-khitan-envoys",
+          "asset": "npc-yyy-khitan-envoys",
+          "x": 3420,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.8,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -24,
+            "y": -130,
+            "r": 90,
+            "color": "rgba(235, 198, 108, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-north-mist-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-yyy-north-mist",
+          "x": 140,
+          "y": 648,
+          "scale": 0.44,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-yyy-north-mist",
+          "x": 3650,
+          "y": 648,
+          "scale": 0.44,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(96, 114, 134, 0.06)",
+    "tintNight": "rgba(32, 38, 48, 0.16)",
+    "vignette": 0.18
+  }
+}

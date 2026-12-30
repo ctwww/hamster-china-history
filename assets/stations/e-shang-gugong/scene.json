@@ -1,0 +1,220 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "03-shang",
+  "title": "古公迁岐",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(244, 224, 186, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.46,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.32,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-gg-far-qishan": "props/prop-gg-far-qishan.png",
+    "prop-gg-midfar-zhouyuan": "props/prop-gg-midfar-zhouyuan.png",
+    "prop-gg-ferry-cart": "props/prop-gg-ferry-cart.png",
+    "prop-gg-fengchu-wall": "props/prop-gg-fengchu-wall.png",
+    "prop-gg-fertile-field": "props/prop-gg-fertile-field.png"
+  },
+  "npcs": {
+    "npc-gg-bin-migrants": "npcs/npc-gg-bin-migrants.png",
+    "npc-gg-gugong-family": "npcs/npc-gg-gugong-family.png",
+    "npc-gg-builders": "npcs/npc-gg-builders.png",
+    "npc-gg-farmers": "npcs/npc-gg-farmers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 214, 180, 0)",
+      "midColor": "rgba(182, 152, 112, 0.22)",
+      "bottomColor": "rgba(116, 98, 72, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(242, 226, 194, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-gg-far-qishan",
+        "x": 560,
+        "y": 536,
+        "scale": 0.72,
+        "anchorY": 1.0,
+        "alpha": 0.74,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-zhouyuan-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-gg-midfar-zhouyuan",
+          "x": -140,
+          "y": 566,
+          "scale": 0.80,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 64,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 40, 28, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-gg-ferry-cart",
+          "x": 390,
+          "y": 556,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 166, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-gg-fengchu-wall",
+          "x": 1925,
+          "y": 556,
+          "scale": 0.325,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 224, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-gg-fertile-field",
+          "x": 3010,
+          "y": 557,
+          "scale": 0.200,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 132, "ry": 10, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "gg-bin-migrants",
+          "patrolId": "gg-bin-migrants",
+          "asset": "npc-gg-bin-migrants",
+          "x": 920,
+          "y": 562,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 12,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "gg-gugong-family",
+          "patrolId": "gg-gugong-family",
+          "asset": "npc-gg-gugong-family",
+          "x": 1480,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 10,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 146, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "gg-builders",
+          "patrolId": "gg-builders",
+          "asset": "npc-gg-builders",
+          "x": 2370,
+          "y": 561,
+          "scale": 0.250,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 144, "ry": 9, "alpha": 0.36 }
+        },
+        {
+          "id": "gg-farmers",
+          "patrolId": "gg-farmers",
+          "asset": "npc-gg-farmers",
+          "x": 3420,
+          "y": 562,
+          "scale": 0.250,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 214, 152, 0.06)",
+    "tintNight": "rgba(36, 42, 54, 0.14)",
+    "vignette": 0.18
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "苏轼谪黄州",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 158,
+    "color": "rgba(156, 184, 214, 0.22)"
+  },
+  "waterStrip": {
+    "y": 520,
+    "height": 44,
+    "topColor": "rgba(44, 68, 98, 0.06)",
+    "midColor": "rgba(38, 62, 92, 0.38)",
+    "bottomColor": "rgba(26, 44, 68, 0.56)",
+    "shimmerColor": "rgba(226, 238, 250, 0.38)",
+    "rippleColor": "rgba(186, 208, 232, 0.26)",
+    "alpha": 0.76,
+    "density": 1.12,
+    "parallax": 0.94
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.50,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hz-moon": "props/prop-hz-moon.png",
+    "prop-hz-far-river": "props/prop-hz-far-river.png",
+    "prop-hz-midfar-cliff": "props/prop-hz-midfar-cliff.png",
+    "prop-hz-xuetang-hut": "props/prop-hz-xuetang-hut.png",
+    "prop-hz-redcliff-stove": "props/prop-hz-redcliff-stove.png",
+    "prop-hz-cliff-pier": "props/prop-hz-cliff-pier.png",
+    "fg-hz-pine": "props/fg-hz-pine.png"
+  },
+  "npcs": {
+    "npc-hz-family": "npcs/npc-hz-family.png",
+    "npc-hz-sushi-boat": "npcs/npc-hz-sushi-boat.png",
+    "npc-hz-chenjichang": "npcs/npc-hz-chenjichang.png",
+    "npc-hz-scholars": "npcs/npc-hz-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(166, 192, 218, 0)",
+      "midColor": "rgba(92, 114, 142, 0.22)",
+      "bottomColor": "rgba(42, 52, 68, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(150, 178, 210, 0.22)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-hz-far-river",
+        "x": 640,
+        "y": 524,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "sky-moon",
+      "zOrder": "behind-road",
+      "parallax": 0.08,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-hz-moon",
+          "x": 2220,
+          "y": 192,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "shadow": false,
+          "glow": {
+            "x": 0,
+            "y": -80,
+            "r": 195,
+            "color": "rgba(210, 228, 250, 0.24)",
+            "pulseAmp": 0.06,
+            "pulseFreq": 1.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "midfar-redcliff-shore",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-hz-midfar-cliff",
+          "x": 0,
+          "y": 562,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(24, 38, 58, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hz-xuetang-hut",
+          "x": 460,
+          "y": 558,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.34 },
+          "glow": [
+            { "x": -62, "y": -148, "r": 64, "color": "rgba(255, 204, 122, 0.28)", "pulseAmp": 0.10, "pulseFreq": 2.2 },
+            { "x": 58, "y": -148, "r": 64, "color": "rgba(255, 204, 122, 0.28)", "pulseAmp": 0.10, "pulseFreq": 2.5 },
+            { "x": -120, "y": -105, "r": 72, "color": "rgba(255, 194, 108, 0.22)", "pulseAmp": 0.08, "pulseFreq": 2.0 },
+            { "x": 118, "y": -105, "r": 72, "color": "rgba(255, 194, 108, 0.22)", "pulseAmp": 0.08, "pulseFreq": 2.3 }
+          ]
+        },
+        {
+          "asset": "prop-hz-redcliff-stove",
+          "x": 1560,
+          "y": 558,
+          "scale": 0.195,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 142, "ry": 9, "alpha": 0.32 },
+          "glow": [
+            { "x": 0, "y": -82, "r": 68, "color": "rgba(255, 142, 68, 0.30)", "pulseAmp": 0.16, "pulseFreq": 3.2 },
+            { "x": 108, "y": -76, "r": 58, "color": "rgba(255, 208, 128, 0.28)", "pulseAmp": 0.12, "pulseFreq": 2.4 }
+          ]
+        },
+        {
+          "asset": "prop-hz-cliff-pier",
+          "x": 3200,
+          "y": 556,
+          "scale": 0.315,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 220, "ry": 12, "alpha": 0.34 },
+          "glow": {
+            "x": 72,
+            "y": -158,
+            "r": 68,
+            "color": "rgba(255, 206, 126, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hz-family",
+          "patrolId": "hz-family",
+          "asset": "npc-hz-family",
+          "x": 920,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.6,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "hz-sushi-boat",
+          "patrolId": "hz-sushi-boat",
+          "asset": "npc-hz-sushi-boat",
+          "x": 2040,
+          "y": 566,
+          "scale": 0.260,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 1.4,
+          "driftSpeed": 3.2,
+          "driftRange": 10,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 148, "ry": 9, "alpha": 0.34 }
+        },
+        {
+          "id": "hz-chenjichang",
+          "patrolId": "hz-chenjichang",
+          "asset": "npc-hz-chenjichang",
+          "x": 2820,
+          "y": 562,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.4,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 8, "alpha": 0.34 }
+        },
+        {
+          "id": "hz-scholars",
+          "patrolId": "hz-scholars",
+          "asset": "npc-hz-scholars",
+          "x": 3520,
+          "y": 562,
+          "scale": 0.250,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "fg-pine-frame",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-hz-pine",
+          "x": 110,
+          "y": 440,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "moonlit-river",
+      "strength": 0.42,
+      "multiply": "rgba(186, 204, 228, 0.08)",
+      "softLight": "rgba(156, 186, 224, 0.12)",
+      "screen": "rgba(232, 240, 252, 0.03)",
+      "vignette": "rgba(14, 22, 38, 0.20)",
+      "halationColor": "rgba(210, 228, 248, 1)",
+      "halationAlpha": 0.035
+    },
+    "tint": "rgba(182, 210, 242, 0.03)",
+    "tintNight": "rgba(20, 32, 52, 0.14)",
+    "vignette": 0.18
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "13-sui",
+  "title": "创行科举",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 360,
+    "height": 152,
+    "color": "rgba(236, 224, 194, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-kj-far-zhongnan": "props/prop-kj-far-zhongnan.png",
+    "prop-kj-midfar-daxing": "props/prop-kj-midfar-daxing.png",
+    "prop-kj-city-gate": "props/prop-kj-city-gate.png",
+    "prop-kj-exam-hall": "props/prop-kj-exam-hall.png",
+    "prop-kj-zhuque-tree": "props/prop-kj-zhuque-tree.png",
+    "fg-kj-sophora": "props/fg-kj-sophora.png"
+  },
+  "npcs": {
+    "npc-kj-poor-scholar": "npcs/npc-kj-poor-scholar.png",
+    "npc-kj-candidates": "npcs/npc-kj-candidates.png",
+    "npc-kj-examiners": "npcs/npc-kj-examiners.png",
+    "npc-kj-elders": "npcs/npc-kj-elders.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 224, 200, 0)",
+      "midColor": "rgba(154, 146, 128, 0.18)",
+      "bottomColor": "rgba(92, 86, 74, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.18,
+    "mistColor": "rgba(176, 202, 210, 0.20)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-kj-far-zhongnan",
+        "x": 640,
+        "y": 516,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.58,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-daxing-city",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-kj-midfar-daxing",
+          "x": 0,
+          "y": 566,
+          "scale": 0.72,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 48,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 52, 42, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-kj-city-gate",
+          "x": 460,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 12,
+          "shadow": {
+            "rx": 205,
+            "ry": 11,
+            "alpha": 0.34
+          }
+        },
+        {
+          "asset": "prop-kj-exam-hall",
+          "x": 1840,
+          "y": 554,
+          "scale": 0.72,
+          "anchorY": 1.0,
+          "edgeFeather": 10,
+          "shadow": {
+            "rx": 340,
+            "ry": 11,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": 140,
+            "y": -110,
+            "r": 150,
+            "color": "rgba(255, 236, 186, 0.22)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-kj-zhuque-tree",
+          "x": 3330,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 12,
+          "shadow": {
+            "rx": 195,
+            "ry": 11,
+            "alpha": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "kj-poor-scholar",
+          "patrolId": "kj-poor-scholar",
+          "asset": "npc-kj-poor-scholar",
+          "x": 890,
+          "y": 560,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.5,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 68,
+            "ry": 8,
+            "alpha": 0.34
+          }
+        },
+        {
+          "id": "kj-candidates",
+          "patrolId": "kj-candidates",
+          "asset": "npc-kj-candidates",
+          "x": 1435,
+          "y": 560,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.0,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 140,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "kj-examiners",
+          "patrolId": "kj-examiners",
+          "asset": "npc-kj-examiners",
+          "x": 2580,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 130,
+            "ry": 8,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": -54,
+            "y": -140,
+            "r": 96,
+            "color": "rgba(255, 234, 178, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "kj-elders",
+          "patrolId": "kj-elders",
+          "asset": "npc-kj-elders",
+          "x": 3100,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 100,
+            "ry": 8,
+            "alpha": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-sophora-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-kj-sophora",
+          "x": -240,
+          "y": 215,
+          "scale": 0.44,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 232, 186, 0.05)",
+    "tintNight": "rgba(36, 44, 58, 0.14)",
+    "vignette": 0.15
+  }
+}

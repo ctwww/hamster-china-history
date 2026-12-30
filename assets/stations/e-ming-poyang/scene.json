@@ -1,0 +1,250 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "鄱阳湖水战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-boardwalk",
+  "waterStrip": {
+    "y": 498,
+    "height": 62,
+    "topColor": "rgba(104, 152, 178, 0.14)",
+    "midColor": "rgba(62, 112, 142, 0.34)",
+    "bottomColor": "rgba(32, 62, 84, 0.50)",
+    "shimmerColor": "rgba(238, 232, 218, 0.42)",
+    "rippleColor": "rgba(222, 234, 240, 0.32)",
+    "reflectionColor": "rgba(226, 174, 114, 0.24)",
+    "alpha": 0.72,
+    "density": 1.15,
+    "parallax": 0.92
+  },
+  "horizonMist": {
+    "y": 356,
+    "height": 172,
+    "color": "rgba(214, 224, 228, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.32,
+      "density": 0.48,
+      "speed": 0.46
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.32,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-pyhz-far-kanglang": "props/prop-pyhz-far-kanglang.png",
+    "prop-pyhz-midfar-lake": "props/prop-pyhz-midfar-lake.png",
+    "prop-pyhz-fishing-boats": "props/prop-pyhz-fishing-boats.png",
+    "prop-pyhz-flagship-tower": "props/prop-pyhz-flagship-tower.png",
+    "prop-pyhz-hukou-gate": "props/prop-pyhz-hukou-gate.png",
+    "fg-pyhz-wind": "props/fg-pyhz-wind.png"
+  },
+  "npcs": {
+    "npc-pyhz-fishermen": "npcs/npc-pyhz-fishermen.png",
+    "npc-pyhz-zhuyuanzhang": "npcs/npc-pyhz-zhuyuanzhang.png",
+    "npc-pyhz-chenyouliang": "npcs/npc-pyhz-chenyouliang.png",
+    "npc-pyhz-hukou-guard": "npcs/npc-pyhz-hukou-guard.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(206, 222, 228, 0)",
+      "midColor": "rgba(96, 134, 152, 0.22)",
+      "bottomColor": "rgba(38, 66, 84, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(204, 220, 228, 0.26)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-pyhz-far-kanglang",
+        "x": 640,
+        "y": 538,
+        "scale": 0.72,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-poyang-lake",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-pyhz-midfar-lake",
+          "x": 140,
+          "y": 562,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 54, 68, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-pyhz-fishing-boats",
+          "x": 450,
+          "y": 564,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 200, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-pyhz-flagship-tower",
+          "x": 1960,
+          "y": 564,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 228, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-pyhz-hukou-gate",
+          "x": 3120,
+          "y": 564,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 216, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "pyhz-fishermen",
+          "patrolId": "pyhz-fishermen",
+          "asset": "npc-pyhz-fishermen",
+          "x": 880,
+          "y": 566,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "pyhz-zhuyuanzhang",
+          "patrolId": "pyhz-zhuyuanzhang",
+          "asset": "npc-pyhz-zhuyuanzhang",
+          "x": 1500,
+          "y": 566,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "pyhz-chenyouliang",
+          "patrolId": "pyhz-chenyouliang",
+          "asset": "npc-pyhz-chenyouliang",
+          "x": 2435,
+          "y": 566,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "pyhz-hukou-guard",
+          "patrolId": "pyhz-hukou-guard",
+          "asset": "npc-pyhz-hukou-guard",
+          "x": 3485,
+          "y": 566,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-wind-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-pyhz-wind",
+          "x": 520,
+          "y": 632,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "celadon-mist",
+    "tint": "rgba(218, 232, 240, 0.04)",
+    "tintNight": "rgba(28, 42, 58, 0.16)",
+    "vignette": 0.16
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "02-xia",
+  "title": "太康失国",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 362,
+    "height": 168,
+    "color": "rgba(136, 148, 162, 0.28)"
+  },
+  "waterStrip": {
+    "y": 506,
+    "height": 50,
+    "topColor": "rgba(92, 118, 128, 0.10)",
+    "midColor": "rgba(72, 99, 110, 0.28)",
+    "bottomColor": "rgba(48, 66, 76, 0.38)",
+    "shimmerColor": "rgba(218, 198, 174, 0.26)",
+    "rippleColor": "rgba(182, 196, 204, 0.22)",
+    "reflectionColor": "rgba(148, 168, 178, 0.22)",
+    "alpha": 0.56,
+    "density": 1.0,
+    "parallax": 0.92
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.52,
+      "speed": 0.46
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.42,
+      "density": 0.48,
+      "speed": 0.68
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-tk-far-yiluo": "props/prop-tk-far-yiluo.png",
+    "prop-tk-midfar-luoshui": "props/prop-tk-midfar-luoshui.png",
+    "prop-tk-north-ferry": "props/prop-tk-north-ferry.png",
+    "prop-tk-hunting-cart": "props/prop-tk-hunting-cart.png",
+    "prop-tk-song-pavilion": "props/prop-tk-song-pavilion.png",
+    "prop-tk-fg-reeds": "props/prop-tk-fg-reeds.png"
+  },
+  "npcs": {
+    "npc-tk-houyi": "npcs/npc-tk-houyi.png",
+    "npc-tk-taikang": "npcs/npc-tk-taikang.png",
+    "npc-tk-five-brothers": "npcs/npc-tk-five-brothers.png",
+    "npc-tk-farmers": "npcs/npc-tk-farmers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(176, 168, 152, 0)",
+      "midColor": "rgba(124, 114, 98, 0.22)",
+      "bottomColor": "rgba(68, 60, 50, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(132, 144, 158, 0.24)",
+    "mistTop": 320,
+    "items": [
+      {
+        "asset": "prop-tk-far-yiluo",
+        "x": 640,
+        "y": 468,
+        "scale": 0.88,
+        "anchorY": 1.0,
+        "alpha": 0.66,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-luoshui",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-tk-midfar-luoshui",
+          "x": 0,
+          "y": 542,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 44, 52, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-tk-north-ferry",
+          "x": 460,
+          "y": 560,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 225, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-tk-hunting-cart",
+          "x": 1520,
+          "y": 568,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 248, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-tk-song-pavilion",
+          "x": 3040,
+          "y": 562,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 236, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "tk-houyi",
+          "patrolId": "tk-houyi",
+          "asset": "npc-tk-houyi",
+          "x": 940,
+          "y": 564,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 10,
+          "pauseSec": 3.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "tk-taikang",
+          "patrolId": "tk-taikang",
+          "asset": "npc-tk-taikang",
+          "x": 1960,
+          "y": 564,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.0,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "tk-five-brothers",
+          "patrolId": "tk-five-brothers",
+          "asset": "npc-tk-five-brothers",
+          "x": 2720,
+          "y": 564,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.6,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 128, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "tk-farmers",
+          "patrolId": "tk-farmers",
+          "asset": "npc-tk-farmers",
+          "x": 3560,
+          "y": 564,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "foreground": {
+    "parallax": 1.24,
+    "depthBlurAlpha": 0.58,
+    "tint": "rgba(32, 36, 40, 0.30)",
+    "tileWidth": 1920,
+    "items": [
+      {
+        "asset": "prop-tk-fg-reeds",
+        "x": 360,
+        "y": 724,
+        "scale": 0.28,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "alpha": 0.72
+      },
+      {
+        "asset": "prop-tk-fg-reeds",
+        "x": 1340,
+        "y": 726,
+        "scale": 0.26,
+        "anchorX": 0.5,
+        "anchorY": 1.0,
+        "flipX": true,
+        "alpha": 0.68
+      }
+    ]
+  },
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(88, 102, 118, 0.08)",
+    "tintNight": "rgba(38, 44, 54, 0.16)",
+    "vignette": 0.22
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "侵华日军南京惨案",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 374,
+    "height": 158,
+    "color": "rgba(182, 198, 222, 0.22)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.42,
+      "density": 0.56,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-nj37-far-zijin": "props/prop-nj37-far-zijin.png",
+    "prop-nj37-midfar-jinling": "props/prop-nj37-midfar-jinling.png",
+    "prop-nj37-ginling-arch": "props/prop-nj37-ginling-arch.png",
+    "prop-nj37-safety-zone": "props/prop-nj37-safety-zone.png",
+    "prop-nj37-gulou-clinic": "props/prop-nj37-gulou-clinic.png",
+    "prop-nj37-memorial-wall": "props/prop-nj37-memorial-wall.png",
+    "fg-nj37-peace-candles": "props/fg-nj37-peace-candles.png"
+  },
+  "npcs": {
+    "npc-nj37-vautrin": "npcs/npc-nj37-vautrin.png",
+    "npc-nj37-rabe-rescuers": "npcs/npc-nj37-rabe-rescuers.png",
+    "npc-nj37-medics": "npcs/npc-nj37-medics.png",
+    "npc-nj37-peace-candles": "npcs/npc-nj37-peace-candles.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(176, 188, 206, 0)",
+      "midColor": "rgba(96, 108, 128, 0.24)",
+      "bottomColor": "rgba(48, 56, 72, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(164, 182, 208, 0.22)",
+    "mistTop": 364,
+    "items": [
+      {
+        "asset": "prop-nj37-far-zijin",
+        "x": 420,
+        "y": 462,
+        "scale": 0.46,
+        "anchorY": 1.0,
+        "alpha": 0.48,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-jinling-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.76,
+      "depthTint": "rgba(32, 46, 72, 0.22)",
+      "items": [
+        {
+          "asset": "prop-nj37-midfar-jinling",
+          "x": 0,
+          "y": 548,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(28, 38, 56, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "nj37-ginling-arch",
+          "asset": "prop-nj37-ginling-arch",
+          "x": 460,
+          "y": 556,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -165,
+            "r": 135,
+            "color": "rgba(255, 206, 118, 0.34)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "nj37-safety-zone",
+          "asset": "prop-nj37-safety-zone",
+          "x": 1545,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 192, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 115,
+            "y": -72,
+            "r": 120,
+            "color": "rgba(255, 208, 122, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "nj37-gulou-clinic",
+          "asset": "prop-nj37-gulou-clinic",
+          "x": 2380,
+          "y": 556,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -152,
+            "r": 148,
+            "color": "rgba(255, 204, 118, 0.32)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "nj37-memorial-wall",
+          "asset": "prop-nj37-memorial-wall",
+          "x": 3180,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 200, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 42,
+            "y": -78,
+            "r": 148,
+            "color": "rgba(255, 214, 132, 0.38)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 1.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "nj37-vautrin",
+          "patrolId": "nj37-vautrin",
+          "asset": "npc-nj37-vautrin",
+          "x": 840,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": -14,
+            "y": -110,
+            "r": 96,
+            "color": "rgba(255, 210, 124, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "nj37-rabe-rescuers",
+          "patrolId": "nj37-rabe-rescuers",
+          "asset": "npc-nj37-rabe-rescuers",
+          "x": 1815,
+          "y": 562,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": 4,
+            "y": -152,
+            "r": 104,
+            "color": "rgba(255, 212, 126, 0.36)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "nj37-medics",
+          "patrolId": "nj37-medics",
+          "asset": "npc-nj37-medics",
+          "x": 2660,
+          "y": 562,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": -42,
+            "y": -108,
+            "r": 92,
+            "color": "rgba(255, 214, 136, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "nj37-peace-candles",
+          "patrolId": "nj37-peace-candles",
+          "asset": "npc-nj37-peace-candles",
+          "x": 3520,
+          "y": 562,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.5,
+          "driftSpeed": 2.2,
+          "driftRange": 4,
+          "pauseSec": 4.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": -18,
+            "y": -132,
+            "r": 126,
+            "color": "rgba(255, 216, 134, 0.40)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 1.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-peace-candles",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-nj37-peace-candles",
+          "x": 210,
+          "y": 660,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(32, 46, 72, 0.08)",
+    "tintNight": "rgba(22, 30, 48, 0.18)",
+    "vignette": 0.22
+  }
+}

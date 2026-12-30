@@ -1,0 +1,263 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "08-xihan",
+  "title": "太史公修史记",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(136, 152, 178, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.30,
+      "density": 0.42,
+      "speed": 0.32
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.38,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-sj-far-changan": "props/prop-sj-far-changan.png",
+    "prop-sj-midfar-study": "props/prop-sj-midfar-study.png",
+    "prop-sj-market-stall": "props/prop-sj-market-stall.png",
+    "prop-sj-simaqian-desk": "props/prop-sj-simaqian-desk.png",
+    "prop-sj-scroll-chests": "props/prop-sj-scroll-chests.png",
+    "fg-sj-autumn-rain": "props/fg-sj-autumn-rain.png"
+  },
+  "npcs": {
+    "npc-sj-street-folk": "npcs/npc-sj-street-folk.png",
+    "npc-sj-simaqian": "npcs/npc-sj-simaqian.png",
+    "npc-sj-copyists": "npcs/npc-sj-copyists.png",
+    "npc-sj-scholars": "npcs/npc-sj-scholars.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 494,
+      "height": 66,
+      "topColor": "rgba(104, 118, 138, 0)",
+      "midColor": "rgba(88, 82, 76, 0.22)",
+      "bottomColor": "rgba(48, 44, 42, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(138, 154, 178, 0.24)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-sj-far-changan",
+        "x": 640,
+        "y": 492,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.50,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-study-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-sj-midfar-study",
+          "x": 0,
+          "y": 558,
+          "scale": 0.36,
+          "tileDrawW": 1120,
+          "tileDrawH": 222,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 140,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 46, 62, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "sj-market-stall",
+          "asset": "prop-sj-market-stall",
+          "x": 420,
+          "y": 556,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 220, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 160,
+            "y": -56,
+            "r": 95,
+            "color": "rgba(246, 174, 82, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "sj-simaqian-desk",
+          "asset": "prop-sj-simaqian-desk",
+          "x": 1580,
+          "y": 556,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 16,
+          "shadow": { "rx": 172, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": -116,
+            "y": -96,
+            "r": 165,
+            "color": "rgba(245, 178, 78, 0.38)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "sj-scroll-chests",
+          "asset": "prop-sj-scroll-chests",
+          "x": 3010,
+          "y": 556,
+          "scale": 0.47,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 215, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -148,
+            "y": -84,
+            "r": 96,
+            "color": "rgba(242, 184, 96, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "sj-street-folk",
+          "patrolId": "sj-street-folk",
+          "asset": "npc-sj-street-folk",
+          "x": 840,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "sj-simaqian",
+          "patrolId": "sj-simaqian",
+          "asset": "npc-sj-simaqian",
+          "x": 1842,
+          "y": 560,
+          "scale": 0.23,
+          "anchorY": 1.0,
+          "bobAmp": 0.7,
+          "bobFreq": 1.6,
+          "driftSpeed": 0,
+          "driftRange": 0,
+          "pauseSec": 5.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "sj-copyists",
+          "patrolId": "sj-copyists",
+          "asset": "npc-sj-copyists",
+          "x": 2640,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "sj-scholars",
+          "patrolId": "sj-scholars",
+          "asset": "npc-sj-scholars",
+          "x": 3460,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.3,
+          "driftSpeed": 5,
+          "driftRange": 14,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.35 }
+        }
+      ]
+    }
+  ],
+  "foreground": {
+    "parallax": 1.14,
+    "items": [
+      {
+        "asset": "fg-sj-autumn-rain",
+        "x": 220,
+        "y": 656,
+        "scale": 0.32,
+        "anchorY": 1.0,
+        "alpha": 0.88
+      }
+    ]
+  },
+  "atmosphere": {
+    "colorGrade": "warm-dusk",
+    "tint": "rgba(240, 188, 114, 0.08)",
+    "tintNight": "rgba(28, 40, 62, 0.18)",
+    "vignette": 0.20
+  }
+}

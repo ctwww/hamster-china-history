@@ -1,0 +1,282 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "16-yuan",
+  "title": "郭守敬四海测验",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 370,
+    "height": 152,
+    "color": "rgba(218, 232, 240, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.38,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-shc-far-songshan": "props/prop-shc-far-songshan.png",
+    "prop-shc-midfar-sihai": "props/prop-shc-midfar-sihai.png",
+    "prop-shc-expedition-gear": "props/prop-shc-expedition-gear.png",
+    "prop-shc-gaobiao-guichi": "props/prop-shc-gaobiao-guichi.png",
+    "prop-shc-jianyi": "props/prop-shc-jianyi.png",
+    "prop-shc-dadu-sundial": "props/prop-shc-dadu-sundial.png",
+    "fg-shc-sunbeam": "props/fg-shc-sunbeam.png"
+  },
+  "npcs": {
+    "npc-shc-observers": "npcs/npc-shc-observers.png",
+    "npc-shc-guo-wang": "npcs/npc-shc-guo-wang.png",
+    "npc-shc-assistants": "npcs/npc-shc-assistants.png",
+    "npc-shc-xu-kublai": "npcs/npc-shc-xu-kublai.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(210, 224, 232, 0)",
+      "midColor": "rgba(154, 166, 174, 0.18)",
+      "bottomColor": "rgba(86, 94, 100, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.18,
+    "mistColor": "rgba(192, 216, 230, 0.22)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-shc-far-songshan",
+        "x": 640,
+        "y": 536,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-sihai",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-shc-midfar-sihai",
+          "x": 150,
+          "y": 524,
+          "scale": 0.58,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 60, 72, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-shc-expedition-gear",
+          "x": 430,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 165, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-shc-gaobiao-guichi",
+          "x": 1475,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 195, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 12,
+            "y": -54,
+            "r": 76,
+            "color": "rgba(255, 240, 176, 0.34)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-shc-jianyi",
+          "x": 2385,
+          "y": 558,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 152, "ry": 11, "alpha": 0.35 },
+          "glow": {
+            "x": -18,
+            "y": -190,
+            "r": 118,
+            "color": "rgba(246, 216, 146, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-shc-dadu-sundial",
+          "x": 3120,
+          "y": 558,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 170, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": -28,
+            "y": -145,
+            "r": 84,
+            "color": "rgba(255, 232, 166, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "shc-observers",
+          "patrolId": "shc-observers",
+          "asset": "npc-shc-observers",
+          "x": 785,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 4.2,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "shc-guo-wang",
+          "patrolId": "shc-guo-wang",
+          "asset": "npc-shc-guo-wang",
+          "x": 1755,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 24,
+            "y": -108,
+            "r": 72,
+            "color": "rgba(255, 240, 178, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "shc-assistants",
+          "patrolId": "shc-assistants",
+          "asset": "npc-shc-assistants",
+          "x": 2715,
+          "y": 562,
+          "scale": 0.225,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "shc-xu-kublai",
+          "patrolId": "shc-xu-kublai",
+          "asset": "npc-shc-xu-kublai",
+          "x": 3440,
+          "y": 562,
+          "scale": 0.235,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-sunbeam-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-shc-sunbeam",
+          "x": -155,
+          "y": 664,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "golden-tang",
+      "strength": 0.65,
+      "multiply": "rgba(208, 222, 236, 0.04)",
+      "softLight": "rgba(255, 236, 186, 0.12)",
+      "screen": "rgba(255, 244, 212, 0.04)",
+      "vignette": "rgba(24, 34, 46, 0.14)",
+      "halationColor": "rgba(255, 240, 186, 1)",
+      "halationAlpha": 0.05
+    },
+    "tint": "rgba(255, 238, 192, 0.04)",
+    "tintNight": "rgba(28, 36, 48, 0.14)",
+    "vignette": 0.14
+  }
+}

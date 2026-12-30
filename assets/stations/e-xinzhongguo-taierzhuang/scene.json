@@ -1,0 +1,220 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "台儿庄大捷",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 370,
+    "height": 158,
+    "color": "rgba(244, 214, 174, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.52,
+      "speed": 0.46
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.48,
+      "speed": 0.40
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-tez-far-canal": "props/prop-tez-far-canal.png",
+    "prop-tez-midfar-town": "props/prop-tez-midfar-town.png",
+    "prop-tez-supply-carts": "props/prop-tez-supply-carts.png",
+    "prop-tez-command-gate": "props/prop-tez-command-gate.png",
+    "prop-tez-victory-wall": "props/prop-tez-victory-wall.png"
+  },
+  "npcs": {
+    "npc-tez-villagers-medics": "npcs/npc-tez-villagers-medics.png",
+    "npc-tez-commanders": "npcs/npc-tez-commanders.png",
+    "npc-tez-soldiers-reporters": "npcs/npc-tez-soldiers-reporters.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(189, 180, 166, 0)",
+      "midColor": "rgba(146, 138, 126, 0.22)",
+      "bottomColor": "rgba(104, 96, 87, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(244, 216, 172, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-tez-far-canal",
+        "x": 380,
+        "y": 538,
+        "scale": 0.70,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-taierzhuang-town",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.80,
+      "depthTint": "rgba(232, 206, 174, 0.14)",
+      "items": [
+        {
+          "asset": "prop-tez-midfar-town",
+          "x": 0,
+          "y": 554,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(46, 44, 42, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "taierzhuang-supply-carts",
+          "asset": "prop-tez-supply-carts",
+          "x": 440,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 226, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "id": "taierzhuang-command-gate",
+          "asset": "prop-tez-command-gate",
+          "x": 1740,
+          "y": 556,
+          "scale": 0.385,
+          "anchorY": 1.0,
+          "edgeFeather": 30,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -10,
+            "y": -92,
+            "r": 130,
+            "color": "rgba(255, 212, 134, 0.30)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "taierzhuang-victory-wall",
+          "asset": "prop-tez-victory-wall",
+          "x": 3360,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 30,
+          "shadow": { "rx": 212, "ry": 12, "alpha": 0.35 },
+          "glow": {
+            "x": -130,
+            "y": -255,
+            "r": 165,
+            "color": "rgba(255, 206, 128, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "tez-villagers-medics",
+          "patrolId": "tez-villagers-medics",
+          "asset": "npc-tez-villagers-medics",
+          "x": 970,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "tez-commanders",
+          "patrolId": "tez-commanders",
+          "asset": "npc-tez-commanders",
+          "x": 2180,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 104, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "tez-soldiers-reporters",
+          "patrolId": "tez-soldiers-reporters",
+          "asset": "npc-tez-soldiers-reporters",
+          "x": 2920,
+          "y": 564,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.4,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 218, 162, 0.06)",
+    "tintNight": "rgba(38, 46, 58, 0.14)",
+    "vignette": 0.18
+  }
+}

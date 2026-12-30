@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "16-yuan",
+  "title": "贾鲁治河",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-boardwalk",
+  "horizonMist": {
+    "y": 336,
+    "height": 156,
+    "color": "rgba(218, 198, 172, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.40,
+      "speed": 0.46
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.24,
+      "density": 0.28,
+      "speed": 0.50
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jlu-far-dike": "props/prop-jlu-far-dike.png",
+    "prop-jlu-midfar-river": "props/prop-jlu-midfar-river.png",
+    "prop-jlu-stone-baskets": "props/prop-jlu-stone-baskets.png",
+    "prop-jlu-stone-boats": "props/prop-jlu-stone-boats.png",
+    "prop-jlu-willow-dock": "props/prop-jlu-willow-dock.png",
+    "fg-jlu-reeds": "props/fg-jlu-reeds.png"
+  },
+  "npcs": {
+    "npc-jlu-workers": "npcs/npc-jlu-workers.png",
+    "npc-jlu-jialu": "npcs/npc-jlu-jialu.png",
+    "npc-jlu-tuotuo": "npcs/npc-jlu-tuotuo.png",
+    "npc-jlu-redcloth": "npcs/npc-jlu-redcloth.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 64,
+      "topColor": "rgba(198, 178, 152, 0)",
+      "midColor": "rgba(146, 122, 92, 0.22)",
+      "bottomColor": "rgba(92, 72, 52, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(186, 194, 202, 0.24)",
+    "mistTop": 328,
+    "items": [
+      {
+        "asset": "prop-jlu-far-dike",
+        "x": 640,
+        "y": 506,
+        "scale": 0.76,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yellow-river",
+      "zOrder": "behind-road",
+      "parallax": 0.36,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-jlu-midfar-river",
+          "x": 0,
+          "y": 720,
+          "scale": 0.78,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 128,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 48, 38, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-jlu-stone-baskets",
+          "x": 420,
+          "y": 558,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 206, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-jlu-stone-boats",
+          "x": 1540,
+          "y": 556,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 248, "ry": 13, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -118,
+            "r": 176,
+            "color": "rgba(236, 186, 118, 0.22)",
+            "pulseAmp": 0.09,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "asset": "prop-jlu-willow-dock",
+          "x": 3100,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 212, "ry": 12, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jlu-workers",
+          "patrolId": "jlu-workers",
+          "asset": "npc-jlu-workers",
+          "x": 900,
+          "y": 566,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jlu-jialu",
+          "patrolId": "jlu-jialu",
+          "asset": "npc-jlu-jialu",
+          "x": 1930,
+          "y": 566,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -18,
+            "y": -140,
+            "r": 98,
+            "color": "rgba(244, 196, 122, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "jlu-tuotuo",
+          "patrolId": "jlu-tuotuo",
+          "asset": "npc-jlu-tuotuo",
+          "x": 2710,
+          "y": 566,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jlu-redcloth",
+          "patrolId": "jlu-redcloth",
+          "asset": "npc-jlu-redcloth",
+          "x": 3510,
+          "y": 566,
+          "scale": 0.272,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.8,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -14,
+            "y": -110,
+            "r": 88,
+            "color": "rgba(218, 86, 62, 0.18)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-reeds-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-jlu-reeds",
+          "x": 390,
+          "y": 706,
+          "scale": 0.72,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-jlu-reeds",
+          "x": 3980,
+          "y": 716,
+          "scale": 0.62,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(224, 186, 134, 0.05)",
+    "tintNight": "rgba(32, 36, 48, 0.16)",
+    "vignette": 0.17
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "08-xihan",
+  "title": "缇萦救父",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(244, 226, 190, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.28,
+      "density": 0.42,
+      "speed": 0.34
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.32,
+      "density": 0.36,
+      "speed": 0.44
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ty-far-zhongnan": "props/prop-ty-far-zhongnan.png",
+    "prop-ty-midfar-weiyang": "props/prop-ty-midfar-weiyang.png",
+    "prop-ty-farm-granary": "props/prop-ty-farm-granary.png",
+    "prop-ty-north-gate": "props/prop-ty-north-gate.png",
+    "prop-ty-xuanshi-desk": "props/prop-ty-xuanshi-desk.png",
+    "fg-ty-willow-dawn": "props/fg-ty-willow-dawn.png"
+  },
+  "npcs": {
+    "npc-ty-farmers": "npcs/npc-ty-farmers.png",
+    "npc-ty-tiying-father": "npcs/npc-ty-tiying-father.png",
+    "npc-ty-envoys": "npcs/npc-ty-envoys.png",
+    "npc-ty-emperor-wen": "npcs/npc-ty-emperor-wen.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 492,
+      "height": 68,
+      "topColor": "rgba(242, 224, 186, 0)",
+      "midColor": "rgba(182, 152, 114, 0.22)",
+      "bottomColor": "rgba(116, 94, 68, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(240, 226, 196, 0.26)",
+    "mistTop": 358,
+    "items": [
+      {
+        "asset": "prop-ty-far-zhongnan",
+        "x": 520,
+        "y": 538,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.34,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-weiyang-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-ty-midfar-weiyang",
+          "x": 0,
+          "y": 554,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 88,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(68, 52, 34, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ty-farm-granary",
+          "x": 450,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 160, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-ty-north-gate",
+          "x": 1990,
+          "y": 556,
+          "scale": 0.51,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": { "rx": 225, "ry": 13, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-ty-xuanshi-desk",
+          "x": 3090,
+          "y": 556,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 190, "ry": 12, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ty-farmers",
+          "patrolId": "ty-farmers",
+          "asset": "npc-ty-farmers",
+          "x": 870,
+          "y": 560,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "ty-tiying-father",
+          "patrolId": "ty-tiying-father",
+          "asset": "npc-ty-tiying-father",
+          "x": 1600,
+          "y": 560,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 0.7,
+          "bobFreq": 1.5,
+          "driftSpeed": 2.5,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ty-envoys",
+          "patrolId": "ty-envoys",
+          "asset": "npc-ty-envoys",
+          "x": 2380,
+          "y": 560,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ty-emperor-wen",
+          "patrolId": "ty-emperor-wen",
+          "asset": "npc-ty-emperor-wen",
+          "x": 3420,
+          "y": 560,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.5,
+          "driftSpeed": 2.5,
+          "driftRange": 4,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-willow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-ty-willow-dawn",
+          "x": 125,
+          "y": 716,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 180, 0.05)",
+    "tintNight": "rgba(36, 44, 58, 0.14)",
+    "vignette": 0.14
+  }
+}

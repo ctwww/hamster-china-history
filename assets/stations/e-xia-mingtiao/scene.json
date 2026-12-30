@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "02-xia",
+  "title": "鸣条之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 356,
+    "height": 182,
+    "color": "rgba(182, 194, 204, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.34,
+      "density": 0.54,
+      "speed": 0.52
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.40,
+      "speed": 0.62
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-mt-far-zhongtiao": "props/prop-mt-far-zhongtiao.png",
+    "prop-mt-midfar-hills": "props/prop-mt-midfar-hills.png",
+    "prop-mt-supply-hearth": "props/prop-mt-supply-hearth.png",
+    "prop-mt-shang-chariot": "props/prop-mt-shang-chariot.png",
+    "prop-mt-xia-camp": "props/prop-mt-xia-camp.png"
+  },
+  "npcs": {
+    "npc-mt-civilians": "npcs/npc-mt-civilians.png",
+    "npc-mt-tang-yiyin": "npcs/npc-mt-tang-yiyin.png",
+    "npc-mt-xia-vanguard": "npcs/npc-mt-xia-vanguard.png",
+    "npc-mt-xiajie": "npcs/npc-mt-xiajie.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(176, 184, 190, 0)",
+      "midColor": "rgba(116, 102, 86, 0.22)",
+      "bottomColor": "rgba(68, 58, 48, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(168, 180, 192, 0.26)",
+    "mistTop": 350,
+    "items": [
+      {
+        "asset": "prop-mt-far-zhongtiao",
+        "x": 640,
+        "y": 506,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-mingtiao-hills",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-mt-midfar-hills",
+          "x": 0,
+          "y": 564,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(42, 38, 34, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "mt-supply-hearth",
+          "asset": "prop-mt-supply-hearth",
+          "x": 410,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 220, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 18,
+            "y": -52,
+            "r": 106,
+            "color": "rgba(238, 136, 58, 0.38)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "id": "mt-shang-chariot",
+          "asset": "prop-mt-shang-chariot",
+          "x": 1600,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 192, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": -96,
+            "y": -218,
+            "r": 126,
+            "color": "rgba(244, 196, 122, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "mt-xia-camp",
+          "asset": "prop-mt-xia-camp",
+          "x": 3000,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 225, "ry": 12, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "mt-civilians",
+          "patrolId": "mt-civilians",
+          "asset": "npc-mt-civilians",
+          "x": 900,
+          "y": 562,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "mt-tang-yiyin",
+          "patrolId": "mt-tang-yiyin",
+          "asset": "npc-mt-tang-yiyin",
+          "x": 2080,
+          "y": 562,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.8,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 160, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 14,
+            "y": -152,
+            "r": 128,
+            "color": "rgba(244, 198, 126, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "id": "mt-xia-vanguard",
+          "patrolId": "mt-xia-vanguard",
+          "asset": "npc-mt-xia-vanguard",
+          "x": 2630,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 10,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "mt-xiajie",
+          "patrolId": "mt-xiajie",
+          "asset": "npc-mt-xiajie",
+          "x": 3500,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.6,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 150, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(162, 184, 206, 0.05)",
+    "tintNight": "rgba(26, 34, 48, 0.18)",
+    "vignette": 0.22
+  }
+}

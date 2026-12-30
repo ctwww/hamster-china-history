@@ -1,0 +1,240 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "商鞅变法",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 374,
+    "height": 152,
+    "color": "rgba(232, 218, 192, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.24,
+      "density": 0.44,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-sy-far-qinling": "props/prop-sy-far-qinling.png",
+    "prop-sy-midfar-xianyang": "props/prop-sy-midfar-xianyang.png",
+    "prop-sy-south-gate": "props/prop-sy-south-gate.png",
+    "prop-sy-notice-wall": "props/prop-sy-notice-wall.png",
+    "prop-sy-wood-pole": "props/prop-sy-wood-pole.png",
+    "prop-sy-market-stalls": "props/prop-sy-market-stalls.png"
+  },
+  "npcs": {
+    "npc-sy-nobles": "npcs/npc-sy-nobles.png",
+    "npc-sy-shangyang": "npcs/npc-sy-shangyang.png",
+    "npc-sy-carrier": "npcs/npc-sy-carrier.png",
+    "npc-sy-crowd": "npcs/npc-sy-crowd.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 202, 174, 0)",
+      "midColor": "rgba(154, 134, 108, 0.20)",
+      "bottomColor": "rgba(88, 74, 58, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(196, 212, 216, 0.22)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-sy-far-qinling",
+        "x": 640,
+        "y": 408,
+        "scale": 0.88,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-xianyang-wall",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-sy-midfar-xianyang",
+          "x": 0,
+          "y": 562,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(68, 52, 34, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-sy-south-gate",
+          "x": 380,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 30,
+          "shadow": { "rx": 180, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-sy-notice-wall",
+          "x": 825,
+          "y": 556,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 124, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-sy-wood-pole",
+          "x": 1915,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 118, "ry": 10, "alpha": 0.36 },
+          "glow": {
+            "x": 42,
+            "y": -64,
+            "r": 135,
+            "color": "rgba(255, 218, 128, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-sy-market-stalls",
+          "x": 3395,
+          "y": 556,
+          "scale": 0.29,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "sy-nobles",
+          "patrolId": "sy-nobles",
+          "asset": "npc-sy-nobles",
+          "x": 1120,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "sy-shangyang",
+          "patrolId": "sy-shangyang",
+          "asset": "npc-sy-shangyang",
+          "x": 1680,
+          "y": 560,
+          "scale": 0.23,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 4,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 66, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 46,
+            "y": -132,
+            "r": 96,
+            "color": "rgba(255, 214, 112, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.5
+          }
+        },
+        {
+          "id": "sy-carrier",
+          "patrolId": "sy-carrier",
+          "asset": "npc-sy-carrier",
+          "x": 2125,
+          "y": 560,
+          "scale": 0.224,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 5,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 66, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "sy-crowd",
+          "patrolId": "sy-crowd",
+          "asset": "npc-sy-crowd",
+          "x": 2955,
+          "y": 560,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.4,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 174, 0.04)",
+    "tintNight": "rgba(42, 36, 32, 0.12)",
+    "vignette": 0.16
+  }
+}

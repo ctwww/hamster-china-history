@@ -1,0 +1,325 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "曲江春宴",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-boardwalk",
+  "horizonMist": {
+    "y": 380,
+    "height": 160,
+    "color": "rgba(212, 224, 206, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "petals",
+      "alpha": 0.68,
+      "density": 0.76,
+      "speed": 0.52
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-qj-boat": "props/prop-qj-boat.png",
+    "prop-qj-hubing-stall": "props/prop-qj-hubing-stall.png",
+    "prop-qj-pavilion": "props/prop-qj-pavilion.png",
+    "prop-qj-far-willows": "props/prop-qj-far-willows.png",
+    "prop-qj-mid-peach": "props/prop-qj-mid-peach.png",
+    "prop-qj-fg-willow": "props/prop-qj-fg-willow.png"
+  },
+  "npcs": {
+    "npc-qj-boatman-clerk": "npcs/npc-qj-boatman-clerk.png",
+    "npc-qj-jinshi-pair": "npcs/npc-qj-jinshi-pair.png",
+    "npc-qj-ladies": "npcs/npc-qj-ladies.png",
+    "npc-qj-family-kite": "npcs/npc-qj-family-kite.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(224, 228, 214, 0)",
+      "midColor": "rgba(154, 174, 158, 0.22)",
+      "bottomColor": "rgba(74, 86, 78, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.2,
+    "mistColor": "rgba(210, 224, 204, 0.22)",
+    "mistTop": 366,
+    "items": [
+      {
+        "asset": "prop-qj-far-willows",
+        "x": 640,
+        "y": 520,
+        "scale": 0.85,
+        "anchorY": 1,
+        "alpha": 0.68,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "mid-foliage-depth",
+      "zOrder": "behind-road",
+      "parallax": 0.44,
+      "tileWidth": 1440,
+      "depthTint": "rgba(208, 222, 206, 0.16)",
+      "depthAlpha": 0.8,
+      "items": [
+        {
+          "asset": "prop-qj-mid-peach",
+          "x": 400,
+          "y": 600,
+          "scale": 0.35,
+          "anchorY": 1,
+          "edgeFeather": 48,
+          "shadow": false
+        },
+        {
+          "asset": "prop-qj-mid-peach",
+          "x": 1120,
+          "y": 600,
+          "scale": 0.33,
+          "flipX": true,
+          "anchorY": 1,
+          "edgeFeather": 48,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 48, 42, 0.08)",
+      "depthAlpha": 0.98,
+      "items": [
+        {
+          "asset": "prop-qj-boat",
+          "x": 540,
+          "y": 554,
+          "scale": 0.26,
+          "anchorY": 1,
+          "edgeFeather": 36,
+          "clearHedgeFront": {
+            "widthRatio": 0.48,
+            "feather": 30
+          },
+          "shadow": {
+            "rx": 126,
+            "ry": 11,
+            "alpha": 0.32
+          }
+        },
+        {
+          "asset": "prop-qj-hubing-stall",
+          "x": 1160,
+          "y": 554,
+          "scale": 0.27,
+          "anchorY": 1,
+          "edgeFeather": 44,
+          "shadow": {
+            "rx": 126,
+            "ry": 11,
+            "alpha": 0.32
+          },
+          "glow": {
+            "x": 0,
+            "y": -105,
+            "r": 110,
+            "color": "rgba(255, 162, 78, 0.32)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.3
+          }
+        },
+        {
+          "asset": "prop-qj-pavilion",
+          "x": 1880,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1,
+          "edgeFeather": 56,
+          "clearHedgeFront": {
+            "widthRatio": 0.54,
+            "feather": 36
+          },
+          "shadow": {
+            "rx": 230,
+            "ry": 15,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 0,
+            "y": -180,
+            "r": 155,
+            "color": "rgba(255, 214, 134, 0.26)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "qj-boatman",
+          "patrolId": "qj-boatman",
+          "asset": "npc-qj-boatman-clerk",
+          "x": 650,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1,
+          "bobAmp": 2.0,
+          "bobFreq": 1.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "shadow": {
+            "rx": 86,
+            "ry": 8,
+            "alpha": 0.34
+          }
+        },
+        {
+          "id": "qj-jinshi",
+          "patrolId": "qj-jinshi",
+          "asset": "npc-qj-jinshi-pair",
+          "x": 1500,
+          "y": 560,
+          "scale": 0.234,
+          "anchorY": 1,
+          "bobAmp": 1.6,
+          "bobFreq": 2.3,
+          "driftSpeed": 8,
+          "driftRange": 36,
+          "pauseSec": 2.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": true,
+          "shadow": {
+            "rx": 84,
+            "ry": 8,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -95,
+            "r": 105,
+            "color": "rgba(255, 212, 138, 0.24)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "qj-ladies",
+          "patrolId": "qj-ladies",
+          "asset": "npc-qj-ladies",
+          "x": 2250,
+          "y": 560,
+          "scale": 0.22,
+          "anchorY": 1,
+          "bobAmp": 1.5,
+          "bobFreq": 2.2,
+          "driftSpeed": 7,
+          "driftRange": 32,
+          "pauseSec": 2.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": true,
+          "shadow": {
+            "rx": 70,
+            "ry": 8,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 0,
+            "y": -95,
+            "r": 105,
+            "color": "rgba(255, 200, 148, 0.22)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 2.3
+          }
+        },
+        {
+          "id": "qj-family",
+          "patrolId": "qj-family",
+          "asset": "npc-qj-family-kite",
+          "x": 2950,
+          "y": 560,
+          "scale": 0.276,
+          "anchorY": 1,
+          "bobAmp": 1.7,
+          "bobFreq": 2.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "shadow": {
+            "rx": 86,
+            "ry": 8,
+            "alpha": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-watercolor-depth",
+      "zOrder": "foreground",
+      "parallax": 1.14,
+      "alpha": 0.78,
+      "items": [
+        {
+          "asset": "prop-qj-fg-willow",
+          "x": 380,
+          "y": 420,
+          "scale": 0.42,
+          "anchorX": 0.3,
+          "anchorY": 0.96,
+          "tile": true
+        }
+      ]
+    }
+  ],
+  "ultraForeground": {
+    "parallax": 1.48,
+    "tileWidth": 1680,
+    "alpha": 0.36,
+    "items": [
+      {
+        "asset": "prop-qj-fg-willow",
+        "x": 180,
+        "y": 426,
+        "scale": 0.44,
+        "anchorX": 0.3,
+        "anchorY": 0.96
+      },
+      {
+        "asset": "prop-qj-fg-willow",
+        "x": 1020,
+        "y": 428,
+        "scale": 0.42,
+        "anchorX": 0.7,
+        "anchorY": 0.96,
+        "flipX": true
+      }
+    ]
+  },
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 178, 0.04)",
+    "tintNight": "rgba(42, 46, 56, 0.12)",
+    "vignette": 0.18
+  }
+}

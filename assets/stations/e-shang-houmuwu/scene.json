@@ -1,0 +1,252 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "03-shang",
+  "title": "殷墟铸后母戊鼎",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 374,
+    "height": 162,
+    "color": "rgba(222, 134, 82, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.48,
+      "speed": 0.46
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.62,
+      "density": 0.72,
+      "speed": 0.88
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 120,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hmw-far-yinxu": "props/prop-hmw-far-yinxu.png",
+    "prop-hmw-midfar-foundry": "props/prop-hmw-midfar-foundry.png",
+    "prop-hmw-mold-shed": "props/prop-hmw-mold-shed.png",
+    "prop-hmw-furnace-pit": "props/prop-hmw-furnace-pit.png",
+    "prop-hmw-ritual-stand": "props/prop-hmw-ritual-stand.png"
+  },
+  "npcs": {
+    "npc-hmw-molders": "npcs/npc-hmw-molders.png",
+    "npc-hmw-director": "npcs/npc-hmw-director.png",
+    "npc-hmw-pourers": "npcs/npc-hmw-pourers.png",
+    "npc-hmw-priests": "npcs/npc-hmw-priests.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 146, 92, 0)",
+      "midColor": "rgba(136, 86, 54, 0.24)",
+      "bottomColor": "rgba(68, 46, 34, 0.40)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(218, 126, 74, 0.22)",
+    "mistTop": 366,
+    "items": [
+      {
+        "asset": "prop-hmw-far-yinxu",
+        "x": 580,
+        "y": 550,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.74,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-hmw-foundry",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-hmw-midfar-foundry",
+          "x": 0,
+          "y": 562,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 90,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(42, 24, 16, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hmw-mold-shed",
+          "x": 450,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 248, "ry": 13, "alpha": 0.38 }
+        },
+        {
+          "asset": "prop-hmw-furnace-pit",
+          "x": 1790,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 265, "ry": 13, "alpha": 0.40 },
+          "glow": {
+            "x": -150,
+            "y": -150,
+            "r": 165,
+            "color": "rgba(255, 148, 56, 0.42)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 3.4
+          }
+        },
+        {
+          "asset": "prop-hmw-ritual-stand",
+          "x": 3070,
+          "y": 556,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 260, "ry": 13, "alpha": 0.38 },
+          "glow": {
+            "x": -40,
+            "y": -130,
+            "r": 110,
+            "color": "rgba(255, 186, 108, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hmw-molders",
+          "patrolId": "hmw-molders",
+          "asset": "npc-hmw-molders",
+          "x": 900,
+          "y": 562,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "hmw-director",
+          "patrolId": "hmw-director",
+          "asset": "npc-hmw-director",
+          "x": 1430,
+          "y": 562,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 3.5,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 22,
+            "y": -125,
+            "r": 105,
+            "color": "rgba(255, 174, 82, 0.28)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 3.0
+          }
+        },
+        {
+          "id": "hmw-pourers",
+          "patrolId": "hmw-pourers",
+          "asset": "npc-hmw-pourers",
+          "x": 2155,
+          "y": 562,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.6,
+          "driftSpeed": 2.8,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": -96,
+            "y": -82,
+            "r": 148,
+            "color": "rgba(255, 162, 62, 0.42)",
+            "pulseAmp": 0.20,
+            "pulseFreq": 3.6
+          }
+        },
+        {
+          "id": "hmw-priests",
+          "patrolId": "hmw-priests",
+          "asset": "npc-hmw-priests",
+          "x": 3420,
+          "y": 562,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 10,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "crimson-epic",
+    "tint": "rgba(255, 166, 88, 0.08)",
+    "tintNight": "rgba(38, 26, 24, 0.16)",
+    "vignette": 0.22
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "07-qin",
+  "title": "约法三章",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 362,
+    "height": 168,
+    "color": "rgba(242, 223, 190, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.34,
+      "speed": 0.26
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yf-far-qinling": "props/prop-yf-far-qinling.png",
+    "prop-yf-midfar-bashang": "props/prop-yf-midfar-bashang.png",
+    "prop-yf-camp-cart": "props/prop-yf-camp-cart.png",
+    "prop-yf-oath-table": "props/prop-yf-oath-table.png",
+    "prop-yf-sealed-store": "props/prop-yf-sealed-store.png"
+  },
+  "npcs": {
+    "npc-yf-xiaohe-fankuai": "npcs/npc-yf-xiaohe-fankuai.png",
+    "npc-yf-liubang-zhangliang": "npcs/npc-yf-liubang-zhangliang.png",
+    "npc-yf-elders": "npcs/npc-yf-elders.png",
+    "npc-yf-farmers": "npcs/npc-yf-farmers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 214, 184, 0)",
+      "midColor": "rgba(148, 134, 110, 0.18)",
+      "bottomColor": "rgba(92, 80, 62, 0.28)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(242, 228, 200, 0.26)",
+    "mistTop": 350,
+    "items": [
+      {
+        "asset": "prop-yf-far-qinling",
+        "x": 640,
+        "y": 420,
+        "scale": 0.78,
+        "anchorY": 1.0,
+        "alpha": 0.62,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-bashang-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-yf-midfar-bashang",
+          "x": 0,
+          "y": 584,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(96, 76, 52, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-yf-camp-cart",
+          "x": 440,
+          "y": 558,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 225, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-yf-oath-table",
+          "x": 1720,
+          "y": 558,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 200, "ry": 10, "alpha": 0.34 },
+          "glow": {
+            "x": 38,
+            "y": -74,
+            "r": 115,
+            "color": "rgba(255, 224, 152, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-yf-sealed-store",
+          "x": 3120,
+          "y": 558,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 216, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yf-xiaohe-fankuai",
+          "patrolId": "yf-xiaohe-fankuai",
+          "asset": "npc-yf-xiaohe-fankuai",
+          "x": 960,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "yf-liubang-zhangliang",
+          "patrolId": "yf-liubang-zhangliang",
+          "asset": "npc-yf-liubang-zhangliang",
+          "x": 2035,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -18,
+            "y": -124,
+            "r": 96,
+            "color": "rgba(255, 224, 148, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "yf-elders",
+          "patrolId": "yf-elders",
+          "asset": "npc-yf-elders",
+          "x": 2680,
+          "y": 562,
+          "scale": 0.272,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "yf-farmers",
+          "patrolId": "yf-farmers",
+          "asset": "npc-yf-farmers",
+          "x": 3580,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 184, 0.05)",
+    "tintNight": "rgba(44, 38, 30, 0.10)",
+    "vignette": 0.14
+  }
+}

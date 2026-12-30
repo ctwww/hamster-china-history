@@ -1,0 +1,237 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "甘露之变",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 164,
+    "color": "rgba(180, 194, 206, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.42,
+      "density": 0.56,
+      "speed": 0.54
+    },
+    {
+      "preset": "wind",
+      "alpha": 0.30,
+      "density": 0.46,
+      "speed": 0.72
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-glz-far-daming": "props/prop-glz-far-daming.png",
+    "prop-glz-midfar-hanyuan": "props/prop-glz-midfar-hanyuan.png",
+    "prop-glz-pomegranate-curtain": "props/prop-glz-pomegranate-curtain.png",
+    "prop-glz-hanyuan-steps": "props/prop-glz-hanyuan-steps.png",
+    "prop-glz-east-market-gate": "props/prop-glz-east-market-gate.png",
+    "fg-glz-winter-wind": "props/fg-glz-winter-wind.png"
+  },
+  "npcs": {
+    "npc-glz-lixun": "npcs/npc-glz-lixun.png",
+    "npc-glz-qiushiliang": "npcs/npc-glz-qiushiliang.png",
+    "npc-glz-wenzong-wangya": "npcs/npc-glz-wenzong-wangya.png",
+    "npc-glz-market-folk": "npcs/npc-glz-market-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(184, 196, 206, 0)",
+      "midColor": "rgba(116, 128, 140, 0.22)",
+      "bottomColor": "rgba(56, 66, 78, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(176, 192, 204, 0.26)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-glz-far-daming",
+        "x": 640,
+        "y": 478,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-hanyuan-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-glz-midfar-hanyuan",
+          "x": 2074,
+          "y": 562,
+          "scale": 0.625,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 60, 74, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-glz-pomegranate-curtain",
+          "x": 465,
+          "y": 556,
+          "scale": 0.47,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-glz-hanyuan-steps",
+          "x": 1960,
+          "y": 556,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-glz-east-market-gate",
+          "x": 3005,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 190, "ry": 11, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "glz-lixun",
+          "patrolId": "glz-lixun",
+          "asset": "npc-glz-lixun",
+          "x": 760,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.2,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "glz-qiushiliang",
+          "patrolId": "glz-qiushiliang",
+          "asset": "npc-glz-qiushiliang",
+          "x": 1415,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.8,
+          "driftSpeed": 4.2,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "glz-wenzong-wangya",
+          "patrolId": "glz-wenzong-wangya",
+          "asset": "npc-glz-wenzong-wangya",
+          "x": 2365,
+          "y": 562,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.2,
+          "driftRange": 5,
+          "pauseSec": 4.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 74, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "glz-market-folk",
+          "patrolId": "glz-market-folk",
+          "asset": "npc-glz-market-folk",
+          "x": 3485,
+          "y": 562,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-winter-wind-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.72,
+      "items": [
+        {
+          "asset": "fg-glz-winter-wind",
+          "x": 290,
+          "y": 616,
+          "scale": 0.36,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "cool-dusk",
+    "tint": "rgba(130, 152, 174, 0.07)",
+    "tintNight": "rgba(22, 30, 42, 0.22)",
+    "vignette": 0.20
+  }
+}

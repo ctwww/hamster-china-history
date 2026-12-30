@@ -1,0 +1,277 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "风波亭之狱",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 164,
+    "color": "rgba(86, 108, 128, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.50,
+      "speed": 0.44
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.16,
+      "density": 0.46,
+      "speed": 0.72
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-fbt-far-westlake": "props/prop-fbt-far-westlake.png",
+    "prop-fbt-midfar-lingan": "props/prop-fbt-midfar-lingan.png",
+    "prop-fbt-chancellor-hall": "props/prop-fbt-chancellor-hall.png",
+    "prop-fbt-fengbo-pavilion": "props/prop-fbt-fengbo-pavilion.png",
+    "prop-fbt-qixia-pine": "props/prop-fbt-qixia-pine.png",
+    "fg-fbt-rain-pine": "props/fg-fbt-rain-pine.png"
+  },
+  "npcs": {
+    "npc-fbt-han-qin": "npcs/npc-fbt-han-qin.png",
+    "npc-fbt-yuefei": "npcs/npc-fbt-yuefei.png",
+    "npc-fbt-kuishun": "npcs/npc-fbt-kuishun.png",
+    "npc-fbt-westlake-people": "npcs/npc-fbt-westlake-people.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 66,
+      "topColor": "rgba(74, 92, 112, 0)",
+      "midColor": "rgba(54, 68, 86, 0.24)",
+      "bottomColor": "rgba(28, 36, 48, 0.42)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(96, 118, 140, 0.24)",
+    "mistTop": 340,
+    "items": [
+      {
+        "asset": "prop-fbt-far-westlake",
+        "x": 640,
+        "y": 506,
+        "scale": 0.78,
+        "anchorY": 1.0,
+        "alpha": 0.52,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-linan-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-fbt-midfar-lingan",
+          "x": 0,
+          "y": 562,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(22, 34, 52, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-fbt-chancellor-hall",
+          "x": 460,
+          "y": 558,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.40 },
+          "glow": {
+            "x": 0,
+            "y": -110,
+            "r": 145,
+            "color": "rgba(255, 198, 118, 0.24)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-fbt-fengbo-pavilion",
+          "x": 1590,
+          "y": 558,
+          "scale": 0.415,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 200, "ry": 12, "alpha": 0.40 },
+          "glow": {
+            "x": 18,
+            "y": -68,
+            "r": 128,
+            "color": "rgba(255, 194, 102, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-fbt-qixia-pine",
+          "x": 3020,
+          "y": 558,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -140,
+            "r": 120,
+            "color": "rgba(182, 210, 232, 0.12)",
+            "pulseAmp": 0.06,
+            "pulseFreq": 1.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "fbt-han-qin",
+          "patrolId": "fbt-han-qin",
+          "asset": "npc-fbt-han-qin",
+          "x": 920,
+          "y": 564,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 9, "alpha": 0.40 }
+        },
+        {
+          "id": "fbt-yuefei",
+          "patrolId": "fbt-yuefei",
+          "asset": "npc-fbt-yuefei",
+          "x": 1775,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.6,
+          "driftSpeed": 2.4,
+          "driftRange": 4,
+          "pauseSec": 4.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 64, "ry": 8, "alpha": 0.42 },
+          "glow": {
+            "x": -14,
+            "y": -132,
+            "r": 88,
+            "color": "rgba(255, 212, 138, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "fbt-kuishun",
+          "patrolId": "fbt-kuishun",
+          "asset": "npc-fbt-kuishun",
+          "x": 2460,
+          "y": 564,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 62, "ry": 8, "alpha": 0.40 },
+          "glow": {
+            "x": -18,
+            "y": -112,
+            "r": 96,
+            "color": "rgba(255, 196, 98, 0.30)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "fbt-westlake-people",
+          "patrolId": "fbt-westlake-people",
+          "asset": "npc-fbt-westlake-people",
+          "x": 3420,
+          "y": 564,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-rain-pine-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-fbt-rain-pine",
+          "x": 220,
+          "y": 635,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(42, 62, 88, 0.06)",
+    "tintNight": "rgba(18, 28, 44, 0.16)",
+    "vignette": 0.20
+  }
+}

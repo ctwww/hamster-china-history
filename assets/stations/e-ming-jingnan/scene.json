@@ -1,0 +1,237 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "靖难之役",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(116, 130, 144, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.36
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.36,
+      "speed": 0.52
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jnzy-far-northsouth": "props/prop-jnzy-far-northsouth.png",
+    "prop-jnzy-midfar-canal": "props/prop-jnzy-midfar-canal.png",
+    "prop-jnzy-beiping-gate": "props/prop-jnzy-beiping-gate.png",
+    "prop-jnzy-tea-stall": "props/prop-jnzy-tea-stall.png",
+    "prop-jnzy-jinan-jinchuan": "props/prop-jnzy-jinan-jinchuan.png",
+    "fg-jnzy-wind": "props/fg-jnzy-wind.png"
+  },
+  "npcs": {
+    "npc-jnzy-zhudi": "npcs/npc-jnzy-zhudi.png",
+    "npc-jnzy-civilians": "npcs/npc-jnzy-civilians.png",
+    "npc-jnzy-tiexuan": "npcs/npc-jnzy-tiexuan.png",
+    "npc-jnzy-jianwen": "npcs/npc-jnzy-jianwen.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(126, 134, 144, 0)",
+      "midColor": "rgba(108, 106, 102, 0.22)",
+      "bottomColor": "rgba(64, 62, 60, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(112, 128, 142, 0.24)",
+    "mistTop": 358,
+    "items": [
+      {
+        "asset": "prop-jnzy-far-northsouth",
+        "x": 640,
+        "y": 462,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-canal-band",
+      "zOrder": "behind-road",
+      "parallax": 0.38,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-jnzy-midfar-canal",
+          "x": -120,
+          "y": 558,
+          "scale": 0.56,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 140,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(44, 48, 56, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-jnzy-beiping-gate",
+          "x": 450,
+          "y": 560,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 198, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-jnzy-tea-stall",
+          "x": 1545,
+          "y": 560,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 208, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-jnzy-jinan-jinchuan",
+          "x": 3005,
+          "y": 560,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 262, "ry": 12, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jnzy-zhudi",
+          "patrolId": "jnzy-zhudi",
+          "asset": "npc-jnzy-zhudi",
+          "x": 940,
+          "y": 564,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "jnzy-civilians",
+          "patrolId": "jnzy-civilians",
+          "asset": "npc-jnzy-civilians",
+          "x": 1855,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.4,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jnzy-tiexuan",
+          "patrolId": "jnzy-tiexuan",
+          "asset": "npc-jnzy-tiexuan",
+          "x": 2625,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "jnzy-jianwen",
+          "patrolId": "jnzy-jianwen",
+          "asset": "npc-jnzy-jianwen",
+          "x": 3435,
+          "y": 564,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-wind-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-jnzy-wind",
+          "x": -260,
+          "y": 636,
+          "scale": 0.56,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "autumn-dusk",
+    "tint": "rgba(218, 172, 128, 0.05)",
+    "tintNight": "rgba(32, 38, 52, 0.16)",
+    "vignette": 0.19
+  }
+}

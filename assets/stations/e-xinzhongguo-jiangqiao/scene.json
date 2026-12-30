@@ -1,0 +1,302 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "江桥抗战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 162,
+    "color": "rgba(222, 224, 232, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.44,
+      "density": 0.56,
+      "speed": 0.48
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jqkz-far-nenjiang": "props/prop-jqkz-far-nenjiang.png",
+    "prop-jqkz-midfar-river": "props/prop-jqkz-midfar-river.png",
+    "prop-jqkz-porridge-cart": "props/prop-jqkz-porridge-cart.png",
+    "prop-jqkz-north-bunker": "props/prop-jqkz-north-bunker.png",
+    "prop-jqkz-steel-bridge": "props/prop-jqkz-steel-bridge.png",
+    "fg-jqkz-snowfall": "props/fg-jqkz-snowfall.png"
+  },
+  "npcs": {
+    "npc-jqkz-villagers": "npcs/npc-jqkz-villagers.png",
+    "npc-jqkz-mazhanshan": "npcs/npc-jqkz-mazhanshan.png",
+    "npc-jqkz-defenders": "npcs/npc-jqkz-defenders.png",
+    "npc-jqkz-scouts": "npcs/npc-jqkz-scouts.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 64,
+      "topColor": "rgba(218, 224, 232, 0)",
+      "midColor": "rgba(164, 178, 194, 0.22)",
+      "bottomColor": "rgba(92, 108, 126, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(210, 220, 232, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-jqkz-far-nenjiang",
+        "x": 640,
+        "y": 518,
+        "scale": 0.42,
+        "anchorY": 1.0,
+        "alpha": 0.54,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-nenjiang-river",
+      "zOrder": "behind-road",
+      "parallax": 0.36,
+      "depthAlpha": 0.92,
+      "depthTint": "rgba(210, 220, 234, 0.08)",
+      "items": [
+        {
+          "asset": "prop-jqkz-midfar-river",
+          "x": 0,
+          "y": 564,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(44, 52, 64, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "jqkz-porridge-cart",
+          "asset": "prop-jqkz-porridge-cart",
+          "x": 460,
+          "y": 560,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": {
+            "rx": 186,
+            "ry": 11,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": -18,
+            "y": -218,
+            "r": 68,
+            "color": "rgba(255, 226, 178, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "id": "jqkz-north-bunker",
+          "asset": "prop-jqkz-north-bunker",
+          "x": 1550,
+          "y": 562,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": {
+            "rx": 256,
+            "ry": 11,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "jqkz-steel-bridge",
+          "asset": "prop-jqkz-steel-bridge",
+          "x": 3060,
+          "y": 560,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": {
+            "rx": 240,
+            "ry": 12,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 72,
+            "y": -182,
+            "r": 148,
+            "color": "rgba(255, 214, 152, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jqkz-villagers",
+          "patrolId": "jqkz-villagers",
+          "asset": "npc-jqkz-villagers",
+          "x": 870,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.3,
+          "driftSpeed": 4.2,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 108,
+            "ry": 9,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "jqkz-mazhanshan",
+          "patrolId": "jqkz-mazhanshan",
+          "asset": "npc-jqkz-mazhanshan",
+          "x": 2040,
+          "y": 564,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 92,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 18,
+            "y": -148,
+            "r": 96,
+            "color": "rgba(255, 218, 158, 0.26)",
+            "pulseAmp": 0.11,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "jqkz-defenders",
+          "patrolId": "jqkz-defenders",
+          "asset": "npc-jqkz-defenders",
+          "x": 2630,
+          "y": 564,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 122,
+            "ry": 9,
+            "alpha": 0.38
+          }
+        },
+        {
+          "id": "jqkz-scouts",
+          "patrolId": "jqkz-scouts",
+          "asset": "npc-jqkz-scouts",
+          "x": 3510,
+          "y": 564,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 5.2,
+          "driftRange": 12,
+          "pauseSec": 2.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 120,
+            "ry": 9,
+            "alpha": 0.36
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-snowfall-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-jqkz-snowfall",
+          "x": -110,
+          "y": 716,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "shadow": false
+        },
+        {
+          "asset": "fg-jqkz-snowfall",
+          "x": 3440,
+          "y": 716,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 224, 192, 0.05)",
+    "tintNight": "rgba(38, 48, 66, 0.14)",
+    "vignette": 0.18
+  }
+}

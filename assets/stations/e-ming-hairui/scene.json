@@ -1,0 +1,289 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "海瑞上治安疏",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 330,
+    "height": 184,
+    "color": "rgba(202, 214, 224, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.26,
+      "density": 0.44,
+      "speed": 0.32
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.16,
+      "density": 0.28,
+      "speed": 0.26
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hr-far-xishan": "props/prop-hr-far-xishan.png",
+    "prop-hr-midfar-xiyuan": "props/prop-hr-midfar-xiyuan.png",
+    "prop-hr-humble-yard": "props/prop-hr-humble-yard.png",
+    "prop-hr-street-coffin": "props/prop-hr-street-coffin.png",
+    "prop-hr-xiyuan-throne": "props/prop-hr-xiyuan-throne.png",
+    "fg-hr-incense": "props/fg-hr-incense.png"
+  },
+  "npcs": {
+    "npc-hr-neighbors": "npcs/npc-hr-neighbors.png",
+    "npc-hr-hairui": "npcs/npc-hr-hairui.png",
+    "npc-hr-xujie": "npcs/npc-hr-xujie.png",
+    "npc-hr-jiajing": "npcs/npc-hr-jiajing.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(196, 208, 218, 0)",
+      "midColor": "rgba(134, 144, 152, 0.20)",
+      "bottomColor": "rgba(78, 84, 90, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(192, 208, 220, 0.26)",
+    "mistTop": 342,
+    "items": [
+      {
+        "asset": "prop-hr-far-xishan",
+        "x": 640,
+        "y": 518,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.62,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-xiyuan-corridor",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-hr-midfar-xiyuan",
+          "x": 0,
+          "y": 562,
+          "scale": 0.58,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 48, 58, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hr-humble-yard",
+          "x": 460,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 208,
+            "ry": 11,
+            "alpha": 0.34
+          }
+        },
+        {
+          "asset": "prop-hr-street-coffin",
+          "x": 1520,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 156,
+            "ry": 10,
+            "alpha": 0.34
+          },
+          "glow": {
+            "x": 0,
+            "y": -78,
+            "r": 96,
+            "color": "rgba(236, 198, 132, 0.22)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-hr-xiyuan-throne",
+          "x": 3040,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 230,
+            "ry": 12,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": -115,
+            "y": -148,
+            "r": 92,
+            "color": "rgba(182, 208, 214, 0.20)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hr-neighbors",
+          "patrolId": "hr-neighbors",
+          "asset": "npc-hr-neighbors",
+          "x": 860,
+          "y": 560,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 104,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "hr-hairui",
+          "patrolId": "hr-hairui",
+          "asset": "npc-hr-hairui",
+          "x": 1860,
+          "y": 560,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 4.0,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 98,
+            "ry": 8,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 42,
+            "y": -132,
+            "r": 94,
+            "color": "rgba(244, 210, 134, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "hr-xujie",
+          "patrolId": "hr-xujie",
+          "asset": "npc-hr-xujie",
+          "x": 2590,
+          "y": 560,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 92,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "hr-jiajing",
+          "patrolId": "hr-jiajing",
+          "asset": "npc-hr-jiajing",
+          "x": 3420,
+          "y": 560,
+          "scale": 0.232,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 74,
+            "ry": 8,
+            "alpha": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-incense-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-hr-incense",
+          "x": 68,
+          "y": 646,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "cool-spring",
+    "tint": "rgba(232, 214, 178, 0.05)",
+    "tintNight": "rgba(28, 36, 52, 0.16)",
+    "vignette": 0.16
+  }
+}

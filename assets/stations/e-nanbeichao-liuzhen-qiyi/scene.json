@@ -1,0 +1,280 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "六镇起义",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "snow-cobble",
+  "horizonMist": {
+    "y": 366,
+    "height": 162,
+    "color": "rgba(182, 198, 214, 0.34)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.58,
+      "density": 0.72,
+      "speed": 0.78
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.40
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-lzqy-far-yinshan": "props/prop-lzqy-far-yinshan.png",
+    "prop-lzqy-midfar-sixtowns": "props/prop-lzqy-midfar-sixtowns.png",
+    "prop-lzqy-cold-village": "props/prop-lzqy-cold-village.png",
+    "prop-lzqy-woye-fort": "props/prop-lzqy-woye-fort.png",
+    "prop-lzqy-luoyang-pavilion": "props/prop-lzqy-luoyang-pavilion.png",
+    "fg-lzqy-snow": "props/fg-lzqy-snow.png"
+  },
+  "npcs": {
+    "npc-lzqy-herders": "npcs/npc-lzqy-herders.png",
+    "npc-lzqy-boliuhan": "npcs/npc-lzqy-boliuhan.png",
+    "npc-lzqy-gaohuan-yuwentai": "npcs/npc-lzqy-gaohuan-yuwentai.png",
+    "npc-lzqy-luoyang-nobles": "npcs/npc-lzqy-luoyang-nobles.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(192, 206, 220, 0)",
+      "midColor": "rgba(148, 164, 182, 0.24)",
+      "bottomColor": "rgba(88, 102, 118, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(184, 200, 216, 0.28)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-lzqy-far-yinshan",
+        "x": 560,
+        "y": 476,
+        "scale": 0.50,
+        "anchorY": 1.0,
+        "alpha": 0.56,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-sixtowns-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.78,
+      "items": [
+        {
+          "asset": "prop-lzqy-midfar-sixtowns",
+          "x": 0,
+          "y": 558,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 140,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 48, 64, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-lzqy-cold-village",
+          "x": 470,
+          "y": 558,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 116,
+            "y": -76,
+            "r": 88,
+            "color": "rgba(236, 118, 52, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "asset": "prop-lzqy-woye-fort",
+          "x": 1430,
+          "y": 558,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 180, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-lzqy-luoyang-pavilion",
+          "x": 3440,
+          "y": 558,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 204, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -148,
+            "y": -184,
+            "r": 132,
+            "color": "rgba(248, 178, 86, 0.32)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "lzqy-herders",
+          "patrolId": "lzqy-herders",
+          "asset": "npc-lzqy-herders",
+          "x": 890,
+          "y": 564,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "lzqy-boliuhan",
+          "patrolId": "lzqy-boliuhan",
+          "asset": "npc-lzqy-boliuhan",
+          "x": 1830,
+          "y": 566,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.8,
+          "driftRange": 7,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 126, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 24,
+            "y": -196,
+            "r": 104,
+            "color": "rgba(196, 68, 48, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "lzqy-gaohuan-yuwentai",
+          "patrolId": "lzqy-gaohuan-yuwentai",
+          "asset": "npc-lzqy-gaohuan-yuwentai",
+          "x": 2480,
+          "y": 564,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -128,
+            "r": 88,
+            "color": "rgba(218, 232, 246, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "lzqy-luoyang-nobles",
+          "patrolId": "lzqy-luoyang-nobles",
+          "asset": "npc-lzqy-luoyang-nobles",
+          "x": 3060,
+          "y": 564,
+          "scale": 0.265,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -36,
+            "y": -148,
+            "r": 92,
+            "color": "rgba(248, 198, 112, 0.26)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-snow-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-lzqy-snow",
+          "x": 64,
+          "y": 716,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "ash-tragic",
+      "strength": 0.18
+    },
+    "tint": "rgba(156, 178, 202, 0.06)",
+    "tintNight": "rgba(24, 32, 46, 0.18)",
+    "vignette": 0.20
+  }
+}

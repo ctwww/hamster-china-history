@@ -1,0 +1,253 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "围魏救赵",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(218, 198, 166, 0.26)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.42,
+      "speed": 0.46
+    },
+    {
+      "preset": "leaves",
+      "alpha": 0.30,
+      "density": 0.34,
+      "speed": 0.54
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ww-far-plains": "props/prop-ww-far-plains.png",
+    "prop-ww-midfar-guiling": "props/prop-ww-midfar-guiling.png",
+    "prop-ww-daliang-road": "props/prop-ww-daliang-road.png",
+    "prop-ww-sunbin-chariot": "props/prop-ww-sunbin-chariot.png",
+    "prop-ww-guiling-pass": "props/prop-ww-guiling-pass.png",
+    "fg-ww-autumn-dust": "props/fg-ww-autumn-dust.png"
+  },
+  "npcs": {
+    "npc-ww-qi-vanguard": "npcs/npc-ww-qi-vanguard.png",
+    "npc-ww-sunbin-tianji": "npcs/npc-ww-sunbin-tianji.png",
+    "npc-ww-pangjuan-army": "npcs/npc-ww-pangjuan-army.png",
+    "npc-ww-carter": "npcs/npc-ww-carter.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 196, 160, 0)",
+      "midColor": "rgba(164, 138, 102, 0.22)",
+      "bottomColor": "rgba(96, 78, 56, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(196, 206, 212, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-ww-far-plains",
+        "x": 520,
+        "y": 438,
+        "scale": 0.60,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-guiling-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-ww-midfar-guiling",
+          "x": 0,
+          "y": 562,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(56, 44, 30, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ww-daliang-road",
+          "x": 420,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 168, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-ww-sunbin-chariot",
+          "x": 1560,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 204, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 116,
+            "y": -60,
+            "r": 124,
+            "color": "rgba(255, 224, 152, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-ww-guiling-pass",
+          "x": 3120,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 168, "ry": 10, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ww-qi-vanguard",
+          "patrolId": "ww-qi-vanguard",
+          "asset": "npc-ww-qi-vanguard",
+          "x": 870,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.5,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ww-sunbin-tianji",
+          "patrolId": "ww-sunbin-tianji",
+          "asset": "npc-ww-sunbin-tianji",
+          "x": 1895,
+          "y": 560,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 42,
+            "y": -124,
+            "r": 105,
+            "color": "rgba(255, 226, 158, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "ww-pangjuan-army",
+          "patrolId": "ww-pangjuan-army",
+          "asset": "npc-ww-pangjuan-army",
+          "x": 2680,
+          "y": 560,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 128, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ww-carter",
+          "patrolId": "ww-carter",
+          "asset": "npc-ww-carter",
+          "x": 3560,
+          "y": 560,
+          "scale": 0.250,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumn-dust-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-ww-autumn-dust",
+          "x": 165,
+          "y": 706,
+          "scale": 0.26,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(222, 198, 158, 0.05)",
+    "tintNight": "rgba(32, 42, 58, 0.16)",
+    "vignette": 0.18
+  }
+}

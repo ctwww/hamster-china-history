@@ -1,0 +1,264 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "李时珍著本草纲目",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 182,
+    "color": "rgba(238, 228, 204, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.30
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.26,
+      "density": 0.34,
+      "speed": 0.36
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bc-far-yuhu": "props/prop-bc-far-yuhu.png",
+    "prop-bc-midfar-cottage": "props/prop-bc-midfar-cottage.png",
+    "prop-bc-herb-basket": "props/prop-bc-herb-basket.png",
+    "prop-bc-study-table": "props/prop-bc-study-table.png",
+    "prop-bc-grinder-carving": "props/prop-bc-grinder-carving.png"
+  },
+  "npcs": {
+    "npc-bc-herb-farmer": "npcs/npc-bc-herb-farmer.png",
+    "npc-bc-lishizhen-pangxian": "npcs/npc-bc-lishizhen-pangxian.png",
+    "npc-bc-lijiangyuan": "npcs/npc-bc-lijiangyuan.png",
+    "npc-bc-huchenglong": "npcs/npc-bc-huchenglong.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(222, 212, 190, 0)",
+      "midColor": "rgba(162, 150, 130, 0.20)",
+      "bottomColor": "rgba(98, 90, 76, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(236, 228, 206, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-bc-far-yuhu",
+        "x": 640,
+        "y": 532,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.72,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-qizhou-cottage",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.95,
+      "items": [
+        {
+          "asset": "prop-bc-midfar-cottage",
+          "x": 0,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(82, 68, 46, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bc-herb-basket",
+          "x": 460,
+          "y": 558,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": {
+            "rx": 180,
+            "ry": 10,
+            "alpha": 0.30
+          }
+        },
+        {
+          "asset": "prop-bc-study-table",
+          "x": 1660,
+          "y": 558,
+          "scale": 0.405,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": {
+            "rx": 186,
+            "ry": 11,
+            "alpha": 0.32
+          },
+          "glow": {
+            "x": 0,
+            "y": -95,
+            "r": 120,
+            "color": "rgba(255, 224, 152, 0.20)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.6
+          }
+        },
+        {
+          "asset": "prop-bc-grinder-carving",
+          "x": 3160,
+          "y": 562,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": {
+            "rx": 176,
+            "ry": 10,
+            "alpha": 0.32
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bc-herb-farmer",
+          "patrolId": "bc-herb-farmer",
+          "asset": "npc-bc-herb-farmer",
+          "x": 960,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 102,
+            "ry": 8,
+            "alpha": 0.36
+          }
+        },
+        {
+          "id": "bc-lishizhen-pangxian",
+          "patrolId": "bc-lishizhen-pangxian",
+          "asset": "npc-bc-lishizhen-pangxian",
+          "x": 2160,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 104,
+            "ry": 8,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 18,
+            "y": -118,
+            "r": 86,
+            "color": "rgba(255, 224, 148, 0.24)",
+            "pulseAmp": 0.09,
+            "pulseFreq": 1.9
+          }
+        },
+        {
+          "id": "bc-lijiangyuan",
+          "patrolId": "bc-lijiangyuan",
+          "asset": "npc-bc-lijiangyuan",
+          "x": 2720,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 112,
+            "ry": 8,
+            "alpha": 0.35
+          }
+        },
+        {
+          "id": "bc-huchenglong",
+          "patrolId": "bc-huchenglong",
+          "asset": "npc-bc-huchenglong",
+          "x": 3560,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 94,
+            "ry": 8,
+            "alpha": 0.35
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 224, 162, 0.05)",
+    "tintNight": "rgba(46, 40, 32, 0.12)",
+    "vignette": 0.14
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "08-xihan",
+  "title": "颁行推恩令",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 356,
+    "height": 176,
+    "color": "rgba(246, 223, 186, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.22,
+      "density": 0.36,
+      "speed": 0.34
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.34,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-te-far-guandong": "props/prop-te-far-guandong.png",
+    "prop-te-midfar-palaces": "props/prop-te-midfar-palaces.png",
+    "prop-te-map-table": "props/prop-te-map-table.png",
+    "prop-te-imperial-desk": "props/prop-te-imperial-desk.png",
+    "prop-te-changxin-palace": "props/prop-te-changxin-palace.png",
+    "prop-te-village-stove": "props/prop-te-village-stove.png",
+    "fg-te-gold-seal": "props/fg-te-gold-seal.png"
+  },
+  "npcs": {
+    "npc-te-cartographers": "npcs/npc-te-cartographers.png",
+    "npc-te-zhufuyan-wudi": "npcs/npc-te-zhufuyan-wudi.png",
+    "npc-te-princes": "npcs/npc-te-princes.png",
+    "npc-te-villagers": "npcs/npc-te-villagers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(240, 224, 194, 0)",
+      "midColor": "rgba(196, 178, 152, 0.22)",
+      "bottomColor": "rgba(122, 110, 94, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(244, 228, 202, 0.26)",
+    "mistTop": 358,
+    "items": [
+      {
+        "asset": "prop-te-far-guandong",
+        "x": 540,
+        "y": 534,
+        "scale": 0.44,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-palaces-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-te-midfar-palaces",
+          "x": 0,
+          "y": 564,
+          "scale": 0.50,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 88,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 46, 36, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-te-map-table",
+          "x": 485,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-te-imperial-desk",
+          "x": 1760,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 200, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-te-changxin-palace",
+          "x": 2710,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 150, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-te-village-stove",
+          "x": 3335,
+          "y": 556,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 162, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "te-cartographers",
+          "patrolId": "te-cartographers",
+          "asset": "npc-te-cartographers",
+          "x": 785,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.6,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "te-zhufuyan-wudi",
+          "patrolId": "te-zhufuyan-wudi",
+          "asset": "npc-te-zhufuyan-wudi",
+          "x": 1760,
+          "y": 566,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 122, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "te-princes",
+          "patrolId": "te-princes",
+          "asset": "npc-te-princes",
+          "x": 3005,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 114, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "te-villagers",
+          "patrolId": "te-villagers",
+          "asset": "npc-te-villagers",
+          "x": 3625,
+          "y": 564,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 3,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-gold-seal-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-te-gold-seal",
+          "x": 270,
+          "y": 740,
+          "scale": 0.27,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 214, 154, 0.04)",
+    "tintNight": "rgba(26, 32, 48, 0.16)",
+    "vignette": 0.18
+  }
+}

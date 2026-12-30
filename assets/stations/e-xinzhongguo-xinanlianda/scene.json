@@ -1,0 +1,238 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "西南联大开学",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 368,
+    "height": 168,
+    "color": "rgba(228, 236, 232, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.38,
+      "speed": 0.26
+    },
+    {
+      "preset": "rain",
+      "alpha": 0.16,
+      "density": 0.22,
+      "speed": 0.55
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-xl-far-xishan": "props/prop-xl-far-xishan.png",
+    "prop-xl-midfar-campus": "props/prop-xl-midfar-campus.png",
+    "prop-xl-school-gate": "props/prop-xl-school-gate.png",
+    "prop-xl-tin-classroom": "props/prop-xl-tin-classroom.png",
+    "prop-xl-kunming-stall": "props/prop-xl-kunming-stall.png",
+    "fg-xl-eucalyptus": "props/fg-xl-eucalyptus.png"
+  },
+  "npcs": {
+    "npc-xl-meiyiqi": "npcs/npc-xl-meiyiqi.png",
+    "npc-xl-wenyiduo-zhuziqing": "npcs/npc-xl-wenyiduo-zhuziqing.png",
+    "npc-xl-students": "npcs/npc-xl-students.png",
+    "npc-xl-kunming-marchers": "npcs/npc-xl-kunming-marchers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(218, 224, 218, 0)",
+      "midColor": "rgba(164, 134, 110, 0.18)",
+      "bottomColor": "rgba(104, 78, 58, 0.24)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(226, 236, 238, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-xl-far-xishan",
+        "x": 640,
+        "y": 524,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.62,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-campus-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-xl-midfar-campus",
+          "x": 0,
+          "y": 562,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 88, 96, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-xl-school-gate",
+          "x": 440,
+          "y": 558,
+          "scale": 0.335,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 150, "ry": 10, "alpha": 0.28 }
+        },
+        {
+          "asset": "prop-xl-tin-classroom",
+          "x": 1740,
+          "y": 556,
+          "scale": 0.365,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 168, "ry": 10, "alpha": 0.30 }
+        },
+        {
+          "asset": "prop-xl-kunming-stall",
+          "x": 2980,
+          "y": 558,
+          "scale": 0.355,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 146, "ry": 10, "alpha": 0.28 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "xl-meiyiqi",
+          "patrolId": "xl-meiyiqi",
+          "asset": "npc-xl-meiyiqi",
+          "x": 880,
+          "y": 560,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3,
+          "driftRange": 10,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.32 }
+        },
+        {
+          "id": "xl-wenyiduo-zhuziqing",
+          "patrolId": "xl-wenyiduo-zhuziqing",
+          "asset": "npc-xl-wenyiduo-zhuziqing",
+          "x": 1980,
+          "y": 560,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.8,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 90, "ry": 8, "alpha": 0.32 }
+        },
+        {
+          "id": "xl-students",
+          "patrolId": "xl-students",
+          "asset": "npc-xl-students",
+          "x": 2380,
+          "y": 560,
+          "scale": 0.236,
+          "anchorY": 1.0,
+          "bobAmp": 0.8,
+          "bobFreq": 1.7,
+          "driftSpeed": 2.2,
+          "driftRange": 6,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.32 }
+        },
+        {
+          "id": "xl-kunming-marchers",
+          "patrolId": "xl-kunming-marchers",
+          "asset": "npc-xl-kunming-marchers",
+          "x": 3440,
+          "y": 560,
+          "scale": 0.256,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 10,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.32 }
+        }
+      ]
+    },
+    {
+      "id": "fg-xl-eucalyptus",
+      "zOrder": "foreground",
+      "parallax": 1.18,
+      "alpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-xl-eucalyptus",
+          "x": 220,
+          "y": 168,
+          "scale": 0.42,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "tile": true
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(244, 236, 214, 0.05)",
+    "tintNight": "rgba(38, 46, 56, 0.10)",
+    "vignette": 0.13
+  }
+}

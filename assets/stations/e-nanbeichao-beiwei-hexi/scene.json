@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "北魏平河西",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 158,
+    "color": "rgba(240, 214, 168, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.38,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bwhx-far-qilian": "props/prop-bwhx-far-qilian.png",
+    "prop-bwhx-midfar-guzang": "props/prop-bwhx-midfar-guzang.png",
+    "prop-bwhx-oasis-camel": "props/prop-bwhx-oasis-camel.png",
+    "prop-bwhx-guzang-gate": "props/prop-bwhx-guzang-gate.png",
+    "prop-bwhx-migration-cart": "props/prop-bwhx-migration-cart.png",
+    "fg-bwhx-poplar": "props/fg-bwhx-poplar.png"
+  },
+  "npcs": {
+    "npc-bwhx-merchants": "npcs/npc-bwhx-merchants.png",
+    "npc-bwhx-tuobatao": "npcs/npc-bwhx-tuobatao.png",
+    "npc-bwhx-juqumujian": "npcs/npc-bwhx-juqumujian.png",
+    "npc-bwhx-hexi-artisans": "npcs/npc-bwhx-hexi-artisans.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 206, 164, 0)",
+      "midColor": "rgba(176, 142, 102, 0.18)",
+      "bottomColor": "rgba(104, 80, 58, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(196, 214, 228, 0.22)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-bwhx-far-qilian",
+        "x": 640,
+        "y": 456,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-guzang-corridor",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-bwhx-midfar-guzang",
+          "x": 728,
+          "y": 548,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 120,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 46, 36, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bwhx-oasis-camel",
+          "x": 450,
+          "y": 558,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 152, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-bwhx-guzang-gate",
+          "x": 1850,
+          "y": 558,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -48,
+            "y": -42,
+            "r": 96,
+            "color": "rgba(255, 224, 156, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-bwhx-migration-cart",
+          "x": 2940,
+          "y": 558,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 184, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bwhx-merchants",
+          "patrolId": "bwhx-merchants",
+          "asset": "npc-bwhx-merchants",
+          "x": 860,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.2,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "bwhx-tuobatao",
+          "patrolId": "bwhx-tuobatao",
+          "asset": "npc-bwhx-tuobatao",
+          "x": 1480,
+          "y": 562,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -18,
+            "y": -134,
+            "r": 96,
+            "color": "rgba(255, 224, 148, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "bwhx-juqumujian",
+          "patrolId": "bwhx-juqumujian",
+          "asset": "npc-bwhx-juqumujian",
+          "x": 2320,
+          "y": 562,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 78, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "bwhx-hexi-artisans",
+          "patrolId": "bwhx-hexi-artisans",
+          "asset": "npc-bwhx-hexi-artisans",
+          "x": 3370,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.8,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-poplar-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-bwhx-poplar",
+          "x": 68,
+          "y": 586,
+          "scale": 0.30,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 226, 178, 0.05)",
+    "tintNight": "rgba(34, 38, 52, 0.14)",
+    "vignette": 0.16
+  }
+}

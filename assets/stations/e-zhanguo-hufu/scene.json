@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "06-zhanguo",
+  "title": "胡服骑射",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 366,
+    "height": 164,
+    "color": "rgba(244, 218, 174, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "dust",
+      "alpha": 0.26,
+      "density": 0.44,
+      "speed": 0.42
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-hf-far-taihang": "props/prop-hf-far-taihang.png",
+    "prop-hf-midfar-handan": "props/prop-hf-midfar-handan.png",
+    "prop-hf-stable-gear": "props/prop-hf-stable-gear.png",
+    "prop-hf-palace-dais": "props/prop-hf-palace-dais.png",
+    "prop-hf-cavalry-field": "props/prop-hf-cavalry-field.png",
+    "prop-hf-fg-autumn": "props/prop-hf-fg-autumn.png"
+  },
+  "npcs": {
+    "npc-hf-grooms": "npcs/npc-hf-grooms.png",
+    "npc-hf-wuling-feyi": "npcs/npc-hf-wuling-feyi.png",
+    "npc-hf-gongzicheng": "npcs/npc-hf-gongzicheng.png",
+    "npc-hf-cavalry": "npcs/npc-hf-cavalry.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 214, 182, 0)",
+      "midColor": "rgba(176, 152, 118, 0.20)",
+      "bottomColor": "rgba(112, 92, 68, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(238, 224, 198, 0.24)",
+    "mistTop": 360,
+    "items": [
+      {
+        "asset": "prop-hf-far-taihang",
+        "x": 520,
+        "y": 552,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-handan-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "prop-hf-midfar-handan",
+          "x": 0,
+          "y": 564,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 48,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(56, 46, 32, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-hf-stable-gear",
+          "x": 450,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 182, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-hf-palace-dais",
+          "x": 1580,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 196, "ry": 12, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-hf-cavalry-field",
+          "x": 3080,
+          "y": 556,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "hf-grooms",
+          "patrolId": "hf-grooms",
+          "asset": "npc-hf-grooms",
+          "x": 890,
+          "y": 560,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "hf-wuling-feyi",
+          "patrolId": "hf-wuling-feyi",
+          "asset": "npc-hf-wuling-feyi",
+          "x": 1955,
+          "y": 560,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 100, "ry": 8, "alpha": 0.37 },
+          "glow": {
+            "x": -18,
+            "y": -132,
+            "r": 96,
+            "color": "rgba(255, 224, 148, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "hf-gongzicheng",
+          "patrolId": "hf-gongzicheng",
+          "asset": "npc-hf-gongzicheng",
+          "x": 2690,
+          "y": 560,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.7,
+          "driftSpeed": 3,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.35 }
+        },
+        {
+          "id": "hf-cavalry",
+          "patrolId": "hf-cavalry",
+          "asset": "npc-hf-cavalry",
+          "x": 3520,
+          "y": 560,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.6,
+          "driftSpeed": 5,
+          "driftRange": 10,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 116, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -36,
+            "y": -168,
+            "r": 88,
+            "color": "rgba(255, 218, 138, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumn-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "prop-hf-fg-autumn",
+          "x": 120,
+          "y": 738,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 228, 176, 0.05)",
+    "tintNight": "rgba(32, 42, 56, 0.14)",
+    "vignette": 0.16
+  }
+}

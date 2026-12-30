@@ -1,0 +1,284 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "百团大战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 158,
+    "color": "rgba(235, 198, 146, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.48,
+      "speed": 0.42
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.22,
+      "density": 0.40,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bt-far-taihang": "props/prop-bt-far-taihang.png",
+    "prop-bt-midfar-zhengtai": "props/prop-bt-midfar-zhengtai.png",
+    "prop-bt-green-curtain": "props/prop-bt-green-curtain.png",
+    "prop-bt-command-post": "props/prop-bt-command-post.png",
+    "prop-bt-rail-tracks": "props/prop-bt-rail-tracks.png",
+    "prop-bt-summit-banner": "props/prop-bt-summit-banner.png",
+    "fg-bt-sorghum": "props/fg-bt-sorghum.png"
+  },
+  "npcs": {
+    "npc-bt-villagers": "npcs/npc-bt-villagers.png",
+    "npc-bt-peng-zuo": "npcs/npc-bt-peng-zuo.png",
+    "npc-bt-rail-breakers": "npcs/npc-bt-rail-breakers.png",
+    "npc-bt-bugler": "npcs/npc-bt-bugler.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(158, 151, 136, 0)",
+      "midColor": "rgba(126, 122, 106, 0.22)",
+      "bottomColor": "rgba(92, 86, 76, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(235, 198, 146, 0.22)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-bt-far-taihang",
+        "x": 640,
+        "y": 496,
+        "scale": 0.85,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-zhengtai-valley",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "depthTint": "rgba(235, 198, 146, 0.08)",
+      "items": [
+        {
+          "asset": "prop-bt-midfar-zhengtai",
+          "x": 0,
+          "y": 554,
+          "scale": 0.62,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(63, 88, 102, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "baituan-green-curtain",
+          "asset": "prop-bt-green-curtain",
+          "x": 500,
+          "y": 562,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "id": "baituan-command-post",
+          "asset": "prop-bt-command-post",
+          "x": 1440,
+          "y": 560,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 165, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": 24,
+            "y": -98,
+            "r": 120,
+            "color": "rgba(255, 220, 146, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "baituan-rail-tracks",
+          "asset": "prop-bt-rail-tracks",
+          "x": 2300,
+          "y": 562,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 172, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "baituan-summit-banner",
+          "asset": "prop-bt-summit-banner",
+          "x": 3580,
+          "y": 560,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 156, "ry": 11, "alpha": 0.35 },
+          "glow": {
+            "x": -54,
+            "y": -230,
+            "r": 135,
+            "color": "rgba(255, 198, 118, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bt-villagers",
+          "patrolId": "bt-villagers",
+          "asset": "npc-bt-villagers",
+          "x": 860,
+          "y": 564,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 4.0,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "bt-peng-zuo",
+          "patrolId": "bt-peng-zuo",
+          "asset": "npc-bt-peng-zuo",
+          "x": 1780,
+          "y": 564,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -28,
+            "y": -168,
+            "r": 88,
+            "color": "rgba(255, 214, 130, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "bt-rail-breakers",
+          "patrolId": "bt-rail-breakers",
+          "asset": "npc-bt-rail-breakers",
+          "x": 2670,
+          "y": 564,
+          "scale": 0.25,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.6,
+          "driftSpeed": 3.8,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 106, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "bt-bugler",
+          "patrolId": "bt-bugler",
+          "asset": "npc-bt-bugler",
+          "x": 3250,
+          "y": 564,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 7,
+          "pauseSec": 3.5,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -76,
+            "y": -182,
+            "r": 84,
+            "color": "rgba(255, 216, 126, 0.30)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-sorghum-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.88,
+      "items": [
+        {
+          "asset": "fg-bt-sorghum",
+          "x": 92,
+          "y": 626,
+          "scale": 0.44,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 218, 168, 0.06)",
+    "tintNight": "rgba(38, 46, 58, 0.14)",
+    "vignette": 0.16
+  }
+}

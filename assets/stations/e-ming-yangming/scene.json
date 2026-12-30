@@ -1,0 +1,330 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "王阳明龙场悟道",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 356,
+    "height": 188,
+    "color": "rgba(130, 152, 174, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.44,
+      "speed": 0.34
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.44,
+      "density": 0.52,
+      "speed": 0.68
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ym-far-karst": "props/prop-ym-far-karst.png",
+    "prop-ym-midfar-valley": "props/prop-ym-midfar-valley.png",
+    "prop-ym-cave-altar": "props/prop-ym-cave-altar.png",
+    "prop-ym-torch-path": "props/prop-ym-torch-path.png",
+    "prop-ym-helou-pavilion": "props/prop-ym-helou-pavilion.png"
+  },
+  "npcs": {
+    "npc-ym-servants": "npcs/npc-ym-servants.png",
+    "npc-ym-wangyangming": "npcs/npc-ym-wangyangming.png",
+    "npc-ym-miao-students": "npcs/npc-ym-miao-students.png",
+    "npc-ym-envoys": "npcs/npc-ym-envoys.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 62,
+      "topColor": "rgba(104, 118, 134, 0)",
+      "midColor": "rgba(96, 92, 86, 0.24)",
+      "bottomColor": "rgba(62, 56, 52, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(134, 154, 174, 0.24)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-ym-far-karst",
+        "x": 620,
+        "y": 508,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.78,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yangming-valley",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-ym-midfar-valley",
+          "x": 0,
+          "y": 556,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(28, 34, 46, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "ym-cave-altar",
+          "asset": "prop-ym-cave-altar",
+          "x": 410,
+          "y": 556,
+          "scale": 0.305,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": {
+            "rx": 195,
+            "ry": 12,
+            "alpha": 0.36
+          },
+          "glow": {
+            "x": 52,
+            "y": -102,
+            "r": 125,
+            "color": "rgba(255, 186, 86, 0.36)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "ym-torch-path",
+          "asset": "prop-ym-torch-path",
+          "x": 1860,
+          "y": 558,
+          "scale": 0.21,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": {
+            "rx": 146,
+            "ry": 10,
+            "alpha": 0.34
+          },
+          "glow": [
+            {
+              "x": -112,
+              "y": -136,
+              "r": 118,
+              "color": "rgba(255, 168, 66, 0.42)",
+              "pulseAmp": 0.18,
+              "pulseFreq": 3.4
+            },
+            {
+              "x": 112,
+              "y": -136,
+              "r": 118,
+              "color": "rgba(255, 168, 66, 0.42)",
+              "pulseAmp": 0.18,
+              "pulseFreq": 3.1
+            }
+          ]
+        },
+        {
+          "id": "ym-helou-pavilion",
+          "asset": "prop-ym-helou-pavilion",
+          "x": 2960,
+          "y": 556,
+          "scale": 0.355,
+          "anchorY": 1.0,
+          "edgeFeather": 26,
+          "shadow": {
+            "rx": 228,
+            "ry": 12,
+            "alpha": 0.36
+          },
+          "glow": [
+            {
+              "x": -212,
+              "y": -124,
+              "r": 88,
+              "color": "rgba(255, 188, 92, 0.34)",
+              "pulseAmp": 0.12,
+              "pulseFreq": 2.1
+            },
+            {
+              "x": 68,
+              "y": -92,
+              "r": 135,
+              "color": "rgba(255, 196, 102, 0.32)",
+              "pulseAmp": 0.10,
+              "pulseFreq": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ym-servants",
+          "patrolId": "ym-servants",
+          "asset": "npc-ym-servants",
+          "x": 920,
+          "y": 560,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 118,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": -14,
+            "y": -82,
+            "r": 92,
+            "color": "rgba(255, 184, 82, 0.36)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "id": "ym-wangyangming",
+          "patrolId": "ym-wangyangming",
+          "asset": "npc-ym-wangyangming",
+          "x": 1480,
+          "y": 560,
+          "scale": 0.268,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.2,
+          "driftSpeed": 3,
+          "driftRange": 10,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 84,
+            "ry": 8,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 10,
+            "y": -148,
+            "r": 118,
+            "color": "rgba(255, 208, 120, 0.32)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "ym-miao-students",
+          "patrolId": "ym-miao-students",
+          "asset": "npc-ym-miao-students",
+          "x": 2320,
+          "y": 560,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.5,
+          "bobFreq": 2.4,
+          "driftSpeed": 5,
+          "driftRange": 12,
+          "pauseSec": 2.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.5,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 152,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": -146,
+            "y": -182,
+            "r": 120,
+            "color": "rgba(255, 168, 66, 0.44)",
+            "pulseAmp": 0.20,
+            "pulseFreq": 3.6
+          }
+        },
+        {
+          "id": "ym-envoys",
+          "patrolId": "ym-envoys",
+          "asset": "npc-ym-envoys",
+          "x": 3490,
+          "y": 560,
+          "scale": 0.244,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2,
+          "driftRange": 8,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.2,
+          "turnOnPatrol": false,
+          "shadow": {
+            "rx": 134,
+            "ry": 9,
+            "alpha": 0.38
+          },
+          "glow": {
+            "x": 54,
+            "y": -108,
+            "r": 84,
+            "color": "rgba(255, 198, 108, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "warm-dawn",
+      "strength": 0.52
+    },
+    "tint": "rgba(255, 198, 128, 0.05)",
+    "tintNight": "rgba(22, 34, 52, 0.14)",
+    "vignette": 0.18
+  }
+}

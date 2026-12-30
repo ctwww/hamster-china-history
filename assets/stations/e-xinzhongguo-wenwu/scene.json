@@ -1,0 +1,279 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "故宫文物南迁",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 366,
+    "height": 172,
+    "color": "rgba(42, 58, 86, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.32,
+      "density": 0.42,
+      "speed": 0.28
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.32,
+      "speed": 0.22
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ggw-far-jingshan": "props/prop-ggw-far-jingshan.png",
+    "prop-ggw-midfar-palace": "props/prop-ggw-midfar-palace.png",
+    "prop-ggw-handcart": "props/prop-ggw-handcart.png",
+    "prop-ggw-shenwumen": "props/prop-ggw-shenwumen.png",
+    "prop-ggw-angu-shrine": "props/prop-ggw-angu-shrine.png",
+    "fg-ggw-snow-lantern": "props/fg-ggw-snow-lantern.png"
+  },
+  "npcs": {
+    "npc-ggw-carters": "npcs/npc-ggw-carters.png",
+    "npc-ggw-scholars": "npcs/npc-ggw-scholars.png",
+    "npc-ggw-escorts": "npcs/npc-ggw-escorts.png",
+    "npc-ggw-sichuan-keepers": "npcs/npc-ggw-sichuan-keepers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(26, 38, 56, 0)",
+      "midColor": "rgba(56, 48, 48, 0.24)",
+      "bottomColor": "rgba(38, 34, 42, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(116, 142, 176, 0.24)",
+    "mistTop": 330,
+    "items": [
+      {
+        "asset": "prop-ggw-far-jingshan",
+        "x": 640,
+        "y": 552,
+        "scale": 0.64,
+        "anchorY": 1.0,
+        "alpha": 0.40,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-palace-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.72,
+      "items": [
+        {
+          "asset": "prop-ggw-midfar-palace",
+          "x": 0,
+          "y": 560,
+          "scale": 0.72,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(20, 32, 50, 0.08)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ggw-handcart",
+          "x": 440,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 165, "ry": 10, "alpha": 0.34 },
+          "glow": {
+            "x": 46,
+            "y": -54,
+            "r": 96,
+            "color": "rgba(246, 188, 96, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-ggw-shenwumen",
+          "x": 1740,
+          "y": 564,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 192, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 100,
+            "y": -66,
+            "r": 132,
+            "color": "rgba(246, 186, 92, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-ggw-angu-shrine",
+          "x": 3040,
+          "y": 562,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 204, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 28,
+            "y": -40,
+            "r": 100,
+            "color": "rgba(246, 152, 86, 0.26)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ggw-carters",
+          "patrolId": "ggw-carters",
+          "asset": "npc-ggw-carters",
+          "x": 860,
+          "y": 562,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ggw-scholars",
+          "patrolId": "ggw-scholars",
+          "asset": "npc-ggw-scholars",
+          "x": 1660,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.4,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -42,
+            "y": -86,
+            "r": 90,
+            "color": "rgba(248, 192, 98, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "ggw-escorts",
+          "patrolId": "ggw-escorts",
+          "asset": "npc-ggw-escorts",
+          "x": 2360,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 6,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -22,
+            "y": -126,
+            "r": 96,
+            "color": "rgba(248, 190, 96, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "ggw-sichuan-keepers",
+          "patrolId": "ggw-sichuan-keepers",
+          "asset": "npc-ggw-sichuan-keepers",
+          "x": 3460,
+          "y": 562,
+          "scale": 0.248,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 8,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-snow-lantern",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "alpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-ggw-snow-lantern",
+          "x": -160,
+          "y": 170,
+          "scale": 0.36,
+          "anchorX": 0.0,
+          "anchorY": 0.5,
+          "worldSpace": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(246, 206, 148, 0.05)",
+    "tintNight": "rgba(22, 34, 54, 0.16)",
+    "vignette": 0.16
+  }
+}

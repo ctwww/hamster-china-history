@@ -1,0 +1,261 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "17-ming",
+  "title": "宁远之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "snow-cobble",
+  "horizonMist": {
+    "y": 356,
+    "height": 168,
+    "color": "rgba(182, 202, 222, 0.30)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.48,
+      "density": 0.62,
+      "speed": 0.68
+    },
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.34
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ny-far-liaoxi": "props/prop-ny-far-liaoxi.png",
+    "prop-ny-midfar-ningyuan": "props/prop-ny-midfar-ningyuan.png",
+    "prop-ny-city-wall-supplies": "props/prop-ny-city-wall-supplies.png",
+    "prop-ny-ningyuan-bastion": "props/prop-ny-ningyuan-bastion.png",
+    "prop-ny-hongyi-cannon": "props/prop-ny-hongyi-cannon.png",
+    "fg-ny-frost": "props/fg-ny-frost.png"
+  },
+  "npcs": {
+    "npc-ny-civilians": "npcs/npc-ny-civilians.png",
+    "npc-ny-yuanchonghuan": "npcs/npc-ny-yuanchonghuan.png",
+    "npc-ny-gunners": "npcs/npc-ny-gunners.png",
+    "npc-ny-nurhaci": "npcs/npc-ny-nurhaci.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(186, 206, 224, 0)",
+      "midColor": "rgba(130, 148, 168, 0.22)",
+      "bottomColor": "rgba(66, 80, 96, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(176, 198, 218, 0.28)",
+    "mistTop": 346,
+    "items": [
+      {
+        "asset": "prop-ny-far-liaoxi",
+        "x": 560,
+        "y": 492,
+        "scale": 0.48,
+        "anchorY": 1.0,
+        "alpha": 0.38,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-ningyuan-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-ny-midfar-ningyuan",
+          "x": 0,
+          "y": 558,
+          "scale": 0.54,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 110,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 52, 70, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-ny-city-wall-supplies",
+          "x": 460,
+          "y": 558,
+          "scale": 0.32,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 152, "ry": 10, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-ny-ningyuan-bastion",
+          "x": 1430,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 172, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-ny-hongyi-cannon",
+          "x": 2820,
+          "y": 558,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "edgeFeather": 16,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 116,
+            "y": -128,
+            "r": 136,
+            "color": "rgba(246, 152, 62, 0.34)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ny-civilians",
+          "patrolId": "ny-civilians",
+          "asset": "npc-ny-civilians",
+          "x": 860,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ny-yuanchonghuan",
+          "patrolId": "ny-yuanchonghuan",
+          "asset": "npc-ny-yuanchonghuan",
+          "x": 1765,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.7,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 28,
+            "y": -140,
+            "r": 88,
+            "color": "rgba(246, 174, 96, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "id": "ny-gunners",
+          "patrolId": "ny-gunners",
+          "asset": "npc-ny-gunners",
+          "x": 2435,
+          "y": 562,
+          "scale": 0.242,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 1.3,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 54,
+            "y": -126,
+            "r": 76,
+            "color": "rgba(246, 156, 66, 0.28)",
+            "pulseAmp": 0.15,
+            "pulseFreq": 3.2
+          }
+        },
+        {
+          "id": "ny-nurhaci",
+          "patrolId": "ny-nurhaci",
+          "asset": "npc-ny-nurhaci",
+          "x": 3420,
+          "y": 562,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.9,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.38 }
+        }
+      ]
+    },
+    {
+      "id": "fg-frost-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-ny-frost",
+          "x": -155,
+          "y": 636,
+          "scale": 0.25,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "winter-dawn",
+    "tint": "rgba(220, 232, 246, 0.05)",
+    "tintNight": "rgba(28, 38, 56, 0.16)",
+    "vignette": 0.18
+  }
+}

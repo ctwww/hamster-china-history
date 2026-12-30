@@ -1,0 +1,272 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "10-sanguo",
+  "title": "夷陵之战",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 362,
+    "height": 164,
+    "color": "rgba(232, 162, 98, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.46,
+      "speed": 0.48
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.44,
+      "density": 0.52,
+      "speed": 0.82
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-ylz-far-gorge": "props/prop-ylz-far-gorge.png",
+    "prop-ylz-midfar-yangtze": "props/prop-ylz-midfar-yangtze.png",
+    "prop-ylz-shu-camp": "props/prop-ylz-shu-camp.png",
+    "prop-ylz-liubei-mound": "props/prop-ylz-liubei-mound.png",
+    "prop-ylz-wu-reeds": "props/prop-ylz-wu-reeds.png",
+    "fg-ylz-sparks": "props/fg-ylz-sparks.png"
+  },
+  "npcs": {
+    "npc-ylz-shu-soldiers": "npcs/npc-ylz-shu-soldiers.png",
+    "npc-ylz-liubei": "npcs/npc-ylz-liubei.png",
+    "npc-ylz-luxun": "npcs/npc-ylz-luxun.png",
+    "npc-ylz-wu-sailors": "npcs/npc-ylz-wu-sailors.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 62,
+      "topColor": "rgba(218, 152, 92, 0)",
+      "midColor": "rgba(138, 96, 68, 0.22)",
+      "bottomColor": "rgba(68, 52, 42, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.26,
+    "mistColor": "rgba(226, 166, 108, 0.26)",
+    "mistTop": 348,
+    "items": [
+      {
+        "asset": "prop-ylz-far-gorge",
+        "x": 640,
+        "y": 506,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.44,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yiling-yangtze",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-ylz-midfar-yangtze",
+          "x": 0,
+          "y": 552,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(68, 42, 28, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "id": "ylz-shu-camp",
+          "asset": "prop-ylz-shu-camp",
+          "x": 480,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 182, "ry": 11, "alpha": 0.36 }
+        },
+        {
+          "id": "ylz-liubei-mound",
+          "asset": "prop-ylz-liubei-mound",
+          "x": 1395,
+          "y": 556,
+          "scale": 0.42,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 178, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 72,
+            "y": -245,
+            "r": 125,
+            "color": "rgba(248, 174, 96, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "ylz-wu-reeds",
+          "asset": "prop-ylz-wu-reeds",
+          "x": 2880,
+          "y": 558,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 196, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -52,
+            "y": -62,
+            "r": 96,
+            "color": "rgba(246, 148, 66, 0.32)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "ylz-shu-soldiers",
+          "patrolId": "ylz-shu-soldiers",
+          "asset": "npc-ylz-shu-soldiers",
+          "x": 870,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.0,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "ylz-liubei",
+          "patrolId": "ylz-liubei",
+          "asset": "npc-ylz-liubei",
+          "x": 1765,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "ylz-luxun",
+          "patrolId": "ylz-luxun",
+          "asset": "npc-ylz-luxun",
+          "x": 2420,
+          "y": 562,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -16,
+            "y": -148,
+            "r": 88,
+            "color": "rgba(246, 198, 102, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "ylz-wu-sailors",
+          "patrolId": "ylz-wu-sailors",
+          "asset": "npc-ylz-wu-sailors",
+          "x": 3320,
+          "y": 562,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.8,
+          "driftSpeed": 4.6,
+          "driftRange": 8,
+          "pauseSec": 3.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": 4,
+            "y": -176,
+            "r": 108,
+            "color": "rgba(248, 146, 58, 0.36)",
+            "pulseAmp": 0.18,
+            "pulseFreq": 3.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-sparks-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.82,
+      "items": [
+        {
+          "asset": "fg-ylz-sparks",
+          "x": 92,
+          "y": 632,
+          "scale": 0.34,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "crimson-epic",
+    "tint": "rgba(244, 154, 82, 0.06)",
+    "tintNight": "rgba(44, 28, 24, 0.16)",
+    "vignette": 0.18
+  }
+}

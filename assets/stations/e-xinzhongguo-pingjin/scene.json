@@ -1,0 +1,253 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "20-xinzhongguo",
+  "title": "平津战役",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 374,
+    "height": 152,
+    "color": "rgba(236, 232, 222, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.14,
+      "density": 0.22,
+      "speed": 0.28
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.18,
+      "density": 0.24,
+      "speed": 0.30
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-pj-far-beijing-hills": "props/prop-pj-far-beijing-hills.png",
+    "prop-pj-midfar-qianmen": "props/prop-pj-midfar-qianmen.png",
+    "prop-pj-xibaipo-courtyard": "props/prop-pj-xibaipo-courtyard.png",
+    "prop-pj-qianmen-arch": "props/prop-pj-qianmen-arch.png",
+    "prop-pj-teahouse-front": "props/prop-pj-teahouse-front.png",
+    "fg-pj-apricot-red": "props/fg-pj-apricot-red.png"
+  },
+  "npcs": {
+    "npc-pj-xibaipo-staff": "npcs/npc-pj-xibaipo-staff.png",
+    "npc-pj-pla-column": "npcs/npc-pj-pla-column.png",
+    "npc-pj-liang-citizens": "npcs/npc-pj-liang-citizens.png",
+    "npc-pj-teahouse-folk": "npcs/npc-pj-teahouse-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(232, 228, 218, 0)",
+      "midColor": "rgba(176, 174, 168, 0.18)",
+      "bottomColor": "rgba(116, 114, 112, 0.26)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(226, 234, 242, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-pj-far-beijing-hills",
+        "x": 640,
+        "y": 504,
+        "scale": 1.02,
+        "anchorY": 1.0,
+        "alpha": 0.46,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-qianmen-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-pj-midfar-qianmen",
+          "x": 554,
+          "y": 556,
+          "scale": 1.14,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 82, 92, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-pj-xibaipo-courtyard",
+          "x": 420,
+          "y": 558,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 176, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-pj-qianmen-arch",
+          "x": 1500,
+          "y": 556,
+          "scale": 0.43,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 196, "ry": 10, "alpha": 0.34 },
+          "glow": {
+            "x": 0,
+            "y": -168,
+            "r": 140,
+            "color": "rgba(255, 226, 162, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-pj-teahouse-front",
+          "x": 3050,
+          "y": 558,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 162, "ry": 10, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "pj-xibaipo-staff",
+          "patrolId": "pj-xibaipo-staff",
+          "asset": "npc-pj-xibaipo-staff",
+          "x": 860,
+          "y": 562,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "pj-pla-column",
+          "patrolId": "pj-pla-column",
+          "asset": "npc-pj-pla-column",
+          "x": 1910,
+          "y": 562,
+          "scale": 0.295,
+          "anchorY": 1.0,
+          "bobAmp": 1.6,
+          "bobFreq": 2.8,
+          "driftSpeed": 5.2,
+          "driftRange": 10,
+          "pauseSec": 2.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 108, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 18,
+            "y": -152,
+            "r": 98,
+            "color": "rgba(255, 214, 146, 0.24)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "pj-liang-citizens",
+          "patrolId": "pj-liang-citizens",
+          "asset": "npc-pj-liang-citizens",
+          "x": 2660,
+          "y": 562,
+          "scale": 0.278,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.0,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "pj-teahouse-folk",
+          "patrolId": "pj-teahouse-folk",
+          "asset": "npc-pj-teahouse-folk",
+          "x": 3460,
+          "y": 562,
+          "scale": 0.30,
+          "anchorY": 1.0,
+          "bobAmp": 1.3,
+          "bobFreq": 2.3,
+          "driftSpeed": 3.6,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-apricot-red-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-pj-apricot-red",
+          "x": 220,
+          "y": 646,
+          "scale": 0.38,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 226, 178, 0.05)",
+    "tintNight": "rgba(32, 38, 52, 0.14)",
+    "vignette": 0.16
+  }
+}

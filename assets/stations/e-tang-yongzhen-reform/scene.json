@@ -1,0 +1,311 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "永贞革新",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 372,
+    "height": 162,
+    "color": "rgba(130, 152, 184, 0.22)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.30,
+      "density": 0.45,
+      "speed": 0.36
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.36,
+      "density": 0.42,
+      "speed": 0.52
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 36,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-yzg-far-night-hills": "props/prop-yzg-far-night-hills.png",
+    "prop-yzg-midfar-hanlin": "props/prop-yzg-midfar-hanlin.png",
+    "prop-yzg-charcoal-cart": "props/prop-yzg-charcoal-cart.png",
+    "prop-yzg-hanlin-hall": "props/prop-yzg-hanlin-hall.png",
+    "prop-yzg-hanlin-desk": "props/prop-yzg-hanlin-desk.png",
+    "prop-yzg-yongzhou-creek": "props/prop-yzg-yongzhou-creek.png",
+    "fg-yzg-night-mist": "props/fg-yzg-night-mist.png"
+  },
+  "npcs": {
+    "npc-yzg-charcoal-vendor": "npcs/npc-yzg-charcoal-vendor.png",
+    "npc-yzg-shuwen-yuxi": "npcs/npc-yzg-shuwen-yuxi.png",
+    "npc-yzg-zongyuan-weizhiyi": "npcs/npc-yzg-zongyuan-weizhiyi.png",
+    "npc-yzg-yongzhou-folk": "npcs/npc-yzg-yongzhou-folk.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(110, 126, 152, 0)",
+      "midColor": "rgba(68, 78, 98, 0.22)",
+      "bottomColor": "rgba(38, 44, 58, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(138, 162, 192, 0.20)",
+    "mistTop": 360,
+      "items": [
+      {
+        "asset": "prop-yzg-far-night-hills",
+        "x": 640,
+        "y": 554,
+        "scale": 0.78,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-hanlin-night",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.94,
+      "items": [
+        {
+          "asset": "prop-yzg-midfar-hanlin",
+          "x": 0,
+          "y": 558,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(28, 36, 52, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-yzg-charcoal-cart",
+          "x": 490,
+          "y": 556,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 144,
+            "y": -92,
+            "r": 110,
+            "color": "rgba(255, 190, 96, 0.28)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.6
+          }
+        },
+        {
+          "asset": "prop-yzg-hanlin-hall",
+          "x": 2030,
+          "y": 548,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 262, "ry": 12, "alpha": 0.38 },
+          "glow": {
+            "x": 0,
+            "y": -100,
+            "r": 210,
+            "color": "rgba(255, 204, 114, 0.28)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-yzg-hanlin-desk",
+          "x": 2025,
+          "y": 564,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 12,
+          "shadow": { "rx": 168, "ry": 10, "alpha": 0.40 },
+          "glow": {
+            "x": 0,
+            "y": -115,
+            "r": 135,
+            "color": "rgba(255, 214, 120, 0.32)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "asset": "prop-yzg-yongzhou-creek",
+          "x": 3120,
+          "y": 558,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 184, "ry": 10, "alpha": 0.34 },
+          "glow": {
+            "x": 24,
+            "y": -78,
+            "r": 126,
+            "color": "rgba(186, 212, 236, 0.18)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "yzg-charcoal-vendor",
+          "patrolId": "yzg-charcoal-vendor",
+          "asset": "npc-yzg-charcoal-vendor",
+          "x": 860,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.2,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -28,
+            "y": -124,
+            "r": 78,
+            "color": "rgba(255, 194, 106, 0.22)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.5
+          }
+        },
+        {
+          "id": "yzg-shuwen-yuxi",
+          "patrolId": "yzg-shuwen-yuxi",
+          "asset": "npc-yzg-shuwen-yuxi",
+          "x": 1570,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 42,
+            "y": -130,
+            "r": 105,
+            "color": "rgba(255, 210, 118, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "yzg-zongyuan-weizhiyi",
+          "patrolId": "yzg-zongyuan-weizhiyi",
+          "asset": "npc-yzg-zongyuan-weizhiyi",
+          "x": 2480,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -30,
+            "y": -128,
+            "r": 96,
+            "color": "rgba(255, 206, 114, 0.26)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "yzg-yongzhou-folk",
+          "patrolId": "yzg-yongzhou-folk",
+          "asset": "npc-yzg-yongzhou-folk",
+          "x": 3520,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.5,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 94, "ry": 8, "alpha": 0.36 },
+          "glow": {
+            "x": -18,
+            "y": -130,
+            "r": 92,
+            "color": "rgba(196, 222, 244, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "fg-night-mist-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.86,
+      "items": [
+        {
+          "asset": "fg-yzg-night-mist",
+          "x": 120,
+          "y": 275,
+          "scale": 0.38,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "celadon-mist",
+    "tint": "rgba(184, 206, 232, 0.06)",
+    "tintNight": "rgba(28, 36, 54, 0.16)",
+    "vignette": 0.22
+  }
+}

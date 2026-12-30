@@ -1,0 +1,244 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "02-xia",
+  "title": "钧台之享",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 374,
+    "height": 160,
+    "color": "rgba(235, 194, 126, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.28,
+      "density": 0.48,
+      "speed": 0.42
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.24,
+      "density": 0.34,
+      "speed": 0.55
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 130,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jt-far-yingshui": "props/prop-jt-far-yingshui.png",
+    "prop-jt-midfar-juntai": "props/prop-jt-midfar-juntai.png",
+    "prop-jt-steps-bell": "props/prop-jt-steps-bell.png",
+    "prop-jt-feast-altar": "props/prop-jt-feast-altar.png",
+    "prop-jt-wall-farm": "props/prop-jt-wall-farm.png"
+  },
+  "npcs": {
+    "npc-jt-lords": "npcs/npc-jt-lords.png",
+    "npc-jt-king-qi": "npcs/npc-jt-king-qi.png",
+    "npc-jt-general-youhu": "npcs/npc-jt-general-youhu.png",
+    "npc-jt-farmers": "npcs/npc-jt-farmers.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 494,
+      "height": 66,
+      "topColor": "rgba(232, 204, 156, 0)",
+      "midColor": "rgba(168, 134, 96, 0.22)",
+      "bottomColor": "rgba(92, 72, 48, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.20,
+    "mistColor": "rgba(222, 206, 178, 0.24)",
+    "mistTop": 368,
+    "items": [
+      {
+        "asset": "prop-jt-far-yingshui",
+        "x": 640,
+        "y": 516,
+        "scale": 0.38,
+        "anchorY": 1.0,
+        "alpha": 0.62,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-juntai-horizon",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.78,
+      "items": [
+        {
+          "asset": "prop-jt-midfar-juntai",
+          "x": 0,
+          "y": 560,
+          "scale": 0.62,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 112,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 44, 24, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-jt-steps-bell",
+          "x": 450,
+          "y": 556,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 230, "ry": 12, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-jt-feast-altar",
+          "x": 1560,
+          "y": 556,
+          "scale": 0.46,
+          "anchorY": 1.0,
+          "edgeFeather": 30,
+          "shadow": { "rx": 275, "ry": 13, "alpha": 0.36 },
+          "glow": {
+            "x": -10,
+            "y": -100,
+            "r": 122,
+            "color": "rgba(235, 198, 120, 0.24)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.4
+          }
+        },
+        {
+          "asset": "prop-jt-wall-farm",
+          "x": 3200,
+          "y": 556,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 28,
+          "shadow": { "rx": 265, "ry": 12, "alpha": 0.34 },
+          "glow": {
+            "x": 150,
+            "y": -40,
+            "r": 68,
+            "color": "rgba(255, 162, 72, 0.28)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 3.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jt-lords",
+          "patrolId": "jt-lords",
+          "asset": "npc-jt-lords",
+          "x": 880,
+          "y": 560,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.4,
+          "driftRange": 8,
+          "pauseSec": 3.5,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 134, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "jt-king-qi",
+          "patrolId": "jt-king-qi",
+          "asset": "npc-jt-king-qi",
+          "x": 1890,
+          "y": 562,
+          "scale": 0.285,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 2.8,
+          "driftRange": 10,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 142, "ry": 9, "alpha": 0.40 },
+          "glow": {
+            "x": -10,
+            "y": -134,
+            "r": 112,
+            "color": "rgba(148, 198, 162, 0.22)",
+            "pulseAmp": 0.16,
+            "pulseFreq": 2.8
+          }
+        },
+        {
+          "id": "jt-general-youhu",
+          "patrolId": "jt-general-youhu",
+          "asset": "npc-jt-general-youhu",
+          "x": 2740,
+          "y": 560,
+          "scale": 0.28,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.6,
+          "driftRange": 8,
+          "pauseSec": 4.0,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "jt-farmers",
+          "patrolId": "jt-farmers",
+          "asset": "npc-jt-farmers",
+          "x": 3625,
+          "y": 562,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.0,
+          "driftRange": 8,
+          "pauseSec": 3.4,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 2.1,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 130, "ry": 9, "alpha": 0.36 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 206, 138, 0.06)",
+    "tintNight": "rgba(42, 34, 48, 0.14)",
+    "vignette": 0.18
+  }
+}

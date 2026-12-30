@@ -1,0 +1,253 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "14-tang",
+  "title": "马嵬驿兵变",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-earth",
+  "horizonMist": {
+    "y": 366,
+    "height": 164,
+    "color": "rgba(154, 166, 178, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.42,
+      "density": 0.62,
+      "speed": 0.52
+    },
+    {
+      "preset": "petals",
+      "alpha": 0.46,
+      "density": 0.56,
+      "speed": 0.64
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-mwbb-far-hills": "props/prop-mwbb-far-hills.png",
+    "prop-mwbb-midfar-station": "props/prop-mwbb-midfar-station.png",
+    "prop-mwbb-pavilion-bowl": "props/prop-mwbb-pavilion-bowl.png",
+    "prop-mwbb-post-gate": "props/prop-mwbb-post-gate.png",
+    "prop-mwbb-pear-courtyard": "props/prop-mwbb-pear-courtyard.png",
+    "fg-mwbb-pear-rain": "props/fg-mwbb-pear-rain.png"
+  },
+  "npcs": {
+    "npc-mwbb-villager-guard": "npcs/npc-mwbb-villager-guard.png",
+    "npc-mwbb-chenxuanli": "npcs/npc-mwbb-chenxuanli.png",
+    "npc-mwbb-xuanzong": "npcs/npc-mwbb-xuanzong.png",
+    "npc-mwbb-guifei": "npcs/npc-mwbb-guifei.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(138, 146, 156, 0)",
+      "midColor": "rgba(104, 98, 92, 0.24)",
+      "bottomColor": "rgba(64, 58, 54, 0.36)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(150, 162, 174, 0.26)",
+    "mistTop": 356,
+    "items": [
+      {
+        "asset": "prop-mwbb-far-hills",
+        "x": 640,
+        "y": 532,
+        "scale": 0.62,
+        "anchorY": 1.0,
+        "alpha": 0.56,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-mawei-station",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-mwbb-midfar-station",
+          "x": 0,
+          "y": 556,
+          "scale": 0.52,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(48, 52, 60, 0.06)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-mwbb-pavilion-bowl",
+          "x": 420,
+          "y": 558,
+          "scale": 0.33,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 146, "ry": 10, "alpha": 0.36 }
+        },
+        {
+          "asset": "prop-mwbb-post-gate",
+          "x": 1520,
+          "y": 558,
+          "scale": 0.40,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.38 },
+          "glow": {
+            "x": 110,
+            "y": -108,
+            "r": 120,
+            "color": "rgba(232, 186, 108, 0.30)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "asset": "prop-mwbb-pear-courtyard",
+          "x": 3040,
+          "y": 558,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 24,
+          "shadow": { "rx": 176, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": -54,
+            "y": -46,
+            "r": 72,
+            "color": "rgba(214, 224, 232, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 1.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "mwbb-villager-guard",
+          "patrolId": "mwbb-villager-guard",
+          "asset": "npc-mwbb-villager-guard",
+          "x": 820,
+          "y": 560,
+          "scale": 0.24,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 2.8,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "mwbb-chenxuanli",
+          "patrolId": "mwbb-chenxuanli",
+          "asset": "npc-mwbb-chenxuanli",
+          "x": 1850,
+          "y": 560,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.0,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.0,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 102, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "id": "mwbb-xuanzong",
+          "patrolId": "mwbb-xuanzong",
+          "asset": "npc-mwbb-xuanzong",
+          "x": 2460,
+          "y": 560,
+          "scale": 0.23,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.2,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "mwbb-guifei",
+          "patrolId": "mwbb-guifei",
+          "asset": "npc-mwbb-guifei",
+          "x": 3330,
+          "y": 560,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.2,
+          "driftRange": 4,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-pear-rain-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.72,
+      "items": [
+        {
+          "asset": "fg-mwbb-pear-rain",
+          "x": 3380,
+          "y": 636,
+          "scale": 0.48,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "ash-tragic",
+    "tint": "rgba(134, 146, 160, 0.06)",
+    "tintNight": "rgba(28, 32, 42, 0.16)",
+    "vignette": 0.22
+  }
+}

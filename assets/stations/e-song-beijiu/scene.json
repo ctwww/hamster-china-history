@@ -1,0 +1,226 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "杯酒释兵权",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 152,
+    "color": "rgba(182, 174, 168, 0.22)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.36,
+      "density": 0.52,
+      "speed": 0.42
+    },
+    {
+      "preset": "sparks",
+      "alpha": 0.24,
+      "density": 0.36,
+      "speed": 0.56
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-bj-far-bianjing": "props/prop-bj-far-bianjing.png",
+    "prop-bj-midfar-courtyard": "props/prop-bj-midfar-courtyard.png",
+    "prop-bj-palace-hall": "props/prop-bj-palace-hall.png",
+    "prop-bj-banquet-table": "props/prop-bj-banquet-table.png",
+    "prop-bj-screen-lantern": "props/prop-bj-screen-lantern.png"
+  },
+  "npcs": {
+    "npc-bj-zhaopu": "npcs/npc-bj-zhaopu.png",
+    "npc-bj-taizu": "npcs/npc-bj-taizu.png",
+    "npc-bj-generals": "npcs/npc-bj-generals.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 498,
+      "height": 62,
+      "topColor": "rgba(186, 178, 170, 0)",
+      "midColor": "rgba(116, 108, 104, 0.20)",
+      "bottomColor": "rgba(58, 52, 48, 0.32)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(128, 138, 162, 0.22)",
+    "mistTop": 362,
+    "items": [
+      {
+        "asset": "prop-bj-far-bianjing",
+        "x": 640,
+        "y": 518,
+        "scale": 0.84,
+        "anchorY": 1.0,
+        "alpha": 0.66,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-bianjing-courtyard",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.95,
+      "items": [
+        {
+          "asset": "prop-bj-midfar-courtyard",
+          "x": 0,
+          "y": 562,
+          "scale": 0.36,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(38, 36, 48, 0.05)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-bj-palace-hall",
+          "x": 440,
+          "y": 556,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "edgeFeather": 36,
+          "shadow": { "rx": 310, "ry": 14, "alpha": 0.36 },
+          "glow": [
+            { "x": -183, "y": -200, "r": 115, "color": "rgba(255, 198, 108, 0.36)", "pulseAmp": 0.14, "pulseFreq": 2.3 },
+            { "x": 183, "y": -200, "r": 115, "color": "rgba(255, 198, 108, 0.36)", "pulseAmp": 0.14, "pulseFreq": 2.6 },
+            { "x": 0, "y": -132, "r": 125, "color": "rgba(255, 204, 122, 0.28)", "pulseAmp": 0.10, "pulseFreq": 2.0 }
+          ]
+        },
+        {
+          "asset": "prop-bj-banquet-table",
+          "x": 1860,
+          "y": 556,
+          "scale": 0.165,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 106, "ry": 9, "alpha": 0.34 },
+          "glow": [
+            { "x": -77, "y": -91, "r": 72, "color": "rgba(255, 192, 98, 0.42)", "pulseAmp": 0.18, "pulseFreq": 3.1 },
+            { "x": 74, "y": -91, "r": 72, "color": "rgba(255, 192, 98, 0.42)", "pulseAmp": 0.18, "pulseFreq": 2.8 }
+          ]
+        },
+        {
+          "asset": "prop-bj-screen-lantern",
+          "x": 3480,
+          "y": 556,
+          "scale": 0.275,
+          "anchorY": 1.0,
+          "edgeFeather": 34,
+          "shadow": { "rx": 168, "ry": 11, "alpha": 0.34 },
+          "glow": {
+            "x": 147,
+            "y": -124,
+            "r": 105,
+            "color": "rgba(255, 202, 118, 0.36)",
+            "pulseAmp": 0.14,
+            "pulseFreq": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "bj-zhaopu",
+          "patrolId": "bj-zhaopu",
+          "asset": "npc-bj-zhaopu",
+          "x": 980,
+          "y": 560,
+          "scale": 0.228,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.8,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 52, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "bj-taizu",
+          "patrolId": "bj-taizu",
+          "asset": "npc-bj-taizu",
+          "x": 2320,
+          "y": 560,
+          "scale": 0.228,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 1.9,
+          "driftSpeed": 4,
+          "driftRange": 10,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 56, "ry": 8, "alpha": 0.38 }
+        },
+        {
+          "id": "bj-generals",
+          "patrolId": "bj-generals",
+          "asset": "npc-bj-generals",
+          "x": 2940,
+          "y": 560,
+          "scale": 0.238,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 1.7,
+          "driftSpeed": 3.5,
+          "driftRange": 10,
+          "pauseSec": 3.8,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.4,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 146, "ry": 9, "alpha": 0.38 }
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": {
+      "preset": "golden-tang",
+      "strength": 0.85,
+      "multiply": "rgba(182, 174, 192, 0.08)",
+      "softLight": "rgba(255, 202, 122, 0.14)",
+      "screen": "rgba(255, 224, 152, 0.045)",
+      "vignette": "rgba(18, 20, 32, 0.20)",
+      "halationColor": "rgba(255, 216, 142, 1)",
+      "halationAlpha": 0.055
+    },
+    "tint": "rgba(255, 208, 146, 0.04)",
+    "tintNight": "rgba(22, 28, 44, 0.16)",
+    "vignette": 0.20
+  }
+}

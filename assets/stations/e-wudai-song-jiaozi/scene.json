@@ -1,0 +1,263 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "15-wudai-song",
+  "title": "益州行交子",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "watercolor-stone",
+  "horizonMist": {
+    "y": 368,
+    "height": 158,
+    "color": "rgba(242, 228, 194, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.24,
+      "density": 0.42,
+      "speed": 0.32
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.20,
+      "density": 0.34,
+      "speed": 0.38
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-jzb-far-xiling": "props/prop-jzb-far-xiling.png",
+    "prop-jzb-midfar-chengdu": "props/prop-jzb-midfar-chengdu.png",
+    "prop-jzb-iron-coin-cart": "props/prop-jzb-iron-coin-cart.png",
+    "prop-jzb-jiaozi-workshop": "props/prop-jzb-jiaozi-workshop.png",
+    "prop-jzb-printing-table": "props/prop-jzb-printing-table.png",
+    "prop-jzb-tea-horse-road": "props/prop-jzb-tea-horse-road.png",
+    "fg-jzb-shu-bamboo": "props/fg-jzb-shu-bamboo.png"
+  },
+  "npcs": {
+    "npc-jzb-iron-coin-merchants": "npcs/npc-jzb-iron-coin-merchants.png",
+    "npc-jzb-xuetian-merchants": "npcs/npc-jzb-xuetian-merchants.png",
+    "npc-jzb-engravers": "npcs/npc-jzb-engravers.png",
+    "npc-jzb-tea-traders": "npcs/npc-jzb-tea-traders.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(242, 228, 198, 0)",
+      "midColor": "rgba(166, 148, 124, 0.20)",
+      "bottomColor": "rgba(96, 82, 68, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.24,
+    "mistColor": "rgba(238, 232, 214, 0.26)",
+    "mistTop": 344,
+    "items": [
+      {
+        "asset": "prop-jzb-far-xiling",
+        "x": 640,
+        "y": 482,
+        "scale": 0.80,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-chengdu-street",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.90,
+      "items": [
+        {
+          "asset": "prop-jzb-midfar-chengdu",
+          "x": 0,
+          "y": 554,
+          "scale": 0.48,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(62, 46, 36, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-jzb-iron-coin-cart",
+          "x": 500,
+          "y": 558,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 174, "ry": 11, "alpha": 0.35 }
+        },
+        {
+          "asset": "prop-jzb-jiaozi-workshop",
+          "x": 1680,
+          "y": 556,
+          "scale": 0.38,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 194, "ry": 11, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -112,
+            "r": 144,
+            "color": "rgba(255, 232, 178, 0.20)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-jzb-printing-table",
+          "x": 2390,
+          "y": 558,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 18,
+          "shadow": { "rx": 150, "ry": 10, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-jzb-tea-horse-road",
+          "x": 3090,
+          "y": 556,
+          "scale": 0.31,
+          "anchorY": 1.0,
+          "edgeFeather": 22,
+          "shadow": { "rx": 156, "ry": 10, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "jzb-iron-coin-merchants",
+          "patrolId": "jzb-iron-coin-merchants",
+          "asset": "npc-jzb-iron-coin-merchants",
+          "x": 850,
+          "y": 562,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.0,
+          "driftRange": 6,
+          "pauseSec": 3.4,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 88, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jzb-xuetian-merchants",
+          "patrolId": "jzb-xuetian-merchants",
+          "asset": "npc-jzb-xuetian-merchants",
+          "x": 1810,
+          "y": 562,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.2,
+          "driftRange": 5,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 42,
+            "y": -154,
+            "r": 88,
+            "color": "rgba(255, 236, 180, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "jzb-engravers",
+          "patrolId": "jzb-engravers",
+          "asset": "npc-jzb-engravers",
+          "x": 2680,
+          "y": 562,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.4,
+          "driftRange": 5,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 96, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "jzb-tea-traders",
+          "patrolId": "jzb-tea-traders",
+          "asset": "npc-jzb-tea-traders",
+          "x": 3410,
+          "y": 562,
+          "scale": 0.246,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.5,
+          "driftSpeed": 4.2,
+          "driftRange": 7,
+          "pauseSec": 3.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 92, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-shu-bamboo-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.85,
+      "items": [
+        {
+          "asset": "fg-jzb-shu-bamboo",
+          "x": 230,
+          "y": 642,
+          "scale": 0.48,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-noon",
+    "tint": "rgba(255, 234, 192, 0.05)",
+    "tintNight": "rgba(34, 42, 52, 0.14)",
+    "vignette": 0.15
+  }
+}

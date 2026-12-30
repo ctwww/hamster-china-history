@@ -1,0 +1,280 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "18-qing",
+  "title": "签尼布楚条约",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "earth-ancient",
+  "horizonMist": {
+    "y": 340,
+    "height": 140,
+    "color": "rgba(247, 229, 194, 0.24)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "mist",
+      "alpha": 0.16,
+      "density": 0.36,
+      "speed": 0.24
+    },
+    {
+      "preset": "dust",
+      "alpha": 0.18,
+      "density": 0.34,
+      "speed": 0.28
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-nbcy-far-khingan": "props/prop-nbcy-far-khingan.png",
+    "prop-nbcy-midfar-steppe": "props/prop-nbcy-midfar-steppe.png",
+    "prop-nbcy-tea-camp": "props/prop-nbcy-tea-camp.png",
+    "prop-nbcy-treaty-tent": "props/prop-nbcy-treaty-tent.png",
+    "prop-nbcy-treaty-table": "props/prop-nbcy-treaty-table.png",
+    "prop-nbcy-boundary-stone": "props/prop-nbcy-boundary-stone.png",
+    "fg-nbcy-autumn-grass": "props/fg-nbcy-autumn-grass.png"
+  },
+  "npcs": {
+    "npc-nbcy-tea-merchants": "npcs/npc-nbcy-tea-merchants.png",
+    "npc-nbcy-suotu": "npcs/npc-nbcy-suotu.png",
+    "npc-nbcy-golovin": "npcs/npc-nbcy-golovin.png",
+    "npc-nbcy-surveyors": "npcs/npc-nbcy-surveyors.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 506,
+      "height": 68,
+      "topColor": "rgba(218, 194, 146, 0)",
+      "midColor": "rgba(166, 138, 92, 0.20)",
+      "bottomColor": "rgba(104, 82, 54, 0.34)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(235, 224, 200, 0.24)",
+    "mistTop": 310,
+    "items": [
+      {
+        "asset": "prop-nbcy-far-khingan",
+        "x": 640,
+        "y": 456,
+        "scale": 0.56,
+        "anchorY": 1.0,
+        "alpha": 0.42,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-steppe-river",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.96,
+      "items": [
+        {
+          "asset": "prop-nbcy-midfar-steppe",
+          "x": 0,
+          "y": 588,
+          "scale": 0.58,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(58, 46, 30, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-nbcy-tea-camp",
+          "x": 465,
+          "y": 564,
+          "scale": 0.39,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 170, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-nbcy-treaty-tent",
+          "x": 1965,
+          "y": 562,
+          "scale": 0.51,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 230, "ry": 12, "alpha": 0.36 },
+          "glow": {
+            "x": 0,
+            "y": -115,
+            "r": 165,
+            "color": "rgba(255, 232, 168, 0.22)",
+            "pulseAmp": 0.08,
+            "pulseFreq": 1.8
+          }
+        },
+        {
+          "asset": "prop-nbcy-treaty-table",
+          "x": 1965,
+          "y": 570,
+          "scale": 0.255,
+          "anchorY": 1.0,
+          "edgeFeather": 12,
+          "shadow": { "rx": 124, "ry": 9, "alpha": 0.38 }
+        },
+        {
+          "asset": "prop-nbcy-boundary-stone",
+          "x": 3070,
+          "y": 564,
+          "scale": 0.37,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 142, "ry": 11, "alpha": 0.35 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "nbcy-tea-merchants",
+          "patrolId": "nbcy-tea-merchants",
+          "asset": "npc-nbcy-tea-merchants",
+          "x": 825,
+          "y": 568,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 86, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "nbcy-suotu",
+          "patrolId": "nbcy-suotu",
+          "asset": "npc-nbcy-suotu",
+          "x": 1768,
+          "y": 570,
+          "scale": 0.258,
+          "anchorY": 1.0,
+          "bobAmp": 0.9,
+          "bobFreq": 1.8,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 84, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": 28,
+            "y": -132,
+            "r": 95,
+            "color": "rgba(255, 224, 146, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "id": "nbcy-golovin",
+          "patrolId": "nbcy-golovin",
+          "asset": "npc-nbcy-golovin",
+          "x": 2218,
+          "y": 570,
+          "scale": 0.262,
+          "anchorY": 1.0,
+          "bobAmp": 1.0,
+          "bobFreq": 1.9,
+          "driftSpeed": 2.6,
+          "driftRange": 5,
+          "pauseSec": 4.2,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 98, "ry": 8, "alpha": 0.38 },
+          "glow": {
+            "x": -42,
+            "y": -128,
+            "r": 95,
+            "color": "rgba(255, 228, 162, 0.22)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.1
+          }
+        },
+        {
+          "id": "nbcy-surveyors",
+          "patrolId": "nbcy-surveyors",
+          "asset": "npc-nbcy-surveyors",
+          "x": 3390,
+          "y": 568,
+          "scale": 0.252,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-autumn-grass-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-nbcy-autumn-grass",
+          "x": 135,
+          "y": 638,
+          "scale": 0.42,
+          "anchorY": 0.5,
+          "shadow": false
+        },
+        {
+          "asset": "fg-nbcy-autumn-grass",
+          "x": 3705,
+          "y": 640,
+          "scale": 0.40,
+          "anchorY": 0.5,
+          "flipX": true,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-autumn",
+    "tint": "rgba(255, 230, 182, 0.05)",
+    "tintNight": "rgba(34, 42, 58, 0.16)",
+    "vignette": 0.15
+  }
+}

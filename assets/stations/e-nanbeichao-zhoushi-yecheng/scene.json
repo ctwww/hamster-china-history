@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "eventType": "historical-event",
+  "dynastyId": "12-nanbeichao",
+  "title": "周师入邺城",
+  "panoramaWidth": 3840,
+  "farParallax": 0.22,
+  "roadTheme": "stone-imperial",
+  "horizonMist": {
+    "y": 368,
+    "height": 158,
+    "color": "rgba(244, 224, 186, 0.28)"
+  },
+  "atmosphereExtras": [
+    {
+      "preset": "snow",
+      "alpha": 0.24,
+      "density": 0.34,
+      "speed": 0.26
+    }
+  ],
+  "sky": {
+    "src": "bg.webp",
+    "parallax": 0.02,
+    "seamlessBlend": 140,
+    "heightRatio": 1.0,
+    "offsetY": 0,
+    "blendBottom": true
+  },
+  "props": {
+    "prop-zs-far-taihang": "props/prop-zs-far-taihang.png",
+    "prop-zs-midfar-yecheng": "props/prop-zs-midfar-yecheng.png",
+    "prop-zs-yecheng-gate": "props/prop-zs-yecheng-gate.png",
+    "prop-zs-tongquetai-step": "props/prop-zs-tongquetai-step.png",
+    "prop-zs-east-palace-gate": "props/prop-zs-east-palace-gate.png",
+    "fg-zs-snowplum": "props/fg-zs-snowplum.png"
+  },
+  "npcs": {
+    "npc-zs-fubing": "npcs/npc-zs-fubing.png",
+    "npc-zs-yuwenyong": "npcs/npc-zs-yuwenyong.png",
+    "npc-zs-elders": "npcs/npc-zs-elders.png",
+    "npc-zs-gaowei": "npcs/npc-zs-gaowei.png"
+  },
+  "streetGrounding": {
+    "baseMist": {
+      "y": 496,
+      "height": 64,
+      "topColor": "rgba(238, 224, 198, 0)",
+      "midColor": "rgba(186, 174, 158, 0.22)",
+      "bottomColor": "rgba(104, 114, 128, 0.30)"
+    }
+  },
+  "far": {
+    "parallax": 0.22,
+    "keepCodeFar": false,
+    "mist": true,
+    "mistAlpha": 0.22,
+    "mistColor": "rgba(240, 228, 204, 0.24)",
+    "mistTop": 352,
+    "items": [
+      {
+        "asset": "prop-zs-far-taihang",
+        "x": 640,
+        "y": 466,
+        "scale": 0.68,
+        "anchorY": 1.0,
+        "alpha": 0.36,
+        "tile": true
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "midfar-yecheng-skyline",
+      "zOrder": "behind-road",
+      "parallax": 0.42,
+      "depthAlpha": 0.92,
+      "items": [
+        {
+          "asset": "prop-zs-midfar-yecheng",
+          "x": 0,
+          "y": 562,
+          "scale": 0.68,
+          "anchorY": 1.0,
+          "seamlessTile": true,
+          "seamlessBlend": 96,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bg-architecture",
+      "zOrder": "behind-road",
+      "depthTint": "rgba(74, 62, 54, 0.04)",
+      "depthAlpha": 0.99,
+      "items": [
+        {
+          "asset": "prop-zs-yecheng-gate",
+          "x": 430,
+          "y": 558,
+          "scale": 0.45,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 195, "ry": 11, "alpha": 0.34 }
+        },
+        {
+          "asset": "prop-zs-tongquetai-step",
+          "x": 2120,
+          "y": 558,
+          "scale": 0.41,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 182, "ry": 10, "alpha": 0.34 },
+          "glow": {
+            "x": -115,
+            "y": -86,
+            "r": 108,
+            "color": "rgba(252, 224, 158, 0.24)",
+            "pulseAmp": 0.10,
+            "pulseFreq": 2.0
+          }
+        },
+        {
+          "asset": "prop-zs-east-palace-gate",
+          "x": 3200,
+          "y": 558,
+          "scale": 0.44,
+          "anchorY": 1.0,
+          "edgeFeather": 20,
+          "shadow": { "rx": 188, "ry": 11, "alpha": 0.34 }
+        }
+      ]
+    },
+    {
+      "id": "cast-npcs",
+      "zOrder": "on-road",
+      "items": [
+        {
+          "id": "zs-fubing",
+          "patrolId": "zs-fubing",
+          "asset": "npc-zs-fubing",
+          "x": 960,
+          "y": 562,
+          "scale": 0.34,
+          "anchorY": 1.0,
+          "bobAmp": 1.4,
+          "bobFreq": 2.4,
+          "driftSpeed": 4.4,
+          "driftRange": 8,
+          "pauseSec": 3.2,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 112, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "zs-yuwenyong",
+          "patrolId": "zs-yuwenyong",
+          "asset": "npc-zs-yuwenyong",
+          "x": 1620,
+          "y": 562,
+          "scale": 0.35,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.0,
+          "driftSpeed": 3.4,
+          "driftRange": 6,
+          "pauseSec": 3.8,
+          "direction": 1,
+          "nativeFacingDir": 1,
+          "phaseOffset": 0.6,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 118, "ry": 9, "alpha": 0.38 },
+          "glow": {
+            "x": 42,
+            "y": -175,
+            "r": 108,
+            "color": "rgba(255, 224, 148, 0.28)",
+            "pulseAmp": 0.12,
+            "pulseFreq": 2.2
+          }
+        },
+        {
+          "id": "zs-elders",
+          "patrolId": "zs-elders",
+          "asset": "npc-zs-elders",
+          "x": 2720,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.2,
+          "bobFreq": 2.2,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.2,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 82, "ry": 8, "alpha": 0.36 }
+        },
+        {
+          "id": "zs-gaowei",
+          "patrolId": "zs-gaowei",
+          "asset": "npc-zs-gaowei",
+          "x": 3620,
+          "y": 562,
+          "scale": 0.245,
+          "anchorY": 1.0,
+          "bobAmp": 1.1,
+          "bobFreq": 2.1,
+          "driftSpeed": 3.2,
+          "driftRange": 6,
+          "pauseSec": 3.6,
+          "direction": -1,
+          "nativeFacingDir": -1,
+          "phaseOffset": 1.8,
+          "turnOnPatrol": false,
+          "shadow": { "rx": 76, "ry": 8, "alpha": 0.36 }
+        }
+      ]
+    },
+    {
+      "id": "fg-snowplum-frame",
+      "zOrder": "foreground",
+      "parallax": 1.15,
+      "depthAlpha": 0.84,
+      "items": [
+        {
+          "asset": "fg-zs-snowplum",
+          "x": 190,
+          "y": 650,
+          "scale": 0.42,
+          "anchorY": 0.5,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "atmosphere": {
+    "colorGrade": "warm-dawn",
+    "tint": "rgba(255, 226, 178, 0.05)",
+    "tintNight": "rgba(34, 42, 58, 0.16)",
+    "vignette": 0.16
+  }
+}
