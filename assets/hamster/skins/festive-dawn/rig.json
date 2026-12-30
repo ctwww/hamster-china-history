@@ -1,0 +1,116 @@
+{
+  "version": 10,
+  "mode": "modular-live-v3",
+  "skinId": "festive-dawn",
+  "chassisIncludesBody": false,
+  "scale": 0.94,
+  "bikeOffsetY": 0,
+  "winterBreath": false,
+  "shortLeg": true,
+  "parts": {
+    "body": "part-hamster-body.png",
+    "frame": "part-bike-frame.png",
+    "wheel": "hamster-wheel.png",
+    "foot": "hamster-foot.png",
+    "head": "../_ghibli_eras/kaiguo/hamster-head.png",
+    "heads": {
+      "happy": "../_ghibli_eras/kaiguo/hamster-head-cheerful.png",
+      "cheerful": "../_ghibli_eras/kaiguo/hamster-head-cheerful.png",
+      "curious": "../_ghibli_eras/kaiguo/hamster-head-curious.png",
+      "serene": "../_ghibli_eras/kaiguo/hamster-head-serene.png",
+      "solemn": "../_ghibli_eras/kaiguo/hamster-head-solemn.png",
+      "sad": "../_ghibli_eras/kaiguo/hamster-head-sad.png",
+      "scared": "../_ghibli_eras/kaiguo/hamster-head-scared.png",
+      "brave": "../_ghibli_eras/kaiguo/hamster-head-brave.png",
+      "weeping": "../_ghibli_eras/kaiguo/hamster-head-sad.png"
+    }
+  },
+  "rearWheel": {
+    "x": -34,
+    "y": -21,
+    "r": 21.8
+  },
+  "frontWheel": {
+    "x": 34,
+    "y": -21,
+    "r": 21.8
+  },
+  "frame": {
+    "x": 0.06,
+    "y": -44.07,
+    "w": 71.11,
+    "h": 54.88
+  },
+  "bb": {
+    "x": -7.28,
+    "y": -21.08,
+    "crankR": 5.2
+  },
+  "hip": {
+    "x": -11.5,
+    "y": -47.5
+  },
+  "seat": {
+    "x": -16.5,
+    "y": -53
+  },
+  "body": {
+    "x": -4.5,
+    "y": -63,
+    "w": 72,
+    "h": 54,
+    "anchorX": 0.5,
+    "anchorY": 1
+  },
+  "head": {
+    "x": 0.5,
+    "y": -117,
+    "w": 75,
+    "h": 75.8,
+    "anchorX": 0.5,
+    "anchorY": 1,
+    "pivotX": 0,
+    "pivotY": 31
+  },
+  "eye": {
+    "x": 2.75,
+    "y": -111.1,
+    "r": 3.45,
+    "dx2": 22.65,
+    "furColor": "#efc898"
+  },
+  "mouth": {
+    "x": 18.5,
+    "y": -93.3
+  },
+  "scarfTail": {
+    "enabled": false,
+    "x": -45.32,
+    "y": -86.5,
+    "length": 32,
+    "width": 9,
+    "color": "#c83226",
+    "edgeColor": "#6e120b"
+  },
+  "foot": {
+    "w": 14.5,
+    "h": 12.65,
+    "anchorX": 0.56,
+    "anchorY": 0.8
+  },
+  "handlebar": {
+    "x": 11.1,
+    "y": -68.66
+  },
+  "headlamp": {
+    "x": 30,
+    "y": -50
+  },
+  "ribbon": {
+    "enabled": false,
+    "x": -18,
+    "y": -152,
+    "length": 18,
+    "color": "#3c3634"
+  }
+}

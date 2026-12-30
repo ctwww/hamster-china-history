@@ -1,0 +1,128 @@
+{
+  "version": 7,
+  "mode": "modular-live-v3",
+  "skinId": "sui-tang",
+  "chassisIncludesBody": false,
+  "scale": 0.94,
+  "bikeOffsetY": 0,
+  "winterBreath": true,
+  "shortLeg": true,
+  "parts": {
+    "body": "../watercolor-tang/part-hamster-body.png",
+    "frame": "part-bike-frame.png",
+    "wheel": "hamster-wheel.png",
+    "foot": "hamster-foot.png",
+    "head": "../watercolor-tang/hamster-head.png",
+    "ear": "../watercolor-tang/hamster-ear.png",
+    "scarf": "../watercolor-tang/hamster-scarf.png",
+    "heads": {
+      "happy": "../watercolor-tang/hamster-head-happy.png",
+      "cheerful": "../watercolor-tang/hamster-head-cheerful.png",
+      "curious": "../watercolor-tang/hamster-head-curious.png",
+      "serene": "../watercolor-tang/hamster-head-serene.png",
+      "solemn": "../watercolor-tang/hamster-head-solemn.png",
+      "sad": "../watercolor-tang/hamster-head-sad.png",
+      "scared": "../watercolor-tang/hamster-head-scared.png",
+      "brave": "../watercolor-tang/hamster-head-brave.png",
+      "weeping": "../watercolor-tang/hamster-head-sad.png"
+    }
+  },
+  "rearWheel": {
+    "x": -34,
+    "y": -21,
+    "r": 21.8
+  },
+  "frontWheel": {
+    "x": 34,
+    "y": -21,
+    "r": 21.8
+  },
+  "frame": {
+    "x": 0.06,
+    "y": -44.07,
+    "w": 71.11,
+    "h": 54.88
+  },
+  "bb": {
+    "x": -7.28,
+    "y": -21.08,
+    "crankR": 5.2
+  },
+  "hip": {
+    "x": -11.5,
+    "y": -47.5
+  },
+  "seat": {
+    "x": -16.5,
+    "y": -53
+  },
+  "body": {
+    "x": -7.5,
+    "y": -70.5,
+    "w": 72,
+    "h": 61.5,
+    "anchorX": 0.5,
+    "anchorY": 1
+  },
+  "head": {
+    "x": 0.5,
+    "y": -117,
+    "w": 78,
+    "h": 78.8,
+    "anchorX": 0.5,
+    "anchorY": 1,
+    "pivotX": 0,
+    "pivotY": 31
+  },
+  "eye": {
+    "x": 2.59,
+    "y": -111.55,
+    "r": 3.35
+  },
+  "mouth": {
+    "x": 14.93,
+    "y": -105.97
+  },
+  "ear": {
+    "x": -17.44,
+    "y": -120.15,
+    "w": 22,
+    "h": 26.43
+  },
+  "scarf": {
+    "x": -2.5,
+    "y": -92,
+    "w": 47,
+    "h": 36.29
+  },
+  "scarfTail": {
+    "enabled": true,
+    "x": -18.95,
+    "y": -89.5,
+    "length": 34,
+    "width": 9,
+    "color": "#c44b39",
+    "edgeColor": "#8c3022"
+  },
+  "foot": {
+    "w": 14.5,
+    "h": 12.65,
+    "anchorX": 0.56,
+    "anchorY": 0.8
+  },
+  "handlebar": {
+    "x": 11.1,
+    "y": -68.66
+  },
+  "headlamp": {
+    "x": 30,
+    "y": -50
+  },
+  "ribbon": {
+    "enabled": false,
+    "x": -18,
+    "y": -152,
+    "length": 18,
+    "color": "#3c3634"
+  }
+}

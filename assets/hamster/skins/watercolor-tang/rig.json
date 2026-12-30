@@ -1,0 +1,124 @@
+{
+  "version": 7,
+  "mode": "modular-live-v3",
+  "skinId": "watercolor-tang",
+  "chassisIncludesBody": false,
+  "scale": 0.94,
+  "bikeOffsetY": 0,
+  "winterBreath": true,
+  "shortLeg": true,
+  "parts": {
+    "body": "part-hamster-body.png",
+    "frame": "part-bike-frame.png",
+    "wheel": "hamster-wheel.png",
+    "foot": "hamster-foot.png",
+    "head": "hamster-head.png",
+    "ear": "hamster-ear.png",
+    "scarf": "hamster-scarf.png",
+    "heads": {
+      "happy": "hamster-head-happy.png",
+      "cheerful": "hamster-head-cheerful.png",
+      "curious": "hamster-head-curious.png",
+      "serene": "hamster-head-serene.png",
+      "solemn": "hamster-head-solemn.png",
+      "sad": "hamster-head-sad.png",
+      "scared": "hamster-head-scared.png",
+      "brave": "hamster-head-brave.png",
+      "weeping": "hamster-head-sad.png"
+    }
+  },
+  "rearWheel": {
+    "x": -34.0,
+    "y": -21.0,
+    "r": 21.8
+  },
+  "frontWheel": {
+    "x": 34.0,
+    "y": -21.0,
+    "r": 21.8
+  },
+  "frame": {
+    "x": 0.06,
+    "y": -44.07,
+    "w": 71.11,
+    "h": 54.88
+  },
+  "bb": {
+    "x": -7.28,
+    "y": -21.08,
+    "crankR": 5.2
+  },
+  "hip": {
+    "x": -11.5,
+    "y": -47.5
+  },
+  "seat": {
+    "x": -16.5,
+    "y": -53.0
+  },
+  "body": {
+    "x": -7.5,
+    "y": -70.5,
+    "w": 72.0,
+    "h": 61.5
+  },
+  "head": {
+    "x": 0.5,
+    "y": -117.0,
+    "w": 78.0,
+    "h": 78.81,
+    "pivotX": 0.0,
+    "pivotY": 31.0
+  },
+  "eye": {
+    "x": 2.59,
+    "y": -111.55,
+    "r": 3.35
+  },
+  "mouth": {
+    "x": 14.93,
+    "y": -105.97
+  },
+  "ear": {
+    "x": -17.44,
+    "y": -120.15,
+    "w": 22.0,
+    "h": 26.43
+  },
+  "scarf": {
+    "x": -2.5,
+    "y": -92.0,
+    "w": 47.0,
+    "h": 36.29
+  },
+  "scarfTail": {
+    "enabled": true,
+    "x": -18.95,
+    "y": -89.5,
+    "length": 34.0,
+    "width": 9.0,
+    "color": "#c44b39",
+    "edgeColor": "#8c3022"
+  },
+  "foot": {
+    "w": 14.5,
+    "h": 12.65,
+    "anchorX": 0.56,
+    "anchorY": 0.8
+  },
+  "handlebar": {
+    "x": 11.1,
+    "y": -68.66
+  },
+  "headlamp": {
+    "x": 30.0,
+    "y": -50.0
+  },
+  "ribbon": {
+    "enabled": false,
+    "x": -18.0,
+    "y": -152.0,
+    "length": 18.0,
+    "color": "#3c3634"
+  }
+}
