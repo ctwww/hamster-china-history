@@ -68,6 +68,8 @@ node scripts/art-pipeline/validate_sensitive_words.mjs
 │   ├── shared/                 # 公共美术与太史考官立绘
 │   └── ui/                     # 全屏封面图
 ├── scripts/                    # 开发服务器、构建脚本与美术/质检自动化管线
-├── docs/                       # PRD、开发/美术规范与 26 份分镜剧本（docs/drama-scripts/）
+├── docs/                       # 按版本归类的文档中心（docs/README.md）
+│   ├── v0.3.1/                 # 【当前版】PRD、技术架构、美术规范、321 站总目与 26 份分镜剧本
+│   └── archive/v0.3-25-stations/ # 【历史归档】初版 25 站规划文档
 └── android/                    # Capacitor Android 原生工程
 ```

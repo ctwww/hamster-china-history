@@ -4,7 +4,7 @@
  *
  * 机械核验「全链路严格规避敏感词 = 铁律中的铁律」，分三级处置：
  *   hard（硬失败）：唐朝内容链路命中任一禁用词即违宪 —— e-tang 事件站全部 / 贞观与安禄山主站及升级插件
- *                   / 独白补丁的唐朝站点块 / 目录卷二 ev-tang 条目 / docs/drama-scripts 剧本 md；退出码 1；
+ *                   / 独白补丁的唐朝站点块 / 目录卷二 ev-tang 条目 / docs/v0.3.1/drama-scripts 剧本 md；退出码 1；
  *   warn（仅统计）：src/content 其余文件与其余部分，只汇总文件命中数与词频，不判失败；
  *   info（豁免）  ：classicQuote: { text: '…' } 的 text 值与注册对象顶层 quote: '…' 为史籍原典原文，
  *                   不得改写 —— 命中只列明，不计入 hard。
@@ -276,7 +276,7 @@ export function runSensitiveWordCheck(options = {}) {
   const warnItems = [];   // { file, line, word, snippet }（默认只汇总，--verbose 时逐行输出）
   const scanned = { wholeHardFiles: 0, hardBlocks: 0, warnFiles: 0 };
 
-  // --- 1. 枚举全库 hard 范围（已全量清零：src/content 全部 .js 与 docs/drama-scripts 全部 .md 均为 hard 强制 0 命中） ---
+  // --- 1. 枚举全库 hard 范围（已全量清零：src/content 全部 .js 与 docs/v0.3.1/drama-scripts 全部 .md 均为 hard 强制 0 命中） ---
   const contentDir = path.join(root, 'src/content');
   const allContentFiles = [];
   (function walk(dir) {
@@ -287,7 +287,7 @@ export function runSensitiveWordCheck(options = {}) {
     }
   })(contentDir);
 
-  const dramaDir = path.join(root, 'docs/drama-scripts');
+  const dramaDir = path.join(root, 'docs/v0.3.1/drama-scripts');
   const dramaFiles = fs.existsSync(dramaDir)
     ? fs.readdirSync(dramaDir).filter((f) => f.endsWith('.md')).sort()
     : [];

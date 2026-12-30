@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 自动从 src/content/history-catalog.js 生成可读版全史总目文档 docs/HISTORY_EVENTS_CATALOG.md
+ * 自动从 src/content/history-catalog.js 生成可读版全史总目文档 docs/v0.3.1/HISTORY_EVENTS_CATALOG.md
  * 确保文档与代码总目 100% 同步（20 朝代 × 321 条纯粹原子事件 × 1,284 条人/物/景考据与史籍原典）。
  */
 import fs from 'node:fs';
@@ -60,6 +60,8 @@ for (const d of DYNASTIES) {
   lines.push('');
 }
 
-const outPath = path.join(ROOT, 'docs/HISTORY_EVENTS_CATALOG.md');
+const outDir = path.join(ROOT, 'docs/v0.3.1');
+fs.mkdirSync(outDir, { recursive: true });
+const outPath = path.join(outDir, 'HISTORY_EVENTS_CATALOG.md');
 fs.writeFileSync(outPath, lines.join('\n'), 'utf8');
 console.log(`已同步生成 ${outPath}（${DYNASTIES.length} 朝代 · ${HISTORY_EVENT_CATALOG.length} 事件 · ${stats.totalItems} 考据条目）`);
